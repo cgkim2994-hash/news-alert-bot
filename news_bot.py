@@ -3,6 +3,7 @@ import email.utils
 import html
 import json
 import os
+import re
 import time
 import urllib.parse
 import xml.etree.ElementTree as ET
@@ -13,17 +14,42 @@ import requests
 BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
 
-# 알림 받을 키워드 목록 (개수 제한 없음, 구글 검색 연산자 사용 가능)
-KEYWORDS = ["국방과학연구소", "자폭드론", "antidrone", "LJDAM", "소형무인기", "첫마을IC", 
+# 국가·언어별 구글 뉴스 RSS 설정
+EDITIONS = {
+    "KR": "hl=ko&gl=KR&ceid=KR:ko",       # 한국어 (국내)
+    "US": "hl=en-US&gl=US&ceid=US:en",   # 영어 (미국·글로벌 주요 외신)
+    "GB": "hl=en-GB&gl=GB&ceid=GB:en",   # 영어 (영국·유럽)
+    "JP": "hl=ja&gl=JP&ceid=JP:ja",      # 일본어
+}
+
+# - 한글 키워드만 적으면 자동 KR, 영문 키워드만 적으면 자동 US
+# - 특정 국가를 직접 지정하려면 ("키워드", "국가코드") 형태로 작성
+KEYWORDS = [
+    "인공지능 반도체",
+    "무인기 요격",
+    "counter-UAS OR interceptor drone",
+    ("NVIDIA", "KR"),
+    ("NVIDIA", "US"),
 ]
 
-# 모든 키워드에 공통 적용할 제외어
-GLOBAL_EXCLUDES = ["모집", "할인", "이벤트", "포토", "인사", "부고"]
+# 국내·해외 공통 제외어 (영어 대소문자 무시)
+GLOBAL_EXCLUDES = [
+    "모집", "할인", "이벤트", "포토", "인사", "부고",
+    "sponsored", "giveaway", "discount", "coupon",
+]
 
 CACHE_FILE = "sent_news.json"
-SIMILARITY_THRESHOLD = 0.65  # 제목 유사도 65% 이상이면 같은 기사(중복)로 간주
-FIRST_RUN_SEND_LIMIT = 1     # 첫 실행 시 키워드당 최신 1건만 전송해 알림 폭탄 방지
+SIMILARITY_THRESHOLD = 0.65
+FIRST_RUN_SEND_LIMIT = 1
 KST = timezone(timedelta(hours=9))
+
+
+def parse_keyword_entry(entry):
+    if isinstance(entry, tuple):
+        keyword, edition = entry
+        return keyword, edition.upper()
+    edition = "KR" if re.search(r"[가-힣]", entry) else "US"
+    return entry, edition
 
 
 def load_cache():
@@ -47,8 +73,9 @@ def save_cache(cache):
 
 
 def is_similar_title(new_title, seen_titles):
+    new_lower = new_title.lower()
     for old_title in seen_titles[-200:]:
-        ratio = difflib.SequenceMatcher(None, new_title, old_title).ratio()
+        ratio = difflib.SequenceMatcher(None, new_lower, old_title.lower()).ratio()
         if ratio >= SIMILARITY_THRESHOLD:
             return True
     return False
@@ -68,12 +95,11 @@ def send_telegram(message):
     return res.ok
 
 
-def fetch_google_news(keyword):
+def fetch_google_news(keyword, edition="KR"):
     query = urllib.parse.quote(f"{keyword} when:1d")
-    rss_url = (
-        f"https://news.google.com/rss/search?q={query}"
-        "&hl=ko&gl=KR&ceid=KR:ko"
-    )
+    edition_param = EDITIONS.get(edition, EDITIONS["KR"])
+    rss_url = f"https://news.google.com/rss/search?q={query}&{edition_param}"
+
     res = requests.get(
         rss_url,
         headers={"User-Agent": "Mozilla/5.0"},
@@ -89,7 +115,6 @@ def fetch_google_news(keyword):
         source = (item.findtext("source") or "").strip()
         pub_raw = (item.findtext("pubDate") or "").strip()
 
-        # 구글 뉴스가 제목 끝에 붙이는 ' - 언론사' 제거
         clean_title = raw_title
         if source and clean_title.endswith(f" - {source}"):
             clean_title = clean_title[: -len(f" - {source}")].strip()
@@ -108,7 +133,6 @@ def fetch_google_news(keyword):
             }
         )
 
-    # 최신순 정렬
     articles.sort(
         key=lambda x: x["pub_dt"].timestamp() if x["pub_dt"] else 0,
         reverse=True,
@@ -127,11 +151,12 @@ def main():
     sent_titles = cache["titles"]
     updated = False
 
-    for kw in KEYWORDS:
+    for entry in KEYWORDS:
+        kw, edition = parse_keyword_entry(entry)
         try:
-            articles = fetch_google_news(kw)
+            articles = fetch_google_news(kw, edition)
         except Exception as e:
-            print(f"[{kw}] RSS 수집 실패: {e}")
+            print(f"[{edition}:{kw}] RSS 수집 실패: {e}")
             continue
 
         sent_count = 0
@@ -142,7 +167,8 @@ def main():
 
             if not link or link in sent_links:
                 continue
-            if any(ex in title for ex in GLOBAL_EXCLUDES):
+            title_lower = title.lower()
+            if any(ex.lower() in title_lower for ex in GLOBAL_EXCLUDES):
                 continue
             if is_similar_title(title, sent_titles):
                 sent_links.add(link)
@@ -150,13 +176,12 @@ def main():
                 updated = True
                 continue
 
-            # 첫 실행 시에는 기준선 확보를 위해 최신 1건만 전송하고 나머지는 캐시만 기록
             should_send = (not is_first_run) or (sent_count < FIRST_RUN_SEND_LIMIT)
             if should_send:
                 pub_str = art["pub_dt"].strftime("%m/%d %H:%M") if art["pub_dt"] else ""
                 meta = " · ".join(filter(None, [source, pub_str]))
                 msg = (
-                    f"<b>[{html.escape(kw)}]</b>\n"
+                    f"<b>[{html.escape(edition)} | {html.escape(kw)}]</b>\n"
                     f'<a href="{html.escape(link, quote=True)}">{html.escape(title)}</a>'
                 )
                 if meta:
