@@ -1,0 +1,38 @@
+name: News Alert Bot
+
+on:
+  schedule:
+    # 한국시간(KST) 오전 7시 ~ 밤 10시 40분 사이 20분마다 실행 (월 약 1,488회, 비공개 무료 한도 내 안전)
+    - cron: "*/20 0-13,22-23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-news-bot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run news bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python news_bot.py
+
+      - name: Commit updated cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add sent_news.json
+          git diff --staged --quiet || (git commit -m "Update sent_news.json [skip ci]" && git push)
