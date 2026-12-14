@@ -25,11 +25,9 @@ EDITIONS = {
 # - 한글 키워드만 적으면 자동 KR, 영문 키워드만 적으면 자동 US
 # - 특정 국가를 직접 지정하려면 ("키워드", "국가코드") 형태로 작성
 KEYWORDS = [
-    "인공지능 반도체",
-    "무인기 요격",
-    "counter-UAS OR interceptor drone",
-    ("NVIDIA", "KR"),
-    ("NVIDIA", "US"),
+    "국방과학연구소", "자폭드론", "antidrone", "LJDAM", "소형무인기", "첫마을IC",
+    ("LJDAM", "KR"),
+    ("antidrone", "KR"),
 ]
 
 # 국내·해외 공통 제외어 (영어 대소문자 무시)
