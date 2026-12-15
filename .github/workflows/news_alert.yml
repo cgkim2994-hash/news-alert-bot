@@ -1,9 +1,6 @@
 name: News Alert Bot
 
 on:
-  schedule:
-    # 한국시간(KST) 오전 7시 ~ 밤 10시 40분 사이 20분마다 실행 (월 약 1,488회, 비공개 무료 한도 내 안전)
-    - cron: "*/20 0-13,22-23 * * *"
   workflow_dispatch:
 
 permissions:
