@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE05VlVFaXVLMUY3VXN3RlhmblJyejJ4YXpFWFhFRlBGaEZJQktTcHFMM215eDBDRE1RTUFTa0h0QjhFWEN6eTgxd2FYNTdFSURNaHNULXN1X3dMWFhUU2wyTDc2RGhoMjdUdHF3RnFnVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5lRF9MdTgwTjVncjRlYmw0MlZxVi1TcGRwQVlWcHZTOU9qRXlvckU0QzlhWTRxOXh5c2NDSFZSX2lyQUlzd0E?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8talJPVUpNLWRRNG5YaDEwck9MLWMtUzA5OFJuM0FFXzlkVVBUNldZdWRqR1RZXzZZXzFCU0dkVS1iSU9LVXBUZ1VKNm02Zlk1LTNSS1VqcWVPcEQxaWlKNkh6Y1YweHM?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LZXRrWXhTS0VkSmNFOGJMSXExRWtNMEFpVFI0aGlXaWpkTVhCdEhuYXc3U05vX0hteWdwTDRmYUZ4S01ZV2hqVmg2cllkMllKSjdTbUdfclh6NXc3YTdNbXlic0VxN1JEd1BZLQ?oc=5",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RSkluT0ZWdTc5RlJOMUVIN3VqSlJfUlhJaUNjSVpzcjZWT0hkN0g5OHlLQmh2UnlrTEViT0tJT2RiRkxqWnFiUG5GYmlCUWU1X3FfR1JNdU04ajYxY2YybUtJYXBkTGJjZW9xRE9BVQ?oc=5",
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSWWw4dVFLNm42T09ZZTRXU0FVUWhhREFaMkxMVDVhQWxSRS15UnRaM0FjcXYwWl9HNmRtOHIyX3V1aUNNeV9JVUpORzYzSG5zaUVqUndkOFpTU0NNeXNV?oc=5",
@@ -999,10 +996,12 @@
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HS0JXSmhFZzdhNXBRalpCYnh5V3MxTDZUaWRDWGFqUkxEOTNGRU11V0g5aHFsV21mdmJzb21fal8wUG4wVjNJUTFfeFNPVER6aHpGdUtZbVNnUlpNUjd1RzQzRkYzaUpfcjZLUGdZS0NCSkpBS1E?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbHUxbDQzUnNTM2dfYURjWGFGWXhnXzNjNVlsVGlyeE83bkxIWUZKMG5YamNLV2VTT3hZR3A3U21ESzE4WFVOblpZZ0VIc3pmTFNNTVlYd01jaGltdWhDeTVXUlZDdGFaTVVUNTZxUDRUMkJHSkoxTnV3MHhDdHRNYklYRE5PLWZ3eGVWb2xlTjRlYmZwSnc?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tQ3Voc2I1RWRIMGI4cUk4SjhSd2pTYzFtMUszbzFCN0Ewb01QY0V4c0MtUng5dmZ2Ui1MdjI1djFVN1ZWUlNsVGtuUG1fcHp5SFFKU0lWdzJCQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iYmM2YW9hREZEcHdCSGpMSFEwYXRsM2JBc1JNa3ZKcm1zTE90bk9jeGRCVE53b0k3aWJ0MU84eWZYN0szVzlWRXdhb05VNTlCMG5hYVUyZjZ2bGJYNXU1c2stdUlYS1dJOGhfcg?oc=5"
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iYmM2YW9hREZEcHdCSGpMSFEwYXRsM2JBc1JNa3ZKcm1zTE90bk9jeGRCVE53b0k3aWJ0MU84eWZYN0szVzlWRXdhb05VNTlCMG5hYVUyZjZ2bGJYNXU1c2stdUlYS1dJOGhfcg?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdTdfRXU0d01YS1UtNm1kQkR1YWhKanVCb2RPYkxfUjc4Ti1ldjRkNmJpSUcwcm54a2ZRQW1GSTJrSWFXQ1NSaUpLQWVpdnZFeXREOGFhdV9VS0ZRemhPWkNfTGJldGtKcXNkT1lzdEZOMWtfRkFldEV3WTdzQnJ1U2o5ZUMwdnN4c1pwS252QUVPb3h5RThTNUZnclh2QzFsRDlWX2twdlU?oc=5",
+    "https://news.google.com/rss/articles/CBMigAJBVV95cUxObC1aSkowa2NCdzhJX0tqWjlwS3Y0aTJ2LW5SeFpCZHFZSVVNQlpwRjFzWnhZSGFSVnBRYXVrSUZDWm1RV0d5MDU0UnVUQmNCNmhrZWJHVXVRN2VIMzg5VjhURTdldVBrV3ZialdmUVRTWHRWWVRneVFOQXVIdXY3UzhHdTFEbUpGOGFlR3FzN25DZ1otX091R05WVnJqRGp5T0VpRDB1dVlSNVVtR0lIdS1XNldGQmUzY1JqaENidVFuVUswWGV6czdkUzFyMm5veHh2SnVsN1lBMmkxNG84N3VIYmFiZmFUbHh0LWY5emhEcWlURDZ6SHNMYW9zWDQy?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEWU1iczEwdmVwMHc1TEUzaHoyOVJaRFJXRFU5cnNPRzNlb2R6QkxFMEZLMXUzcHVZSUlfTjhmUXliVlhnLVZpZXFiUUpMVllkRXg0SVlkd3lwdTdtZVk5SzRqeU9xdms3?oc=5"
   ],
   "titles": [
-    "백영현 시장, 드론산업 발전 공로상 수상 ! “경기도와 490억원 규모 방산혁신클러스터 유치 속도”",
     "인천TP, 187억 원 규모 방산혁신클러스터 사업 수행…대드론 시험평가·기업 사업화 지원",
     "세종에서 전남 남해안 직행하는 고속도로 뚫린다",
     "조상호 세종시장, 시정 성과 공유·내년도 국비사업 발굴 주문",
@@ -1501,6 +1500,7 @@
     "11층 높이 레이더 타워, 러 저고도 드론 잡는 '홀름' 공개",
     "Iraqi actor Mohammed Hashim films TV series 'Wafaa', prepares for monodrama 'Antiquat'",
     "美 에너지 패권과 中 초한전 …'힘의 충돌' 중심에 선 한반도 [밀리터리 월드]",
-    "제60회 제주도민체전 8일 개막…공천포서 3일간 51개 종목"
+    "제60회 제주도민체전 8일 개막…공천포서 3일간 51개 종목",
+    "KAI, 장거리 저가 소모성 무인기 기술검증 착수"
   ]
 }
