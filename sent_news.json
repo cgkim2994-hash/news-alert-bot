@@ -1,7 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mUjgyLXBQNVVPOEtCRWh1ZmVyV3R4Ny1uWmRieTZhTWNIMXNCRlh6Ymt2R0tvTlo0eWxMYlNPNG13ZDNaVE5qRWVSNnluaUs2eDMyT1lFdnBpOFNiZHM0T1lWVk5YTDRneTYyWjN2b9IBc0FVX3lxTFBhRWhfcDZwNXViWjByV3E4LXRQQjl5c1U5ajE3VTJYd0RsazByQXNrOHhhcklxVHBpbUJkODYydkt2eDJfYkxCMThrY0JGUV95eFdHQ1FzeVdGX3E4Y0JaaUxtVXVKZjdpVGJlVjZYcnhXd0k?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82NmE0dU16QWZaU2dxSWl4eVNtWDFvUU5UdlFObEJQVk1nNktYcU9BX0ZNSmRhNEh0NmxnM3cyc0lveHRlM3NVQjF2enRKUE5SQnZLcWNR?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FZmpwUkl4RFFJcGduYVJQTllSUmZWbVI2amktR2U2eWhPZlU5akltaXVZeUI5MkpPMGlkUFFQbGVhRnBJXy01S2hZZWdWWWVnYm40N0k4eEExbncxWEpXbtIBeEFVX3lxTFBxRkNFbWZ1OFRWTFFESnZlUUdaTml2ZEtkQkxOeFBZU2poT2dXQUlJbE81YjB6U05WdHJDWjlwTURMcC0yM0Q4QldwTTF2QnVxVHk1RlE5YkxmUE1pNGxWUk9Zei1ZYndlUElITkZEek0xR0RaTnk3bw?oc=5",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yUndHVWhEWkI2RWtRQXNZUTZmZkU3VVFRSGYwLWdJbzVQekR0YndraHd5LTRFX3VGVVd5ZnhJcXV3NWVhbzhkcVlOeXhuZkNtYWcyN0NzV3dLZDl6?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqME93MFZKTUg3aC1jelpsWFlPelhtUFFJejRqSXk3XzdlWTBRUUpoMlpfWmtRNXRFNEFFdEt0d2RqbFY5bU1oU0t3MUVMeExKdGtSNzVR?oc=5",
@@ -999,10 +997,11 @@
     "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10SGh4cVdNZ1NJbEdvRDQzOEJVX2ZTTEJGRV9BeUlEMXU3NHRGQXNvSkFJcGVDRHF5LXNvQV9NaUctMTh6VzhBUzFnbmVPVm94T041X3VhZWE5Zkp2TFBr?oc=5",
     "https://news.google.com/rss/articles/CBMiP0FVX3lxTE0za1E5d1U0R2lPdm9aMkVRYTBNLWVFdzh1cHV5Z0NyMS1TV0NtTkZtYUVIeHZCeTloM252YmVUSQ?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMzNETEtIZE1XcU5VVkdoZjctM2VZZVBCRW1oVDllbU1UZUh2X0szV0VIZ1lkOHJ4Z3c0VXhWX2lRTHVrSkt0NDVJaFBXbVNFYWlxUVRFazdKSktXbEhYXzZUYVVuRlVEVno1Q25aLUkwZ0h6UE8zMDhtRXJrMkdiZ05rMmYzeDY1WXc?oc=5",
-    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GRUpVS0tiUWp1Z0h5ZHdGb1RoeHJFbjU5eXVpRUJWejdwRm4zNWszbEdFN09HMFVfeVd3M0FLeW8tVUloM2VxS045V0NFdi1LNDNpaA?oc=5"
+    "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GRUpVS0tiUWp1Z0h5ZHdGb1RoeHJFbjU5eXVpRUJWejdwRm4zNWszbEdFN09HMFVfeVd3M0FLeW8tVUloM2VxS045V0NFdi1LNDNpaA?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZF9mTExhRjEzcEJWcHlnNm1xcFp4YzJwek1RbElNQ1h2RFI2Y3oyNVpmUTV0VjJDTXEweW45dTFRcVZPTkR3cjJNUmlwd3FlbExJdFpVdkNmUUVnMlpkMHR5a0JIcDUwbU9jYUNfZEVKQmpORnEwbTBEUUFCTVI0S2dyQWlSclFwREJnWExUdEczaE00RVJWVnRHV29uRThTSFZPWTRsSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IVDloS3VkY1d6YVJnbF84Wk4wMmRRaFNscm1zcWNZRkZnbzI1ZWF6MDhwWC11cHlQcGFYTXZuTFJHNkg1cS1KRk4xcUV4TnB2QVJkdDZJV3dEbUxYTHRnaUpVZnNFQnpYV1ZhRFp3?oc=5"
   ],
   "titles": [
-    "LIG D&A, 협력사들 대상으로 방산 현황 참관 기회",
     "우크라 레이저 무기, 실전서 FPV 드론 60대 격추",
     "세종시 ‘행정수도 교통허브’ 도약 기대…세종완주 고속도 등 주요사업 반영",
     "인천광역시, 7호선 청라국제도시 연장사업 개통 지연에 대한 종합대책 발표",
@@ -1501,6 +1500,7 @@
     "수성문화재단, 24일 ‘제8회 수성빛예술제’ 개막…수성못 밝히는 빛정원",
     "Iraq starts groundwork for new international airport in Baghdad",
     "후티 드론 제다 타격에 리야드행 요격까지…홍해·사우디 긴장 확대",
-    "31일~1월 1일 간절곶 해맞이 행사 개최"
+    "31일~1월 1일 간절곶 해맞이 행사 개최",
+    "KAI, 장거리 저가 소모성 무인기(KAI-LUCAS) 27년 1월 시험비행"
   ]
 }
