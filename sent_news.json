@@ -1,9 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcENuLXBFeGZYamVOWjU4Zm5NME9XYk52c291angtelJXZWdVaVllNDNyQWZjYUNYTS0tam15Q1FuXzBDajNzM2dIZ085OU5saDBGMzA4WTM3bks2eVgxd2FYdWRMWFEzSFk5aEUwTTZsMWY4UTNYZDd5di1zQUxUT0xpQWV3X190SjN1eTJzTHptRURpX25yMFVyOHFER2FfN05jTWhNQ1hwdkVOTm1rbm9SbUlWcEVJdE44Sg?oc=5",
-    "https://news.google.com/rss/articles/CBMiREFVX3lxTE1MdlVKLU5OcHE3UjYyc1pKcXdad3BGai1QcEFfc0Y1Zjdjalg3bng5c3ZIb0pnSzRFZmd2eVg2WEhiczRK?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uU2NFVE1qYk1pSG1uNDFiemdfdHZXcWdpTnVGc3hrbDdWYjEtSEdwY2djZ2ZTbFhxcmUtemZCbW5IQmZLMC0wWThHREc3U2xsOGtzalpqWGVKU01sbU94Mg?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE84VnE5LVg5VDVxMXc5eVRweVllZkdwNXJxeEVEUHVlZ3hRUFVDMW0zeUFVYmRXR1NkWDFyQXNMVmtPbVFFTWVIRkoxclBfb29TNC1tNEdOUlRTVUFEMEZWV0I1OGpwVFNSclQ4cUc2dw?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xWUFZTjl1Zmk5a3R0QmVhUzh4VTUybzRrUTI0V09wYmd2MmR2Ty00M3ZOY285bUVQdXhuV1BwR3NPUXlGemE1aFBpeUNXTVA5aU0yZnpzemVSTmtpRERTUWxHRmFtamZ5Wl83XzhB?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PdW8xNDFLZ3VOdGh2ZEpfX09DZG1TNDQ4REhoWHlQVTRFM0ZHRkZlTDZ6U2xZTEJfV2hqandfZHAzMmVsQnQwZllzS212YWdCYW1aalJZZUd5VGJuazhieU1VNlFLWVU?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90Qk5DZUt6b1I1V3ZKbTBZYUFtbE56aVRwcmlVbEIxQXgzYlR2NG90ZVdTM0QtS0lhUnEzX2pQYklfclNQMWFYTGRYUWZSZ3hpRXktdGxLRDNNUQ?oc=5",
@@ -999,11 +995,13 @@
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfY2puaDg4QmFkMG9EeFJWNnJheG9DdEd1NmNwb3o3S1Y4QTBJd3JWMUpCZmJjQlltNlgwQ0pJaXFEaDk2aS1rR1VDLU9CZEdXcEtLbUpWci1ZSWR6NDkzS2VCMWZ4UTVOSjNfZw?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbzZiTldsSldWVzdVdmJNQ2w0QUNFNmRkcmxyanRNU1JFSnlnMllUSlRkVGxxWFBYbUR5cXNNZlJIR1FxWU9hVGQ5MnJ3NGV0cWY2LXdmUVFjUE5IeTFDWFdtaUZZMHpYbWRHMHRGdFZoSWhldjRQSUZ3TF94SEQxOUJLTW1KNFVkbWFqSDg5QjVZeXpfc0RrTVU1Z0pfbmJZSmw2Yk5LcFNOZmU5MHJocDVsT19NWk1mdUZqYWF5TGZqeEk?oc=5",
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JY0t0TGxBZGh2OV84ZWFvT2tqSkRKcXl5dDgxeVJYR29fTEVKb1IwRFNHZHNSLXliVmV0b2VRMkwwU3N6ZHRlZ3c1eGc?oc=5",
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jWldORGNBYVRfTW9oby1jUDVBN1ZVbl9laEZvdnhmNFNwS3YtbXNIZjNyNHFjQ0M1eExCVVNWbVNlTWFRZ2hoN0lzTQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jWldORGNBYVRfTW9oby1jUDVBN1ZVbl9laEZvdnhmNFNwS3YtbXNIZjNyNHFjQ0M1eExCVVNWbVNlTWFRZ2hoN0lzTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54MGZzQVR0S1BpWW5WbGJhLW0tUzNMTnFnR0tLcHZJU1phSzJTTnlEb1VhRmowYlRwUHpzcm9CdEFlYmZlcUZjem5ZN29QRHk4MkVaWWJLXzRTVkQxQ3duNdIBeEFVX3lxTE5jXzdCYmo4QnZxU3oxMDdFU2tXM0ZROW1aV1NYT3JsdE41WFY3MUxETWxJLVpyUWh3MExNSTc1ZHZFSzZnN19CdGw4X1o3MmNFT2h2cGlkQWJIbU1hSlptbG9MYUk5U3BVRVRUMkU4UnF1cm94SElncw?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBacjlQUFlkTG9mT0pkTVJ3QVZKQVF1NF8zWVBHaWJzczJXWGYycDN2YTBwaHB4UDYtamN6ZTFhWXJJRkx4T25WVk04UHd2eWkzbnN2SVA5VWhGQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDcG5ZU09ib2J5bXlXOGdYOUhic28xa3BucDRyamRYLVRQQ1hCb1YzYVY4RkpCS1IxREJXcEk4ODI2aGU4bHRXeVNYOXo5TjdnaEd3QVRGSWltVzEzXzZFRUsxMEZBUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nVy1PYVNuSnhQVHk1YS02RHVqQlpKWE1rT0t4N3ZORlR5Y29PMDdIeG9FZkpUTk9nNHpROExOSzIwRWt6Wm5RaWRnOWhxMl9pb1FpRzI4WDJNNzJZTUNWRDlndjFpUi1W?oc=5"
   ],
   "titles": [
-    "노션, AI 사용·비용 관리 지원 ‘AI 커맨드 센터’ 출시",
-    "오픈AI, 챗GPT 팝업스토어 운영 ··· AI 에이전트 ‘닷츠’ 소개",
     "콜로세움, 日 합작법인 ‘플랫팝’설립 ··· K-컬처 IP 기반 글로벌 커머스 본격화",
     "12월17일 궂긴 소식",
     "미국과 이스라엘에 의존하던 터키는 이제 무인항공기 강국으로 발돋움했다.",
@@ -1501,6 +1499,8 @@
     "우크라이나는 크림 다리를 파괴하는 데 자국산 미사일을 사용했다고 주장한다.",
     "우크라이나, 크림 다리 공격 관련 세부 사항 공개.",
     "제17보병사단(번개)",
-    "대구 수성못, 11일간 빛의 정원으로 변신…성탄절 밤하늘 수놓는 드론 400대"
+    "대구 수성못, 11일간 빛의 정원으로 변신…성탄절 밤하늘 수놓는 드론 400대",
+    "누적 양산 3877억 원 돌파, 유도탄 '천검' 등 독자 기술이 전장 판도 바꾼다",
+    "軍 드론 교육훈련 예산 127% 확대… \"드론 산업 생태계 마련은 과제\""
   ]
 }
