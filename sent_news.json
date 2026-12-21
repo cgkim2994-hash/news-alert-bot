@@ -1,9 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBCbWREaXZneVEwX2hsc1ZVSlpFT2VEM1VGWGlwQlhpOFVrZ3NDUXlBWWpId0kxek12UjJWa1pNQ05RQ3pBQUIyYjdWNXpOeWZidFNDVGdUY2hsckNqVF8zMS00R2hNZHRzR21PNDR6aGRQczhYTU5pZVpGQXVkZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDMmNQSEtMTmN0Q0ZEZWpDb1Nwbk1VbTNIazFxelRmcWhwSEtpMHZwSndKaEtwUlIyaGtOTnVfbE5NdjV5NXFFS3pjU3pETU45MTZLVzJHTEt2ZnVvMGRkVGNvczljLVFU?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rbjFBb3FfdURYUEZiN3BnbExmMkt4S3cyVkNQZXdvUG5RQ3hWdjJVaW5HNldIRlFDRDV5VWZ6eHBncEJObWFRNVNOa0JuOGQ3SUs1NGNhRWh0V3A0Q3p0czVFSzdUSFdxTjhHbg?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SM2VXZEpHR0Rob0xzNmc3VXJPdlo1N3JfMjc0TTdZS0E3TnV6dzFpZUt2WXowekNuWndrQzR0NHJobzk1eUhyVWcxQWRRM21LZGRQMWRtQklxeFB4Vl83YlJwbksybDhaV3c?oc=5",
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtRGQtdjVhRnBVRjRLTXBoVWZHSU9UOC1iRWtaeXYzQ3BfNGdPYV9pMTV5MFZoWDFjVmI5UW85VWd3RWtPOUJ4MW5HUDQzcHkyeFo3SW54R2lnbEFFWUNNbjVzRQ?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBrUGpRa2NFdzU2d3c0dGlrQXdqcmcteFFqOTdmRk5TY3U0ZkUzVEpmTVd4ejhUNndDY1czMnJuaC02aXlEUHhoODJWSkJuamJsekxCSkxHUDFYdw?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE52d0k0S1pzMHEwOHU3RzZtWXRSeDdFeWM1aUFjaTZxSWN5aS1JeGVEbHV2bWd0TEZBWDRWNGZZRGd4aUxjNjlhV0IwUW9Sc0sxaC1qdUplem1zQ1U3dmRCUkhPZEdxbXhnMUE?oc=5",
@@ -999,12 +995,13 @@
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rUXNXYlo1eFN3WmhLR25jdFZhaXJYTkRZcllqTjRFbjE0cGxkdVZyYV9FbF90ai10SXF3YjF5eGlmSzV2ZjI5OWFpaDY2UXg1UEk5VHNZb3NRR1drenNfMkp2RVk1OFFsY1lnTE5B?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Cam9kUjB4VEU0b29lcVg2ZjlweHhnYnVOcUdCNE0zY0xEMzc0MWJuemJsMEFZc19wQmVycGxwaUd6QzF2RW0zcWxCb3pzaXdHWHR3dlZEY3pYeWFWLUJLTHhtc3VaUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RRTAwUTVXUTNlNWt4MmNkWEhlM0tuMnVOR1VTVVRKNFdQSW1wRlhJMUJJOWYxOTdQMkRUUGozeGNUTTBjWWpZQTd3S040V3VxN212amhNMm9Md2Rk?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5halRucWh6NF9HZ0xIOHdsb0pVclVTLUxsVndMWC1UazQ2QzNESnc5RF83NGJLbTVxWG01MXFQNVlVVm9CTGZnNUhSTndfSVZOc0tqb0hkMnRGVFpidi16U9IBeEFVX3lxTE5kNDEzYXFzdjFZbGQ0R1g2T2xUQkJ5elpwb04wLTVZMzAwT1F4V0gtc195ZUhzd1R5dHljOS1rVTZTaWNlb1BiZ2VpSVlmbWw3bWNKYWhpZW9EaGpaZkZGcG1xczJCR0lEeGEyYjVtMDVQbUd1b0ZBYg?oc=5"
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5halRucWh6NF9HZ0xIOHdsb0pVclVTLUxsVndMWC1UazQ2QzNESnc5RF83NGJLbTVxWG01MXFQNVlVVm9CTGZnNUhSTndfSVZOc0tqb0hkMnRGVFpidi16U9IBeEFVX3lxTE5kNDEzYXFzdjFZbGQ0R1g2T2xUQkJ5elpwb04wLTVZMzAwT1F4V0gtc195ZUhzd1R5dHljOS1rVTZTaWNlb1BiZ2VpSVlmbWw3bWNKYWhpZW9EaGpaZkZGcG1xczJCR0lEeGEyYjVtMDVQbUd1b0ZBYg?oc=5",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUDB6YThEbDBzRDRta3VmM1NDbUxrWEI2M1JtNnBqVnp2Z0I3X1VmdFNpdDBWSEE3TXlQd29rMzhsZ3FHOVluN2lpdkNZMWVuUlhHNHFMUzRJcmNRTktXaFdEWS1oVVB1TmVlTTVKd3NxendadV9DczhLWlVuc29wZ3JhRnBtQ0JrVUZadGlSdVJVUVRlT3FscS02akF4NTFMSjg3dGdiRFNwR3RRWlNxUkdEZ3A5QWNpREVnRkdqcFJweHFhLTBfdm83RlpETjFoOUJsR0FQZG1TNV9BbEHSAdwBQVVfeXFMT2xuU2V4dkNjV1JKemc3Y0VoUW5tWExrUklXeGRpcVA5a1Jic2NNeFhPRlF3a19wMGRnTXdlRWdQTkxrNWZ4QnFrYk10MXItZmVwSmdKeFNtbFNKQ3FneUUxNm9ZSGFHd0otSFNVc2F0QkRzTUp5ZzBfZ3BJaG1CQU05Z2pRU2NyWnZjTFVvb2xDaGxORXVnWTRmWHhacFR1bWIwNUpHWThWemptTjQ5RUZkZUdlRzVWTTIwNU1vc2JzZHYzd2NYX28zdVgzaGdjaVZLcU51OEdNMk5yWA?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU1h1V0Q0a2NOSkpoZ0NjOHh4c1pJbVFPUnBzX3JkWDJ3ZEJRNFJ1VUtPRDdTSXMza1J5VFZaSVhaTFVNcWxnRzdwb2x4bUk3S2pQMEZNWlVYcVh0ak1sYldFdzVzd0FlUTlLUDRZZnY1RE9JZkl1SlNSeFdoQk5QUG5tTUJIZTJpZVFzSVpB?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZmNLVDYxLVRHLW5oVFFtcUZwS2Q4OWpjY2JpZ3hIWVZkdGh3ZjZyRUh4RDI2bmY5UHJQaWRYc0w4N2tZN05LdjFWcjl1TmFYdlJ6YkI1X3JEa1otYjItRzFIS09Ocy1xUFRzR3dOSWpGYU1qSTM1SHRSMnZzV2lGZ0d6QWlfdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiSWJYaGh3bzhpSDFueFR3NkplaXE4a3E5aDc3TmtUaFpjT09vbEJTR2xoY3VEWGVBYmxJQ3p3WHpDQVJtY2VXdE41RE5ieVpqcWJ1MTF4bHl5WnhvWlFKMg?oc=5"
   ],
   "titles": [
-    "Anti-drone rifles used by the American Military Police at the Spanish base of Rota",
-    "India-South Korea defence cooperation: K9 Vajra, K30 Biho, trainer aircraft and anti-drone technology among 4 key areas",
-    "K9 Vajra, K30 Biho to trainer aircraft: South Korean ambassador identifies 4 key areas for defence coopera",
     "Finland buys an anti-drone system to protect the border with Russia",
     "Beyond K9 Vajra: India, South Korea exploring K30 air defence, trainer jets and anti-drone systems, says retiring envoy",
     "China Advances GJ-X Drone and Reusable Anti-Drone Defense",
@@ -1501,6 +1498,9 @@
     "내년 국방비 70조 첫 돌파… 2035년 130조원 육박할 듯",
     "정제와 저장을 한 번에… KAIST, 불순물 피독 막는 수소저장 합금 원천기술 개발",
     "'천검' 공대지 미사일, 올해 국가연구개발 기계·소재 분야 최우수 성과 선정",
-    "우주인 수송도 미군 로켓도 머스크에 의존…美민주, 발사 허가 보류 추진"
+    "우주인 수송도 미군 로켓도 머스크에 의존…美민주, 발사 허가 보류 추진",
+    "In Zaporizhzhia, the main Christmas tree was installed for the first time since 2022, but this year it has an unusual design",
+    "Shuluj al-Khair at the shrine of Lady Masoumeh",
+    "\"호르무즈 선박 피격, 전부 미사일·드론 추정…기뢰접촉 없었을 수도\""
   ]
 }
