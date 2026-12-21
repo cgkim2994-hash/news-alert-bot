@@ -1,9 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qeElRUENQdE1ZSGZucFNIaHZwUlNmbkJacFpfZHd3ZlNOV1hqeVpyUWpMWlhDZV9CUnBkZlBaZEFtMlJvS3VZamxSNHg?oc=5",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGWjBjMlE1MmhqRC1NNGp2aTRGNjBQUGh0NFE4OTQ1M29ybFVBcGtPVXN3bmdSaHdXenhBdDRpQmN4OGdKVXRFOGY5a2dtMHY0b0I5MFBpMUhPYUUzcVVqNkxzNGg?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yVzNOOEZOYkZjVUNMSE5ONncxb19Jd0dwdVlMeDZ2UzdvcXlLOHEyZ21YaFVSa2NoQ09nbk10ZlZnM1JkRGh1UnhzdklILXYyTllYX3liV3pLakU?oc=5",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZRXd6ZzZQZnRNMldhRGFTeEJCSWctaUF4Zm9Rc3E1UU10anRCMTNQRjNUZGk3TEFocm5DeU0zYy1ON2tUQ1piWFVDNExZMnp2SGo3dWxUQTlkT2I4VExJ?oc=5",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ITHJNQlVYakNXLVRGQ3FLZm43LW9EN0t3S29rLUhJTTRyRkRlWVpHSkNFNThBQ1gtNGFnSXFPMjNnN25nU29KdWJXMmQwRUl1TzJ4Mw?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiQURnbHB0d2JVRVJNVjlkWUVRYXUyQ2pubmJZcXBPQXFvcExjNDkxd2ZRVmtRcHJkemdwb2VibGU4WHJ1ejY3NXVXWEgyZlUwbUUzakxJUmxGZ0JaeTJVc1NKVndVQjhLcGFfbGp5Tk0?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjTXppb2p3UDNvbFlEblRscnAtY2JrTzdvYmJtc1hqN0JmQ1NhZFZvUE93Q011ZlZ1ajJHUTg5Sy0tZ0NNUGlNc3VaZ0VGX0lic1RCaTBsdVUtcWdWNlBqdUNyS242d0hKYXfSAW5BVV95cUxNbFJ2ckp6OG5UaEFNVUt1YUYwXzZsV2VzQmtTRnBWWGxmbTJ6ZzNTT1cxNHBUWnhwRlp4YkQybVo4b2p3TGx0QXIyS01hZlE2cjAtNHRNcEdDbnF3MHZ4YU15UWZERDI4R0Qzdm8xUQ?oc=5",
@@ -999,10 +995,13 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14dTBtUHcwRkxqZDNUSzUwQmppZlNoWEk5NjYxajJEQW56bU9OUmJOVlNUWVhRbzhQeVRUYVFwVktIOEZITjBDakZpLUxKdThLbmfSAVNBVV95cUxPNXAzMzZydk5ZeXBzMXZ2ME1xUHdrT0RZSGNjT3lEdjBSVDFMV2YyQWhhU3VnYkVpcEtxaXM1Ykw1Q1l4VmpHZEwyWWRQRURXdW1ZQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52S25jc2U5TGJTcFlhV1praXhocjNmSGpkTzJqQ2NpUms2YUxkdzR4LUFJS3NhS3hjZXdaNzU0VFI0SFE2cUdFS21SUjR2LUF6WUxMZldmRUZtbUNqRmpvR1dR?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VWDZWSUppSWgtbE9ETXlvUDRtbVFYNGdLUzFVdTJfcUk4RUh0aVhqUFpJWHl5MWZ2SFBnWFluQXJTZ0FIU3R4SFdBOFhQOTRhaEHSAVNBVV95cUxOVkFPb0ozdjl0UmFTVlpSSG5jRXFGdVlXSVZXNEFYTXhNN2EydWxQTFRBNElHRVFVMVEtTDRwYThHbUl1eEh5MmU2SU1jdWlpT2RGMA?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xUVZnOXVMWVl3RGR3TlRGdHRFOXZHSTRuOEpzeU9tWHRvVmJtaklKUEFTczhpSUVId2xKMFhfc05lSW9MNGpKdTNRZVRzSjAwRjY3MElzd0ZsUjVFRlU2bWpBVm5aTTZqTjhKVg?oc=5"
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xUVZnOXVMWVl3RGR3TlRGdHRFOXZHSTRuOEpzeU9tWHRvVmJtaklKUEFTczhpSUVId2xKMFhfc05lSW9MNGpKdTNRZVRzSjAwRjY3MElzd0ZsUjVFRlU2bWpBVm5aTTZqTjhKVg?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XVFNFWENiME54cmVlNTdWRkthbFJCYVV6NXNOZ3RfcUFrTTNMbVdvM2hSZXNpM0VZTWNpS2E5UnlQM3dtRURHdWt3a3d1WHlZSlI2WFdzaGk0N1hKVXBOejJvUVFuR28?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hd0cwS3NRaTB1OUR3Zkd0QjRhWXZiQ2VSc2hCUEVaQVBwaXdwcnFxU1VoVTNkQVNXWUF1UXJTWS0tXzYyQ09wQkhXc1dvMFlyZ2JBRUFpMWpKa2Q0TC1sNnRVbjhaZ3lU?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zbms0ME5qelF1R3RlWjU4WnczaTZlYVNfbWFXOVJiWkY5QkRERTFKN0JTdkh0Z0pzaVY0T3hFZjMzNGEzQVNuQXFFVnpHNlZwWW5fQmdUSWRJUUNjSEZBakxXTlVtWmNteDVYUmpnV0NRdlHSAXNBVV95cUxPM25rNDBOanpRdUd0ZVo1OFp3M2k2ZWFTX21hVzlSYlpGOUJEREUxSjdCU3ZIdGdKc2lWNE94RWYzMzRhM0FTbkFxRVZ6RzZWcFluX0JnVElkSVFDY0hGQWpMV05VbVpjbXg1WFJqZ1dDUXZR?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXOE1SUWhicFZWMURzSUFobjE3Ym1tREZuV2dWeVNMYld6MHRnR21CSzFuUUdiX0xKTU9RYlp0NjZIbmhjWTNSbW1mVS0weUpiYzFVM05FNUJKMHBGbVlYeF95MjRWOGF0QlExM9IBcEFVX3lxTE1hbjVUVHdhbU94SHlnTUZhcHpCOUxyNmpLYVJJZlB6cU95aTBlWHlVa1VPNlk1T2VpalZhUHZnQ0JfUkRDOFRyM1piam1LX3hqb3o0d1FSVTlTZU9UNjJRNzF5RGtYWXdObnJ1NThqOEU?oc=5"
   ],
   "titles": [
-    "다나와, 임직원 손글씨체 포함 ‘다나와 폰트 5종’ 무료 공개",
     "누리호 4차 발사·알테오젠 제형 기술·KIST 웨어러블 센서…2026년 국가연구개발 최우수 성과 선정",
     "지난해 국내 기업 순이익 26%·R&D 투자 11% 증가… 제조업 AI 등 4차 산업혁명 기술 도입 확산",
     "KAI, 정찰용 넘어 소모성 무인기까지..사업 포트폴리오 확대",
@@ -1501,6 +1500,7 @@
     "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
     "Denmark fields BLAZE autonomous interceptor on mobile counter-drone vehicles",
     "[단독]반도체팹·AIDC 뚫리면 국가산업 마비…“드론 방어체계 포함시켜야”",
-    "[단독]원전·공항에 ‘드론 방패’ 세운다"
+    "[단독]원전·공항에 ‘드론 방패’ 세운다",
+    "LIG D&A, 미래 해양안보 위한 MDA 역량강화"
   ]
 }
