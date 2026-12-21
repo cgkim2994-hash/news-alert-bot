@@ -1,9 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb1BGd2t3Uml3SXRIZzJYWFRMc2RQUUhZZFViSjY0ZGVHSV9jQUFDYjJQUElwZ3MxNmdTNEoxV0V6bWlhUzQybS0yZFowOG1pR1VWRDhpZHdzY3pYTGhlM0JjRzhQS084S0JzWF9IdEM2QnhzdnVVTmkwS0twbjI3NngwVUFwdjJ4eVY1bktsZmdJNG5mN0U2Y0pRQVJvakpnTy1acFpnTFgzdG1CSk5aTGtYZzRjcEZEZFE?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JdExGamk3M0FfRWdXZVdJdmxZUlNjbGljNTdTOTBhdlZlendaMGpibFAwUVNTYzJ0Rzh6R2lURm5fRkoyUkE1TjhmSlRkdWxuVUR4SmY0TmxQOVFtTV9ZYWM3RHBnQWNxNWliTtIBcEFVX3lxTE1uVjU4V1E1dGppdlZ1WGFmWUcwM3BEdFhkYk1Id3k5ZWpkV3RuREwyTTBaUFhEU2E2dDhrOXFTbE43LXdyZjNpRVVtVHptZkVPTFltVkRZNWV6SzV3NWdkU01KN002QWdzc2RLb2wzbDU?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pTVVHWXpxOVNKOTFqX1BpRjlWaFZYX2RXRnIzRzB0Y1FWeHBWVlhfQXMwalJ3ekVKVjdlUEVCbk03eW84M2l2MmNXeFR5VEk4THE1NDdEdWYzNDhVN3ZZTldveDRPeHp2Z1E?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IUUEtbXFuYWZ6MnBCcElwQkl6R2p2S0pKSmc3YzJ2bE1pc1FQNHNUY1p4eC1IQTNhYm1qWTVjMWEyZ21JVkRDM2NkZ0MzNU1OSG9xbnZEaDNob1NOMHpsUjMwUnE0VjdKYURsSVlsdlQ?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDYjZ6MV9UUW10X3c5aW9xZlRqYm5RLUFiQ0N1TE9mOGg2c3M3alFBMlY4XzljeXVDbXNLWVRhU3Zlb1hnMjNfcVFFZHlOOUMxUEYxVS1YaVRPclJWZ2ZDQWNkdDFRdEEwQllVUlN3?oc=5",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcENuLXBFeGZYamVOWjU4Zm5NME9XYk52c291angtelJXZWdVaVllNDNyQWZjYUNYTS0tam15Q1FuXzBDajNzM2dIZ085OU5saDBGMzA4WTM3bks2eVgxd2FYdWRMWFEzSFk5aEUwTTZsMWY4UTNYZDd5di1zQUxUT0xpQWV3X190SjN1eTJzTHptRURpX25yMFVyOHFER2FfN05jTWhNQ1hwdkVOTm1rbm9SbUlWcEVJdE44Sg?oc=5",
     "https://news.google.com/rss/articles/CBMiREFVX3lxTE1MdlVKLU5OcHE3UjYyc1pKcXdad3BGai1QcEFfc0Y1Zjdjalg3bng5c3ZIb0pnSzRFZmd2eVg2WEhiczRK?oc=5",
@@ -999,10 +995,13 @@
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zRlBqalRjNlAtSkxLMG92T0lrYzBnblJfWE5lYTcwQzNGTHItSTF0Y0ZKTy02cVZZMGZNMnBtUG54b1hPY085ZlJ2SQ?oc=5",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxNa21KOHpJRThkYVMyVGVYelNpYm12QjFPQ3ZDeXVDd3NSUkIweF9zdWFlQ1p6dUFjVlRSaGlmSUN5dG91QjFsdjNvWFBYeUMxOEV0ZEt4eHlna241OUlub2dGb0R4NDRsYkIyY2tYNi1fSHRKSTBTeTE5cHFtcWlpdkRheVg4ZW1xRzdVTlhlNFg?oc=5",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY3lGTi1GNDVfS0szOGwxMzdkVGVrQzlhQjJuRlNEX18wc0xuMlRWSFpMMnZHV1ZMWFpqeVlQZWFqeG1QdExiNHFhNTg1R0ZNUmR2YUlRc1ZKVXFnTWdCbzBXMXl2MXlEaURic1BIU0xKUTNoTXJGRVkycmZ6ZEc2MU1scTNqUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41MHhScGxPVFZJbVUwX2MteUN4ck40V2g1b2xaa0FaOG53eUtrR04tWEZvTXRPOHVtLWMzR2VUOVBiRjhjdk04MVJIVm43RUZGWEhJ?oc=5"
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41MHhScGxPVFZJbVUwX2MteUN4ck40V2g1b2xaa0FaOG53eUtrR04tWEZvTXRPOHVtLWMzR2VUOVBiRjhjdk04MVJIVm43RUZGWEhJ?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pbW9kYVRYUkY1UjJBLXR6VlJ6U1JVNFIyWGRONnFqbDB2MXVDc25DS05KUDZISVc1eWFHdWV2aDVPTG1lWHc1NlQ3N1VCRUhXdkJLWnU1SEJQYktoamZGemVXbm1Gbnd1UGNBai1FdFE?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfY2puaDg4QmFkMG9EeFJWNnJheG9DdEd1NmNwb3o3S1Y4QTBJd3JWMUpCZmJjQlltNlgwQ0pJaXFEaDk2aS1rR1VDLU9CZEdXcEtLbUpWci1ZSWR6NDkzS2VCMWZ4UTVOSjNfZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbzZiTldsSldWVzdVdmJNQ2w0QUNFNmRkcmxyanRNU1JFSnlnMllUSlRkVGxxWFBYbUR5cXNNZlJIR1FxWU9hVGQ5MnJ3NGV0cWY2LXdmUVFjUE5IeTFDWFdtaUZZMHpYbWRHMHRGdFZoSWhldjRQSUZ3TF94SEQxOUJLTW1KNFVkbWFqSDg5QjVZeXpfc0RrTVU1Z0pfbmJZSmw2Yk5LcFNOZmU5MHJocDVsT19NWk1mdUZqYWF5TGZqeEk?oc=5",
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1JY0t0TGxBZGh2OV84ZWFvT2tqSkRKcXl5dDgxeVJYR29fTEVKb1IwRFNHZHNSLXliVmV0b2VRMkwwU3N6ZHRlZ3c1eGc?oc=5"
   ],
   "titles": [
-    "Nga tung 'sát thủ diệt cầu' mới toanh - UAV Geran-5K Seeker 600 km/h",
     "노션, AI 사용·비용 관리 지원 ‘AI 커맨드 센터’ 출시",
     "오픈AI, 챗GPT 팝업스토어 운영 ··· AI 에이전트 ‘닷츠’ 소개",
     "콜로세움, 日 합작법인 ‘플랫팝’설립 ··· K-컬처 IP 기반 글로벌 커머스 본격화",
@@ -1501,6 +1500,7 @@
     "13화 현대 전쟁, 전략 물류, 그리고 법적 방어의 구조",
     "우크라이나는 크림 다리를 파괴하는 데 자국산 미사일을 사용했다고 주장한다.",
     "우크라이나, 크림 다리 공격 관련 세부 사항 공개.",
-    "제17보병사단(번개)"
+    "제17보병사단(번개)",
+    "대구 수성못, 11일간 빛의 정원으로 변신…성탄절 밤하늘 수놓는 드론 400대"
   ]
 }
