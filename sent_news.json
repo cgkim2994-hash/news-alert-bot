@@ -1,13 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyOEtaMEpfdjQ3RDY5bTFJSlVKVUtPbjBNY0NfU192a3pIVE8yWHlDYUVsVDZpWTRJeFFVdEFJTklRenhZTlp0SGthTzBwNDA1YXJOeTk5N05aaEYxVVlzM3M4ZE02R3RG?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0R2hMb1hjZkNMekRxVVBuUmZfbnY2QzJvLTdWT3RjZEdsUFB6b1NRY0taUHJteksySl9tc3V6LUhISUhta2RfVWd1eVlxanYydFF6RjVWanhFZXRiRmdpRk5JX3NhUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIR0FOT3B2VGFid2dqeUJ6MXdyMVBHdmJ3a3hLREFJY2QtNUl6SkhHZUhzNUxGMFkwbFRlVnVUS0ZrcFp0V2dKVEtfcjZJU2RKMlRtSWs2UU9uMl84NllHRGZ4a2dad1BsNFc4?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfcE4wR0Q4WC1XaFBiMTFmTndQM1dZcF9lcmNOZE9pYnFKSjNkZTUtb19weUpRdHdpQl9PSTdxM0x5MDVxLXM0NmF5MzhoQUpYN204RGo1SWc3MlBfeXhDMlVUQ1l4RjhoOFFUd2hn?oc=5",
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZVY0Sm44WWJyYXJhQlFPVFllb0twMGRnMWtqdHVraVl6Ul9xTERxU1cwTW53cWlmdWxSV1YxUlFEbEQtTHNOSTF2M2tHdjNQSF8yWWZzN0RLS2lrYWVCLXNPbVN2bW9TS3lMRS13djV3aEt1Y1oyektvbXU0SlB5TGd0YTduNVVKTUxhUjV3?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE83RHJMTGNfX1NJa3c0dG1YUXhKTDYxVy1wMTdXWmYyaUtPWVh1UDB5ck5BS0ZJVTVnclN2SGRuMG1EejJMX2dQNC1iWTlqbldFaWZGMXA1ZmF1M2lLaGQ3MWhYTWVJRXg5Q0VEekZR?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0X2kxa0pCcUIwT1NjVGZvdFJIQ0R6X0lVVmRaVnkyWjJJYUtTWlBpc0RRUmtxZHJlaVlTY1BOa19tenljZmh2NlU3cWZKQnRjb3BzUVpxWEg3bXpEeHZmZzF6ZkVzZ00?oc=5",
-    "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBjc01VY1ZzLThVMTF4bU1DTXdIbkRZRXMyZnd5bDdfNjIwbnQ3UHN4ZFJITnJvLVpHcWR2ZlIzRTJOZw?oc=5",
     "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qeElRUENQdE1ZSGZucFNIaHZwUlNmbkJacFpfZHd3ZlNOV1hqeVpyUWpMWlhDZV9CUnBkZlBaZEFtMlJvS3VZamxSNHg?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBGWjBjMlE1MmhqRC1NNGp2aTRGNjBQUGh0NFE4OTQ1M29ybFVBcGtPVXN3bmdSaHdXenhBdDRpQmN4OGdKVXRFOGY5a2dtMHY0b0I5MFBpMUhPYUUzcVVqNkxzNGg?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yVzNOOEZOYkZjVUNMSE5ONncxb19Jd0dwdVlMeDZ2UzdvcXlLOHEyZ21YaFVSa2NoQ09nbk10ZlZnM1JkRGh1UnhzdklILXYyTllYX3liV3pLakU?oc=5",
@@ -999,12 +991,17 @@
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUtSTGxKWjhjZDE5bEZ4U0lRWmk0RHdTOVk1M3hXVFU0aG5KSUJac0ZwbEhVRmF6NkhQcTBGUk1rQXQtU0R0clNmWGNDbWxIckxidG5LZDFVZlZkR1hITWg5bXpoVzViNFduUGowZmxjdkd5ODZTNjdhOHpvYXk4M25EUWtzY2syNWZNSENuUEMwVTZJRTNJZk5fck9oSV9wVGRz?oc=5",
     "https://news.google.com/rss/articles/CBMikwJBVV95cUxPQmtnUVphWlM5c3owdFF3VUVpYlcwbWFnNVB1Xy1IMElkOUF3NllIbGZSeG53UEstYXYzZ2ZNMFdyS0tIMEJ5cHZIdTFFckxHbjRsTUw1cndOMVFnWHpOS2JXcGE2WWxLX2hNeUJwZFhVTHdDZ2k5RjJjc1lyeXlwNk9KSW1ZS0l6TTNtYlU0Z1hDeG01YjJrYXZOZXhrUlo4RHVDTW9jdFpmLXlkYnJSdVFETlhoYVR3WXlhTTJ4OWhTUUp5QzRqX0ZKZjJtVVcwYV9Vbi1nRThMTHQ5RnNPM2xGOUlSX1VkNjZEdHMxTDVHMml1Y0VOQjFuLW0xdEZaSFZjS2RWUVNULVh6bkhIMlE4UQ?oc=5",
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeWk0Vm8xajBHVkF4MlRyLThaQ2JfekZYa3Z6N0Y3bmx0dlgzdWZ6a1ZYRndndkJGbTJpdGNnaHVnMWJpcWtUR0hLZE1mRjRSR3N4WERhTkR2SUdobkNjZTFQX2RsaFlEd1RvWktKMkhLVkd5YWZmbXNBOURodVNka1BUSUxpVzIzX2xEdkZmeHRpdFVTZ2xVSHlkV0YzNURGTzJETXdPa09HUDdfQm1zNHBZdnVTVnBsRkJjcXhUVmJSTUdwY0haZDA0c25yT2ZlSl9LbHRjWldKYjZ6T2lIWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRGlkTDFwS1hSTzExQnVlYkVRb2xBelU5TXlFZzJKV3ByZmtUOUcwZGJTVEZJOXFtVmd3UFRrVnB2UkJOdlJJNkJoQUFJQ05RVHpTQU0zSXJQZVZXczRUN01PcDZjdmhldTVDUVZlaXFYcnpYa3RNcUowd0lEWExnelRsUGlJSHJXcHhuN08tMEZVVmU3bnJlYjVwZ1ZMZy1YTm5SV01NY1ZRei1LMmQ5a0xwa0tmZHhEbFZYUU9zVTZjQnFB?oc=5"
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRGlkTDFwS1hSTzExQnVlYkVRb2xBelU5TXlFZzJKV3ByZmtUOUcwZGJTVEZJOXFtVmd3UFRrVnB2UkJOdlJJNkJoQUFJQ05RVHpTQU0zSXJQZVZXczRUN01PcDZjdmhldTVDUVZlaXFYcnpYa3RNcUowd0lEWExnelRsUGlJSHJXcHhuN08tMEZVVmU3bnJlYjVwZ1ZMZy1YTm5SV01NY1ZRei1LMmQ5a0xwa0tmZHhEbFZYUU9zVTZjQnFB?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUNjl3T3NIV1NqSFpianFobnhWRnRpTlIzODRUZ2xLZUJjM05oNGFkYjAydW1GYTVuY04yR2FoQVNaaGhibm5lWVNzSDVPTzJtRWtucG5NbzduRnlmb0tYUEFrXzBqNDg?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xZVYtakJYQWFXWVRhU0RoVTZZSlBhMGh2a0d1UEpEOHJBUGhwQWxkdE5BdU1STTE3VEEwOTU1R3J1OUxmcjZvZHJfdU84WXZZaEVXU1g4UlpOR01iaGpZUkpIQnF3VTg?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12WF9EZXpwcVN4YzVOcXlVWXAxcXFjSVppSC1MbTJBNnkxY1E5c3BDSWpXdk5iVHhoV1QyWGZGcVVvVS0zbkwyeklJelU4UnVJb0c2M0w5dWZaYVd2aVlwazhFbjJGLVk?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcUc1c2J1a2MyYVJLWmRJTkZtMHVibDdyTTBpU2JYZlV5T1VOcl9NYnkyQTBvR1hiWWVrQ3Q4RGpBV2owNVhZQXhsOU9Na2NreDFjcm9MOVNUTFZoeTJBWmVjLWJFaG1wbFBPd3dGc2lQY3VGTDA2NkpGUk5wOElLUXMzMUN6MHJaLWZnaUJnOFNGZHVpVVlwVFRjemdhQjZCdE1JNFY0UWNZdHh5ZzJ2R3hJb2VmblBsRUE?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14dTBtUHcwRkxqZDNUSzUwQmppZlNoWEk5NjYxajJEQW56bU9OUmJOVlNUWVhRbzhQeVRUYVFwVktIOEZITjBDakZpLUxKdThLbmfSAVNBVV95cUxPNXAzMzZydk5ZeXBzMXZ2ME1xUHdrT0RZSGNjT3lEdjBSVDFMV2YyQWhhU3VnYkVpcEtxaXM1Ykw1Q1l4VmpHZEwyWWRQRURXdW1ZQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52S25jc2U5TGJTcFlhV1praXhocjNmSGpkTzJqQ2NpUms2YUxkdzR4LUFJS3NhS3hjZXdaNzU0VFI0SFE2cUdFS21SUjR2LUF6WUxMZldmRUZtbUNqRmpvR1dR?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VWDZWSUppSWgtbE9ETXlvUDRtbVFYNGdLUzFVdTJfcUk4RUh0aVhqUFpJWHl5MWZ2SFBnWFluQXJTZ0FIU3R4SFdBOFhQOTRhaEHSAVNBVV95cUxOVkFPb0ozdjl0UmFTVlpSSG5jRXFGdVlXSVZXNEFYTXhNN2EydWxQTFRBNElHRVFVMVEtTDRwYThHbUl1eEh5MmU2SU1jdWlpT2RGMA?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xUVZnOXVMWVl3RGR3TlRGdHRFOXZHSTRuOEpzeU9tWHRvVmJtaklKUEFTczhpSUVId2xKMFhfc05lSW9MNGpKdTNRZVRzSjAwRjY3MElzd0ZsUjVFRlU2bWpBVm5aTTZqTjhKVg?oc=5"
   ],
   "titles": [
-    "서울 광장시장에 고흥 겨울 바다가 펼쳐진다, 고흥 굴막포차 미식 팝업 개최",
-    "[오늘의 스팀] AI 병사들의 RTS 신작 '디필레이드' 판매 1위",
-    "커지는 방공시장…한화시스템·LIG 레이더 경쟁 본격화",
     "다나와, 임직원 손글씨체 포함 ‘다나와 폰트 5종’ 무료 공개",
     "누리호 4차 발사·알테오젠 제형 기술·KIST 웨어러블 센서…2026년 국가연구개발 최우수 성과 선정",
     "지난해 국내 기업 순이익 26%·R&D 투자 11% 증가… 제조업 AI 등 4차 산업혁명 기술 도입 확산",
@@ -1501,6 +1498,9 @@
     "In Kharkiv's streets, residents feel hunted by Russian drones",
     "Korea Drafts Law to Let Airports, Nuclear Plants Jam Drones",
     "A municipal worker installs anti-drone nets above an area near a supermarket in Kharkiv",
-    "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents"
+    "Russian drones have turned this Ukrainian city into a kill zone for its few remaining residents",
+    "Denmark fields BLAZE autonomous interceptor on mobile counter-drone vehicles",
+    "[단독]반도체팹·AIDC 뚫리면 국가산업 마비…“드론 방어체계 포함시켜야”",
+    "[단독]원전·공항에 ‘드론 방패’ 세운다"
   ]
 }
