@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pTWhkZ3RPVnh0R0dQaXRYWk9JXzBWa3dhZk16VHUxZk84em9oU3pqTWRIMFQwUVExX0I1STFibWVWSHJYMW1mQ1l2TVBkQnJZeW1HOEQ3N01TNzNuY1ItYW5kRE96dVRaWVRhdU5DcEkzWUE?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Za3QwRUs5N0pDemZkZHJxeGttVTRDZE9zMUZfd1c2MGpRTTRIbkpBMS1zYTYyRVk0bTJ6SGdSVjJUS0JoQWx2WWV5bUhQVF9aZTJCamRPM1BnQ2dCM3c?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hMmhab0xzNFUtRDloSjBvdDBJRm9tM25XckdWcTRaMzRMbEhBZmNUbldQQkdIWDhFZ0ZKNXFsUHlUNmlBbllsSzNSM2NHeHVhZ2R6cGU1UGxjZlhXejlwa09BaTBaU2J2M1E?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BbjZjbTdHQXdMUUNKTS1MM3JqSEJGUkRSSll1N0JJV1RiWmpBOGQ3dDdrMFlCSktLZTcwa2JzVFdjMWRtdW1KQ0hzeXgzcEk3RWZBU21uMkNoY1Z3eDB1Mkhsemg4NzRPejNQVGh3?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kVTFhUGloZjBVV1dJWTd3VGV2Q2poTGZrMHhreC01dDJTVVY5YmxYT3dvMTdfd3BqLXJidGNZUERNajdWZmRwdm1OQkoxOHZXS3pPZ1FVQllPbmF1X3hZYU5oRkVRMXEw?oc=5",
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nYWVsUHJsUVc5YkpQRHJpcWpZS1czOUl6UktiWkN3YzFIX0hBUlhEb3UxemdsWDlzSkRVMktzbTJZQnNBWEFKU0VqZHM2QQ?oc=5",
@@ -999,11 +996,12 @@
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Lc0RqYWVRdnRHZE5fQmlVRkhudVBzdTQ1MUVPajRpNmNOZFBXOTJDSXBSQ01Rd0oxdUJhRmtrbVZ1WFFYVk9VaTJlLWMxcEtlcGRGQ0Z0SGxtR0xlSEhMU0d5THg0QQ?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ORHRpQjYzXzBxbVpoTmNtY0xXbFd1U1NVLS04aG9ENC1vTGg5S0cwMFRZY0pLaURDZ2Z3aWRCdkI3UzVNTlM2WXd3UUtZU29OSlZ0cDEwV1ZTQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vUFRrNGVjWmNrak9Yc2lZZ2tFcXpYQ3FXTFNtMy1WZ2M2UGlLTjBpTm9VZGVpdHl6ci0tNTRuSW5QNDNZSklBYU9qQWs4YzhVb25Z?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqdDEyZEFsajQ5ZDVTd29GQW5lSDlnZDN3MV9qdnkzd2NsUjAxbHFKV1FiM1RlUUJObU5GV0EyUEFFZXU0UXZLd0lUcDRNWjlyUWNGcUpLSEV3UElmLXVVdElPU0JGa2c?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqdDEyZEFsajQ5ZDVTd29GQW5lSDlnZDN3MV9qdnkzd2NsUjAxbHFKV1FiM1RlUUJObU5GV0EyUEFFZXU0UXZLd0lUcDRNWjlyUWNGcUpLSEV3UElmLXVVdElPU0JGa2c?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFNyMm1jbnJXRERMX2c4MkhSLWxpd2RiOWNXXzFqWDM5MUF1cUFESzBUZkc5LWpSMFNrZHJyRTNhSUE4aFhWR2s1X0wxRGxGZ1hQWmdscUJDdDlZVnNrUWVqeVlXdDJlcmR3d0NLZ08yZmpoUTlUQUFLTGNuNnF1LUVReVZ6RTYtZTRjVVRMQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRkpidDZacXpBS1pDazRuaHRXXzAwSEowSW85R1Y4cmkxOV9Pc3RXZk1SNzN0RnUtRzlBb0dtVXZIN3pIVXVDREtoTGlKdG5uZThsUU55VlUtRllWQXVuQ3c0MExqV0NUa09sejdBRFNtSHRZVVdKa2J4bTBaWGk5UmpaeGtjdTYyRDFmVU41VlB0UTVjSHU0eVRpZjZuSjRseXRlNmpkdTVwcDgwNGdEbUc0UFJ2YWJmbl96TDJId0U0cVcwd0g2dzFn0gHKAUFVX3lxTE1GSmJ0NlpxekFLWkNrNG5odFdfMDBISjBJbzlHVjhyaTE5X09zdFdmTVI3M3RGdS1HOUFvR21Vdkg3ekhVdUNES2hMaUp0bm5lOGxRTnlWVS1GWVZBdW5DdzQwTGpXQ1RrT2x6N0FEU21IdFlVV0prYnhtMFpYaTlSalp4a2N1NjJEMWZVTjVWUHRRNWNIdTR5VGlmNm5KNGx5dGU2amR1NXBwODA0Z0RtRzRQUnZhYmZuX3pMMkh3RTRxVzB3SDZ3MWc?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3ZmROalM2LXIwWlRNS2dRMW5uQXhiaGd0RF9sUFV4SmxhREt5M3VvVHNmdWlBbFg0RmdJWGg5aFRqOXpJeGxvVGVyRmtTazlnNUctSzcyN0VmQlYtZUE0OU1DQUo1YTRzR1pwUnpyVXh2VTM3VTg3TdIBeEFVX3lxTFB3ZmROalM2LXIwWlRNS2dRMW5uQXhiaGd0RF9sUFV4SmxhREt5M3VvVHNmdWlBbFg0RmdJWGg5aFRqOXpJeGxvVGVyRmtTazlnNUctSzcyN0VmQlYtZUE0OU1DQUo1YTRzR1pwUnpyVXh2VTM3VTg3TQ?oc=5"
   ],
   "titles": [
-    "내년에 육군 2개 대대 '유무인복합부대'로…Army TIGER+ 확대",
-    "육군, '아미타이거 플러스' 평가회의…\"2027년은 미래 부대 가시화 원년\"",
     "미사일·드론 위협에 다층 방공망 부상…K-방산, 중동 시장 정조준",
     "육군, 드론·로봇 결합한 미래형 전투부대 만든다…2027년 2개 대대 첫 전환",
     "[장중수급포착] 아고스, 외국인 10일 연속 순매수행진... 주가 +1.37%",
@@ -1501,6 +1499,8 @@
     "美 산업용 로봇 시장, 연평균 4.3% 성장 전망… 한국산 상반기 수입 186% 급증",
     "시리즈벤처스, 포트폴리오 53개사 누적 후속투자 3595억 유치",
     "[분석] '수출 비중 33%'…LIG D&A, 수익 체질개선",
-    "한화에어로, 저고도 무인기·항공기 대응 대공포 ‘천호’ 3차 양산 수주"
+    "한화에어로, 저고도 무인기·항공기 대응 대공포 ‘천호’ 3차 양산 수주",
+    "우크라이나 F-16 전투기 편대가 전투 준비가 완료된 항공기를 보유하지 못한 이유는 무엇입니까?",
+    "In Parliament, Mittal seeks anti-drone shield along Punjab border"
   ]
 }
