@@ -1,10 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wQXRGdGhSbHBoakZYdGh1X1BadVptQjJWNU1fMENVQVpNbHgzeWZ4Z0N2Z09QelEtb1hhZWFOMGVGTXREdjRUbmN4WUdWaGxQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBXRjZORk5YUkFSOWRVLUhhZk5GTUlQU1JRLUZLSmUzSUtBTE9BM3RIa2l4VlRicnFNMnB3VUFrdmFDekN5Qmw0OFFfZUdxWEJKSS1CcmRnOGJIMVpTY1FwNHB4Yw?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YWElTaDAyWFlzZkVjNmJzMU9RaUJZWGdXRGg1V3h3aW8xTTh3T1dXQ2xXQUxzbzBHa2xRREh5MjAwM1RvYmRtc0w4UDF1NFRkeDJtcDR2dkFLdzRGTDNmdjV4N2JGb011RDJn?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jWjZFRVQzNnhmd1JtanMzT1RESTJyczZ2eU5zNW5pZHRnaGNHRW9lbDYxbHVISkYtRFk4MXVuR3BSX2pQQTZ3RUx2YTJ6Tk1SZExSR2h0eS1Cdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tYVg4bXQ4cC1oRk9wdFZTSFRzSndNLUUyMVZIdjFDbWhWWnZyNm1XaFQ3cEZ6aENsN1luUnRyNVVNT2U3NGUwMkFDZGxlU0dad2lKTy04ZzRjQ2VmLWFVX0tJZkU?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rdy1GX3c5N3NaZHN1Q0RKWnJyV0RzczRXR1I2aDlUTG53dnBUem5GTWN1QjBXMFlaYmdTY2lCWkp5OV90dTM0dmxvb0pkdWpEdHVXMEhoTlB1UQ?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSdnZpNGVBT211aGhoWUZMY1h0X0JFWjc2dElCT1lVX0k4cHFpdnhGYWlFb1NicU5yYzhzV09BT1A0SGZXM2dEQ1dyaWMtV1BEaENsRmVYLW1nZw?oc=5",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aUW9zVjFKZWcxcWM0WXgwLXJYaDA5d3NVN3Y4NHB1QkZ4a29hOWZYVTJtbjVEeEZlMVhDX08weVlQX1hEd1F3YVlEczhYY2t1QTc4?oc=5",
@@ -999,13 +994,14 @@
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVmdTYlprai1oS25yekU4MThiYnRvQTIyRUQzRmh1c3h4WjBHN09HdlhXUHU5ZDV6cG0zemxyeWMxckVhZW9CUnhucXR4UDlZS3Zndmo5NXdFbHVGU3VlbjQ4NndqSW1XVFRWaXFZOHRGUk1tOUxteHg2ZlhkSmVfTmxISElsWnpwb0xOeU94RUNIRGxsNy05ODdOSUp0Wm1Za0E?oc=5",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVnJqSHZmWXJqcWJzekZVdTU2ZXZpY1RONzV0Ym1VZkozaUdkWlNkRzdILXIwQWM5TnltU2R5TFQzeHltd2kzTnU1eTFZTHNQdWdidHluV3FHQzBjNDB1amFvck1fWHhDX0JyR1lPdWxpdEhlTnBjOEZnMGlQMlM0YkljLWdzOUtDc1hnRDlmRmFOLXFaamxkRllVakZwaDVZbFYyXzJNNmJ3TjRZRjRBODBIWkZmdGhtSGlKbDE1c3ZKZw?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6OFF1ZzJvUkQxbnhjbTR4Z2JfeWpIbllsczlwQUxxenViWFdvbENhdnVsN0xUTm0yV1BERzI4bU14S1VGclJaS2RwT1lZeVNtQ25DQmN0bDkyVTc1RXB1bmdOeXQ?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VlRwTGE1R1dYRXluTS1VTlhJTmt6VkhZS0pyWjhSWnRMQ2VZTVplMnZSbXlOQXNPOG81cUQwVlVaS042NERSZm1NQ1VXMXRVS3ZRY24tcTBOd1dWMTN6NGFMbk5ndmJVd0t4MDd2b05UVlJMSmdN0gFmQVVfeXFMT2poWkhjQnp4cjFnXzRDRXFHRlkzOVhPZDFKQWx5N3BwSERjVVNnNHh3Z000TlBBUzFLdEF3eE5LQWtraEh3TENiM29zMnhTWGltMllCM1hDSW1xUkE1LTBxUVIybFBn?oc=5"
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2VlRwTGE1R1dYRXluTS1VTlhJTmt6VkhZS0pyWjhSWnRMQ2VZTVplMnZSbXlOQXNPOG81cUQwVlVaS042NERSZm1NQ1VXMXRVS3ZRY24tcTBOd1dWMTN6NGFMbk5ndmJVd0t4MDd2b05UVlJMSmdN0gFmQVVfeXFMT2poWkhjQnp4cjFnXzRDRXFHRlkzOVhPZDFKQWx5N3BwSERjVVNnNHh3Z000TlBBUzFLdEF3eE5LQWtraEh3TENiM29zMnhTWGltMllCM1hDSW1xUkE1LTBxUVIybFBn?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFTGhGMDNxaU1McHlFQVBYWVFLenl0dTEyZ1NoTXh5RnM5LV80NVNkRnJCMGxHN0ZDZWRiR053VWFCTEdZUElEejBVMDFlX3lsNkpaalN4QjEzVTk2UDRIWkNLMFBMRW51dFhYNy1B?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBicURQNHFDTGJXWVhqdjFwUGZSWVhJUWpxdGlhMF9Za0YxaTgyNXlvc2xOT09lWHV6OEVpQzNRaVhIVm9kdVl6d1FCQUVCNURFOFRHV2FB?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BdTY1ZnU3QzhHT2gyQTF5ZVdGLWZidWNZREl4YTdNdjBleUxTdVFFd1h4NERZV2lmZ1E2ZlkwXy1HZDhXeXFaM0RPRDNURHhLUGlBazF0ZVVTYXplaGU0Qi03V3MwSmhJR2FFblln?oc=5",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4yYUMxdjlhblZGN1V5UHZuWVV3cGVPdFVlRHNlbTV2R1BMX3dQekctc3B5cnZNZ2VsdTNVNGpMeU5GYldoMG1VOEYzMlpYUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9NT09oZTdNYXFPcHR0Q1FxNFZRUzBzZXU1TF9nLTJaZXlJWmZucVV6ZC0wVE4taXVMMENnTmg1ZnRTTDJlSjdNQ19Fbw?oc=5"
   ],
   "titles": [
-    "디캠프, 스케일업 프로그램 ‘배치’ 9기 스타트업 10개사 선정",
-    "쿤텍, 가상화 기반 로봇 보안 검증 시스템 시제품 개발",
-    "[제6회 국방로봇학회 학술대회] 초청강연 1, 2, 3, 4",
-    "‘국군사관학교’ 품는 충청…자운대 본교·육사 이전으로 첨단국방 허브 도약",
     "軍, 보병 분대에도 자폭드론 도입 추진…드론 전력 공격 분야로 확대",
     "CISF tests desi anti-drone shields at ‘ABHEDYA’26’",
     "Bangladesh fires at drone entering from India near Meherpur",
@@ -1501,6 +1497,10 @@
     "조종자 증명 면제 드론, 비행금지구역·관제권 위반 427건",
     "미 국방부, 대드론 기본서·방산 공급망 보고 체계 공개",
     "New anti-drone measures planned at County Durham jail home to notorious killers",
-    "3,000대 드론이 수놓는 정미년 '붉은 양'\"… 부산 수영구, '광안리 M 드론 × 레이저쇼' 새해 카운트다운 공연"
+    "3,000대 드론이 수놓는 정미년 '붉은 양'\"… 부산 수영구, '광안리 M 드론 × 레이저쇼' 새해 카운트다운 공연",
+    "방산시장 문턱 낮추는 정부…중소기업도 대기업에 도전장 내민다",
+    "'케르치 대교 절단용' 신형 드론…우크라, 실물 시험 거쳤다",
+    "스카이오토넷, '방산혁신기업 100' 선정",
+    "[특징주] LIG D&A, 6% '강세'⋯실적 성장 기대감"
   ]
 }
