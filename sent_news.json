@@ -1,12 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KUUlDbHhOMVR3d29QNEdrTEppQVN0R1BTd0RaQWY1c1VBSXZoT2gxNDRTdXFaNWRzTVNCZnZNc1FlWmo5NGJ6SVlvME1KcGhIRTF5U1h6SWpvQVU?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0UlVXeEZhNkt2dFd2dVNSQ0VjQ05mVnlacmJGMWpGS3htVzR2czJXNUlmc01RVjdSVVNLeGFxcGl4TEM1RFJuSmZkdGRCekRwcUd1a1VIWFZYT0VxNE5lS29VaVFVdW9tWDNZ0gFvQVVfeXFMTUdEc2VVZ0lMWlFyMmowTnVlUGdlZFJ1X2FPVkZpc3d1M05BQ3pDZTBGUkpOc09hS0JkeFBUUTZlN0NfbWNQM3BHMHFPM0RBWWYtRWx1VXYyTDNfN0szaloxY0tvVUZ0VXQxRk5BU0lv?oc=5",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJQ3FzMGRYbDcxblBTZU9iZm5tbXVaeHI5eTRHMzNNcVZEcThYZkNaeGR4WW5sZlc3TG0yN2htQ0lsTVJsUVlJaWpWYUs?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjT2JYaVVrVHo4UHZzeFFiLTJqZU5RS0tWQ2VRcF9XanNlRkI5aUd3c3V0TWQxcFR0OFkwdGVRcEhRWkJiMWhLNGxJSkVzaFlpN05lQW5fRXdxbjdxMHI4ZFN6Z1NHdkU?oc=5",
-    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9sOU9nS1h0NGYyTzdkeml6U1U4cTB1cEhpbE1CWUNpWFdzRXRTWHRmZmZyNkx4b0R6c005MXdBRE1MeXlZT0E?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Uby03Uk4wd08tVXJQM0N0UDV6Z0gxNVcyc3JvUHFZNEtqcGItenhiaGY2a1VUS3lRV2d0UU14dUFxMUNYN2pqSHZGV0pubkE2WW1iN3ZZVUowdDNhSFFlTFNpVXUwWWgtUTNuM2NWRFc4ZWZtYUE?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmam5QdjhqXzM1LXRYZ3Z0SG5xWUY0enFTRDMyNWZkQ3NwY0dPYU0tY2FQdzZKMkZxdENwekJUdW5pVElJaGQxOEZkNWppQXpNRzdhVjBxdlhsWVhPM3RldkN6azJndjFTcEpTdGR3?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtNVAtWldnYmhpd3BIQTcySVBWU1g5QlZBbDZ3TEV2RlFxQ2FKLURSREpyR3E2TkpqYlQ3RkdqM3o2YnhTVG4zNGJRX3YtUHdaZFFKU3B0RnotRnlhaktlQlRyZ2ZoRnljSVJOeHU0UTgtYy14UlHSAXhBVV95cUxQNV9EYVBMLUE0aElCWGswVTJuSDE0TFB1d3Z4RGJWWFRsSjlYUWZ6Wnd2dWI1b2dqNENpVk45OHZDd1Y3eXFzYUdEcUdyUWVfeWkzRG5kQzRZQmlZRGxHWlIzOUVDX08zcUVzcHFXdXdETXE3RS1uRmw?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE5vN2ZDd1dhZnFmckhKZjZLM0FySHplVzdpWXYzcEd3VUN0aXpZVk9hYkhyN1RVQl9xaWZ3WE52Q29VUm9ZazJCWnJOQi14UjEtTHJpeGVDQm9Bb0hyenRKcTNwOVJNbmx4UGdz?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ySm04N1VaRmp3a3FfUFVldGZ1RGo2YVZ2VmV2bnpxbmJ6QjlrMGxvRXVxY1FGemxPWldKNzR3WlFwU2ttLTF4YVFaeFVZajhMdmNsOGV2NEFtX2ZsN2drUUJaRjhVN0FGeThr?oc=5",
@@ -999,15 +992,16 @@
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5YLWhKZ0paVjI2enN0ME84R1dzZnZzcmN6Xzg5ZmctTVJXMFRvdE5KMmR3NVV1RG5DUVFRNEJfSlcyZ1RJQjVzUnFLbw?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nbWc4b0ViaDZ4TTFRRV9hMkdIMGZJUWllYzIwRVFESGNUZ1NiMVpnSm9sUWc5ZzFPM3RMbldWUUFucWd5cjl5ZU5Vdnd6VVFjcmhtVEJzb2c1Z9IBYkFVX3lxTE5YaXAwTUlnRHp3Q2k4RG83dHJIRUQ0eG9Kc01VSTdURHdHYmcxMFRvX0hhSktybmhVenZjNHdSa2xxdVhGYW9pbXpDNE1MRXJlY0hOcVhJSV9aVDc2cVhkQTB3?oc=5",
     "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBWNGppYmJjZUxKWjhISUpPWS1YcjVNV1hMRVI4OEpIU2g0dnktMUhpMjdkUDZydWhuRnZjYlg5Uk9XRjgzdE9JUnV2Rk1LWlE?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MeXhROUVuRU9aU3JTZ1hPQ3BEMlNib2ZrYVJwQ2loSEFfd1hvTGtPNzNRcERXanRBS1hJcFB4SnZqT01NT2lvNzZtZU53RnBCYW9RTmRvMGE0UHRFRTBYdHJlY0VvTlRHdUxtSjdaY9IBc0FVX3lxTFA2RG1yLTl5SFVhdWpKQlRzM05DMnotMW1DZWZLeGtNbk9PX1RoQ25iZVI0Ukpjbmt6bVVFb0w1RFhjYVYzSVpxOTNsU1g5U0NlQWVhRF9meXdKMU9aOVkyTzEwNW9udWNJbWFzOG1SSUtfQkk?oc=5"
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MeXhROUVuRU9aU3JTZ1hPQ3BEMlNib2ZrYVJwQ2loSEFfd1hvTGtPNzNRcERXanRBS1hJcFB4SnZqT01NT2lvNzZtZU53RnBCYW9RTmRvMGE0UHRFRTBYdHJlY0VvTlRHdUxtSjdaY9IBc0FVX3lxTFA2RG1yLTl5SFVhdWpKQlRzM05DMnotMW1DZWZLeGtNbk9PX1RoQ25iZVI0Ukpjbmt6bVVFb0w1RFhjYVYzSVpxOTNsU1g5U0NlQWVhRF9meXdKMU9aOVkyTzEwNW9udWNJbWFzOG1SSUtfQkk?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iRHdxWXRRcUdRak5OSEVSM0R1X0Z4TGVpbndPUFVhRTJnYkc1VkZpVGhReTEzZ2RsRHFlc0g4Nm8tWTZGdXpSZmNXbXVJOWVTWGc2RUFzdkVJbTRfRFJWd0hha05OQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rT0x2ck45a29WSER1c09uRDd6cHBTSjY3UE0wb0E4ZXViSXRxRXl3TWQ2bUJfc21JOVZ4dUZHSE5jUVdIVHJHZjRhVkE5dW1ZbHFFbU5CT0t6VWotMm1JMGp4am5vd01LN2VGeG1yYXloWVk?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hbzhDVFc2ZjdibTNGblpJUEhEN25sU1YxeTFrWmF3b1ZCNDA5YjJsYzNOMnlla1pfbW9WUE5fVHZnVVdHMXVPOV9sM2hUa0FCbzZjd09JcXVqUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hbDY5N1Njb3V2ZHpKYlVkY1VackVUU1FnMGNiUTk3TlBqMFlka1NHQ2lUUld6b09RUzJ3RXdjRTJBOUN6UTEyZUV6Nnp4eDJ0a19Xbk9nN0xzQkRLNGtWQi1mLWFEOWVIRkpV0gFuQVVfeXFMUGJiSTRkcXdvOHd0NkJUS1BiZXhOY2cteWlOM2ZNMDA5QXAxR0JGZlhCXzNJeG55OHJCS19pT3ZkbWlkUFZ0ODR2aEc4andCNGF0eXVZQVRza2o3SkRwcnFmU0xleHBCRE5uVV9vR2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxNblhzMGhsU293bDE5eW1JV0E4MmR3clpTT1FnM0VJR0JOUE9lUU9VbDdvd2hldUY3em1OS0tNem0yQVdfT1hsa3c0bEpLRWFnYm1qaUJaOGkzaTRnVlZES1lXM1ZBNFYwWENjekh1SjlWeWcxdlY0Q25ZVG5uZkRiUDBn?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPRVUwaTY3NU42WVJRU3NXNGtSWkVGQ3J4ZmNfeVJmc0pFYXFxVmZqeFF6U3ozcWJJT3FZUG1SNVJpMlVUdlV0RXFYUGZlSEhya2tsWmNxYlMySzE2dWh0YW85ZGxuTEVZaHhHSXJB?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTFlkV1VtZnN4VGFpOHFrU29Iam93TWp1QVhONG1LdFpGRG1rRVZNRG9pWFoxZGFQZDRBSXhYNWhZVkN5ejZaMG14dTgyYTM4QTV3UXdQX3drd184SFBleF81MGx2bm9tdzdXbUZTWWgwSlcwQmo1aHZZY3BsbHB0RQ?oc=5"
   ],
   "titles": [
-    "KAI, KF-21 개발 사업 최종 금액 정산",
-    "Ondas 주가, Cyberhawk의 드론 4대 동시 운용 승인에 7.4% 상승",
-    "독일, 올해 87조 원 규모 무기 조달 사업 승인… 연말에만 30조 원",
-    "2027년 몫 18대 조기 인도, 폴란드 '오소리' 보르수크 생산 가속",
-    "Cyberhawk, FAA로부터 드론 4대 동시 비가시권 운항 승인",
-    "모퉁이 너머 조준하는 총, 우크라 헬멧 디스플레이 등장",
     "30화 드론은 전쟁의 무엇을 바꾸었고, 무엇을 바꾸지 못했는가",
     "부이 “관계와 기억 잇는 소셜 AI 에이전트 시대 연다”",
     "밤하늘 가른 누리호부터 유전자 교정까지…세계 최초, 최고 쏟아진 한국 R&D우수성과",
@@ -1501,6 +1495,12 @@
     "김규하 합참의장 “도발엔 단호히 대응…강군 위해 전력투구”",
     "\"27년 새해는 여기서 보내야겠다\"... 송년콘서트•1만 명분 떡국 즐기는 해맞이 행사",
     "31일 밤 광안리 드론 3천 대·용두산 타종…부산 새해맞이 안내",
-    "\"강릉 정동진보다 5분 더 빠르다\"... 드론 1,800대까지 펼쳐지는 새해 해맞이 명소"
+    "\"강릉 정동진보다 5분 더 빠르다\"... 드론 1,800대까지 펼쳐지는 새해 해맞이 명소",
+    "2027년 기업지원 R&D 통합 시행계획 발표… 첨단·제조AX·지역산업 집중 지원",
+    "행복도시 광역교통망 확충 본격화…8개 신규 도로사업 추진",
+    "박형석 마스턴운용 대표 \"좋은 조직문화, 제도보다 경청에서 출발\"",
+    "충남소방, 드론 활용 산불 조기 진화",
+    "2026.12.22.(화) 증권사리포트 \"글로벌텍스프리 - 물 들어올 때 노 젓는 중\"",
+    "\"홈쇼핑에 드론 384대 뜬다\"…GS샵, AI 넘어 AR로 방송 혁신"
   ]
 }
