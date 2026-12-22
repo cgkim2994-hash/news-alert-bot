@@ -1,12 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VVVIxaW8zLURTaDlOVFUwNy1iWmU5THVVcExad0VNc0dqRjJhM1BnSE9DbXdkaGx6UnJLb0JwdEZZb2xPUTZieUdLR3FlMlpENWFVRllVU1RpakJ1bnJEOUFKd0JrS3Fw?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE10S01MVGpDX01mWFYxaGhabTZNYUpCMGpWajFLNjN2VUkxWW5Icmw3dUdEb2NNdHJLYzFDUmV5RTg2WlE5Zk5KUHctdmJUbDg3YU1WR3lmSDM4d2I1YUxIbEh4aTJjWXdCREx3QzhHdm4?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHTVhmNURiOG56VkNfOVlRRUhhQWg3Q19LTmVpVGE5blhPSjFHdDlKVjdUX2ltdUtTT1ZYd2Vua1F2SWtWZVVrX21Fa2RuU0k4TEg4NFdWS216ZTB6NnhReTRvQW1xeWN1?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Mdy16M0R6bExoSnFWMXF3ZGN6QzRHUEd4NlRwZFlvcUREZks4S0dweDZ1V3pmRHpiYk90dVgwLVZaZnl6cHFuYlkyUzZ0S2JzcWhxSU5oNDlySl9uRzB6ONIBeEFVX3lxTFBkOW4tOVgwLWxoamE0dEFZOWdRVUkyYVEyS0QzTGFmWHdUT0UtRlk5RlNzVy1odDZPdFVRVGJGb29HNmFKY3lyTHUxYW9lcVp0QWlZOWc0TVp4X0JlbnZFNTJmZWtKZFBqeVdldGZRVVVqd3VLUGluOQ?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1RODktaW5EbG1FZW1mXzNUNHpBZXRTdWxLc1JRRmFkQk1USHVNc0g4VUhHUmR2N2VtMXZ3ZGp5M2dNdVh6ZDRkY3ppM0E4YTVBRGlVUW53SU5YRk5hSEY3eHVJZTBQOThVUERrNU1Mdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5IMzA1VmZINWhqRUNLalE3VVAtenRfWkdWZjBqcm1DTnpabm1OYU85cWd2RF8taFhyYW11V3BEcUxqdk0?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxObDA0NkdocmpLLUhVRVd6eldPNVlFNkNpNy1YbENXQmE2SW56dC0yRDhSZUxiM3prdWM0bHpxc2RTTFA3b0hIODY1OXRwZ1NRTU9HQU9PcHRsMmlCZThJX0FWSEdMcDVrM2xhLWJVOUpwbHk0LS1ySUZPUjRDNUl2bU5sV3JFS25IbjVncjdSdXpUNTd5SEhQQVlIbTZUcl9wZEE?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VcVc0RjAwVHRXM19WQ2J6WlZrVWtTaWxkQjhzVUE4d2pEMVpkWG04cVZjUVZCTEFMNE9wYnhKUHRXMkZ4aEdRWjZ0MUlnWUlCakllTTJqeGlybHdyMnFvU0kxLWRYWnhOSFdGOQ?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeC1tZXdQcGdRdHZlc29YdHN5Y2lIRGV1MFFpUlRPVHZzaW1JR0hlYUlIMEtHNUxyU1NTaGgwdGo5d0YyMUtwUWtlSzVHcTl2VWYyd1drcmIyTlBkS2dKUkIta3RVSEttZ2VMSTA4dXBiVENnYUVGLUNlREJoRm1sQ3lB?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvUUxmWUZBTEwwZ3g4cDR6MWJSdlNFY3U3T0NSdzJYZ3NHQ21aSmlJNHh3U1BPRjIxWHB5ckUtZGNKWGliM0xGS0g1VzdkSHYtaE1DOUljcFhkRVRhZzByMNIBeEFVX3lxTFBReENyQkwxZDhNaUtOSDk5SFdhOHY4Nlhlb1pidTh4dWJyYllNUWNtdVFTSWZoX2lHS3VmclBxR2FTUjMxUlNDd25XbVgtUkVLUUl4NTFKeWtWMVh0cjlaYm00S21vT3BNRmRJbUtMcTkzaVltY3dQdQ?oc=5",
@@ -999,13 +992,16 @@
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PZ01UNFQtRWNSM2JuOXhhaWZoZGJxbldYN1R0Q2JyTzA5VDloQTRaM3BjUFVWMVJiZVloM2EzSU82dWhFTkM1cDQyRXNyaTlEc0ktQUxKYU9vbkF6VnBMMEFKUTNsZ2xmeVdV0gFvQVVfeXFMT1ZycjFTTTVGOFdmZzRTZy0wN3VIdUlpZkJOTUVYWjZPay1ZV0xQM3JhYWhNNTlzVEd1WGEtUlh2anBHR3FXQzdPUG4yRG54RGJXTjNWeWE5Nng3M3hqdGNfNDQxNUgxZkpVdUVuMnlV?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zZDhKbHVIbzFfbElLSmszcHdqR2hZY1NyZ1RxOTVSNzJwdE5iVTlYbVVtN3VqWm8tZGQ1b3ZOQ0V5SDYtXzhWRjFFdkVkZEJuVGMxN25kZE4tSldHbEppd1prM3E0emM?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sUWhaeDRlS21KSHFEUTV0N2szMHlFSHlnNzdzaFA2ajU2SHpkNWtlakVYdzY5UmVvZHJPbFoyU2MzRGV1Ry14STk5cnNfQ1hiOUhFSjE2ZUs3cUstSk5YZdIBYEFVX3lxTE1sUWhaeDRlS21KSHFEUTV0N2szMHlFSHlnNzdzaFA2ajU2SHpkNWtlakVYdzY5UmVvZHJPbFoyU2MzRGV1Ry14STk5cnNfQ1hiOUhFSjE2ZUs3cUstSk5YZQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBuaTB5bU5jSl9nbTdsN3ZYUUkydGh6cjhIUEZxc3MtWl9aVkRIanFGb25PNEM2ZjFEbFlKQkYzeWxCM3Uta1EzdkxR?oc=5"
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBuaTB5bU5jSl9nbTdsN3ZYUUkydGh6cjhIUEZxc3MtWl9aVkRIanFGb25PNEM2ZjFEbFlKQkYzeWxCM3Uta1EzdkxR?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wX3FKNFBCb3ZWamZZUTI0anhmcm9ZaU0yZ2hFTllhWEhOZk9rZlhEZTNpdGFwTUx1Tm11Vnp1alQwd2t2bDA4TlY1VFI0WDRyOHI1OTg0T1BzaWRTRUx1S21iZEljZk0?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Yb2tINFlNVk45cmtWaHdvVFlXamx0VkFneTZHVnhhNjlpQ3dLdWR3MUdlZkYtQk9GRUtZbnU2ZXlncFBOaTlwTWVGTEdSWmFvYTY0d042Unk0M2xWOGY1UmVNeGRuRlk?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85RFZsWV9hU2VacjlhRzFEY2F2Y3VRcXdKMWpHMlBmWFBwQ3c1RTVwUHlzWU40cGYtT0g0ZlVLWlkwZW1NYk5sTmhLMkM3LXNZVFpWOEE4TEtEa3NxZzNsZ9IBYEFVX3lxTE85RFZsWV9hU2VacjlhRzFEY2F2Y3VRcXdKMWpHMlBmWFBwQ3c1RTVwUHlzWU40cGYtT0g0ZlVLWlkwZW1NYk5sTmhLMkM3LXNZVFpWOEE4TEtEa3NxZzNsZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4YXJqX1ZVbk9zLW1DYm1PQUxxaksyMHFraG5DNHBWcUZRT253aEsxSHlvd2tzNnUwZFlhLWVRU0JldThNUnR1cVd2UWNNU1dkQ1pVOHhYM3JKWTZUQ1lCbtIBYEFVX3lxTFA4YXJqX1ZVbk9zLW1DYm1PQUxxaksyMHFraG5DNHBWcUZRT253aEsxSHlvd2tzNnUwZFlhLWVRU0JldThNUnR1cVd2UWNNU1dkQ1pVOHhYM3JKWTZUQ1lCbg?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCR1lEUFF3TnpCS0trN0NMMHNYc0wybjIyWk5sMVBpNVgyazV3LTgwSWpfQzVLOU5nTllRdmYxQnc4TlZqUW1tYWRpRVZIZi0wWWhkaXA0ZEdoTFVXeHgzMdIBYEFVX3lxTFBCR1lEUFF3TnpCS0trN0NMMHNYc0wybjIyWk5sMVBpNVgyazV3LTgwSWpfQzVLOU5nTllRdmYxQnc4TlZqUW1tYWRpRVZIZi0wWWhkaXA0ZEdoTFVXeHgzMQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84MmNLT2hmajZlV0dpM3lBd1NxX3NWdFVQMXpwRjA0ZG9uWmFKWmFBTU45UjRjVlQ5TDlVWGIyMUZCNXdLVnVsTVpDMmVwZzV6VXNwaURUcU5HV1R6djM1T9IBYEFVX3lxTE84MmNLT2hmajZlV0dpM3lBd1NxX3NWdFVQMXpwRjA0ZG9uWmFKWmFBTU45UjRjVlQ5TDlVWGIyMUZCNXdLVnVsTVpDMmVwZzV6VXNwaURUcU5HV1R6djM1Tw?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wN01vR0R4RE1TOGxHUU90c0x2OHhFM0hRWHd3aUUxbVNpajNEWXNaX3pNVDN1NjVBTncxc0FMNDRfRFNxQ21LNWo2M1R1UlhWZWZ0dlY0S2Flcm1sNENfanVONHpzdW5m?oc=5"
   ],
   "titles": [
-    "[오피니언] AI 시대, 데이터 보안 경계 다시 설계하라",
-    "스마트레이더시스템 \"방산용 레이더 공급량 100% 이상 증가\"",
-    "인하대, 인천 이차전지 기업 40여 곳과 인재 양성·기술 지원 논의",
-    "제조업 저탄소 공정 전환·AI 인력 양성… 경기도, ‘2030 일자리 15만 개’ 로드맵 제시",
     "강성태 부산 수영구청장 \"12월 31일 드론 3,000대가 광안리에..'2027 정미년 붉은 양'으로 새해 시작\"",
     "우크라 합작사, 린자 3.0 무인기 1만 대 조기 생산",
     "전북소방, 전국 유일 산불장비 특교세 14억 확보…진화차 14대 도입",
@@ -1501,6 +1497,10 @@
     "행복청, 첫마을IC·괴화산터널 우선 추진… 내년 2월 예타 신청",
     "김포시, 소방서에 수중드론 무상 지원…사고 대응 역량 강화",
     "[기고] 글로벌 무기 이전의 재편과 K-방산의 과제",
-    "종교의 경계 허문 건축…경북도청 신도시에 문 연 고운사 녹야원"
+    "종교의 경계 허문 건축…경북도청 신도시에 문 연 고운사 녹야원",
+    "[쇼츠] 美 MQ-25A 1천408㎞ 첫 장거리 비행 완료",
+    "[속보] '曺탄핵규탄' 집회로 내일 오후 2시부터 연세로 교통통제",
+    "창원터널 내부 승용차 화재…시민 대피",
+    "[청주소식] 서원구 국민행복민원실 현판 제막"
   ]
 }
