@@ -1,7 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSdnZpNGVBT211aGhoWUZMY1h0X0JFWjc2dElCT1lVX0k4cHFpdnhGYWlFb1NicU5yYzhzV09BT1A0SGZXM2dEQ1dyaWMtV1BEaENsRmVYLW1nZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aUW9zVjFKZWcxcWM0WXgwLXJYaDA5d3NVN3Y4NHB1QkZ4a29hOWZYVTJtbjVEeEZlMVhDX08weVlQX1hEd1F3YVlEczhYY2t1QTc4?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsTVlKYk85VU1qV21GTGdoU19qSGN0aEN2Nnh0aEVORlJkMW5FMGtUa1lla2FmSm8zSkd2dnRld0RpV1d1X1Z0M3NSWHBubW9HTmYzSzVvR0pES2JFakVZbUFMT3JSZnFxdHZQetIBa0FVX3lxTE5yWWJVV05vdmh4NzBpTERpTW1uU0RLZFZ3RjB0b295NlVScWlrNGdsQjJVZkNSaTduUXk3VG1NajRVQW5DdXMyNkR6WDQ3T0hEUjZVUWs0ZUR6YUpvay1NSDhIVkEyM0F2bjgw?oc=5",
     "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOZ0s1WGJRR2FkTWtDNG40Y0ZuQmVrS0ZlZW14SHB2OEptN2ljUEg5TFJLUk9IdTJXalQwWGlzVkMyOTlEQ2xMcWQ2OGROOEtyMlNWNUJ3MzZWNkJZSHdXaTY1YmxSelZzSmJLTXJpN1Nwd1pXUVRfYUlYNjlBM2tqYzhjRlM0aW1IbnMwb0Vfa01VN3Npdkh2VXVfaHNTTHVzSlhJWjJVUjdQOGFPTHg4UzZPeGtVN19MNFF3Z1hCMG1vR28wOHg4d19CUnlTVVF5dHJRMEc1UlJIOVNSUm9YNHlHaDVrY0NnNjk5UXZkUnhvTHVxb1Y5V0NKeGRaWWtDLTRmdHNoZU9lUVZiUUJSelVfMmNrbFllakdNU3hRVHA0VzNGckc5clMtN3AtU09NX1ljQktsTXRqbmpPMUNWTklR?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kaVRfWmhYTXljS01nUUExbmNmX29rZGVtTURqTkV1TEJnVkJVbGIwR0Z0VjJnc2pneGJlY19YTXR3NzgtS2tIQ2hWZlBqUmwxNHdWQ184WHZOa25tR1Jiel9uaUtzcTB6dFE?oc=5",
@@ -999,10 +997,11 @@
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BdTY1ZnU3QzhHT2gyQTF5ZVdGLWZidWNZREl4YTdNdjBleUxTdVFFd1h4NERZV2lmZ1E2ZlkwXy1HZDhXeXFaM0RPRDNURHhLUGlBazF0ZVVTYXplaGU0Qi03V3MwSmhJR2FFblln?oc=5",
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4yYUMxdjlhblZGN1V5UHZuWVV3cGVPdFVlRHNlbTV2R1BMX3dQekctc3B5cnZNZ2VsdTNVNGpMeU5GYldoMG1VOEYzMlpYUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9NT09oZTdNYXFPcHR0Q1FxNFZRUzBzZXU1TF9nLTJaZXlJWmZucVV6ZC0wVE4taXVMMENnTmg1ZnRTTDJlSjdNQ19Fbw?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UZkdMUEpaN1BqRGJIaF9CRmxJY1Z0TEI1RjdHVjR1ai1ZR3c3eWRIOUp5Mnk0QkxwRE9UT2llZjJYX2o5RUREOUlnSlRONE04TEhiME1SWmtXZw?oc=5"
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UZkdMUEpaN1BqRGJIaF9CRmxJY1Z0TEI1RjdHVjR1ai1ZR3c3eWRIOUp5Mnk0QkxwRE9UT2llZjJYX2o5RUREOUlnSlRONE04TEhiME1SWmtXZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50MVRTX3NUVnBkeVdBSm1Wa3d4Zl9aa29BU2ZnNUtOc1QzaXA5UEF6NTRpekR4ZlpIcU1BUldzWTBxZTNTNHd6aWVLM0JBdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdS01ZzVQaEJWUE5BTUExVHF0YzZMRG1hNmhMcFNmYjlVcTNHMWtDeG1fQmFsWGFzN3dQRS1uN2h2WnZyX0V1WEFkUW5EYTA3am9GWjlPeUFvR1ZaTklpY1ZRNGxiRGRVNVZscjJ5WU5ZZHd2WlFMR0JuRVgyemw4SDFJZER6VUhy0gGcAUFVX3lxTFBNRDVFSHZGdnFUQllsWWx2bE0zN3h5N1cyWjdpYUtZcTJqZ282T2ZvYVlpWi1JWE1xVkxfTGRwYVE4VGxOYzBTLTZiY3dYS0d3QktrU3hTTmpRb0NUb2EySnZBWTQ3bFVqakljb1BlV1l0SjN6ZTluR2VIdmhYMzNiQWdYNFBXaEFwVHdtZDROSmt5MmphNXNWWWU0MQ?oc=5"
   ],
   "titles": [
-    "軍, 보병 분대에도 자폭드론 도입 추진…드론 전력 공격 분야로 확대",
     "CISF tests desi anti-drone shields at ‘ABHEDYA’26’",
     "Bangladesh fires at drone entering from India near Meherpur",
     "Israel Increases Export Licenses for Anti-Drone Systems to Ukraine",
@@ -1501,6 +1500,7 @@
     "방산시장 문턱 낮추는 정부…중소기업도 대기업에 도전장 내민다",
     "'케르치 대교 절단용' 신형 드론…우크라, 실물 시험 거쳤다",
     "스카이오토넷, '방산혁신기업 100' 선정",
-    "[특징주] LIG D&A, 6% '강세'⋯실적 성장 기대감"
+    "[특징주] LIG D&A, 6% '강세'⋯실적 성장 기대감",
+    "한화투자證 “LIG D&A, 천궁-II 수출로 실적 개선 본격화… 목표가 72만원으로 상향”"
   ]
 }
