@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kV2ozWjFBUGpZYzdGUkdySmVCVEZmNGlUYjAyOFpzOFBlWXdjdTFqRVJhSXN3VDcwMFN4NGEzbDBNcGNQYUVOZS1lcnJHZ25VYl9pU280Q1czbDRT?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4azRNdVdkZFBXaDU1RWZYaHFJWFo0bC13bWJOODBVLXBiWEpKVG9Vbml1ejFTWVFwVUFhRVJvYkszSnozd1NNUFF0Q0VxdW5BSklHUGtYbVZLSVRha2xWcHBnMDlwNTJfZXYxaUlBa1E?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lZWs5U3dSeU1ROEtfWEJnREZ5Y0VsclU0R1VSSC1nc3lfbjhPN09nRnZ3UnVQRW1hV0ZpVjRTYUVBTllrbjF4VTJxYzdxd0ZXbWllZHN5Umt4c0I5d053UHhyTy1nWG4zY1ZXWEJYNGs?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE9say1EQkZJVy1XQm1Gb2FEUXhQdlJQZEUtWGtub04tLVp2bXNhYmU1dkJtQ1lMMkZXeGJtLWlZMU5lVnlGVGZCRXM5QzdLRWZxRUhvbVI3U2dtTF9mUVRnZ0I4bUxXM3ZvZjRxelBSY3E?oc=5",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tSnpuWjJjamdGYzFrUmtNTmxzXzhlR2EwT18xOUh5VWN6dnUwZm5hakdRLXJXbUlUNWFUNFU3ZmZoSWZsb3RiRnRMc0ZpR2JDdmg4?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BbW5PSzE0bmREZHhSTkdQZlRsRHg3OGNpT09yRVBYS2g1T2p2SkwyTXBrcnV2MEgwbnY4bVU2dkV4RnFPeElvRUdVLXg1N29idTVkWjhfOXpnbVFvdm0wTTdKTjBldUlLUHpRVQ?oc=5",
@@ -999,11 +996,12 @@
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTkFVTlA2dkZQNWtXeVlycEhRYUZZMWh3akhhT2xaZHJJeU1DTVFEbGpJYS1UWHFkNVNwbmZ0WTFXbjFGbi1mY3lablZGQmdlZUlKdS1XYkFLUnpFNjcwaHhuMzVfQ2QxOU9WM280Vml2X3hpbkVBbGZyaG9uYXVXSDhpY2JiTUZxQUlQOVRUVjdTVExLdjBBZW5SU0NUc212U1oxeGZlYndRSHhMSy13VmxGU3p1S0R5MzVmZ2FuakxCMV9nMHlscElCZzBFUkUxdDNCYkdIaWxqNTg0ckxKadIB5gFBVV95cUxNeEp5TmEydFJCYnJ1RlhqbEk5a2RUUG5sd3h1aTVkQl8xLXF1VVpVZGttQlVwQlVjcXdSaVY1Qnpmb1hodndLNGpyWTRiR0dEWVlVVEVmSThvRnBKcWFWYjNWS1E2eUJoa3RQV1dkV1c4NmVydEVNZktOVFdzdmJHNVZvLVl3QVVaZlAzMndtRzAzYlR2MDhIUzUtMm1oSHUyaG4yc1JlQ01uUldUN3hKdUdYN1E2MjJDb1dRVUVNWlZXTGEwa0JDYTZyMXd5U05JQWVxdFJxc29OTTZQMDNwUEpJMVA5Zw?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12Q3FPV0hOYjNWdVVHNUZydGt3cWNGXzY4bGhMTTVmZS1fUHo4c0xVUWZXSTRoNjR5Mk9RTFI3YVRHRjN3RmYtaG0wR2taLWdKeGhXSTNTNlZUQ0Y4UHFnMzlGWU43OUk?oc=5",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb19URHBUTmFROHhtY1UyQkJHQmlVc2s1TmR0OGI5Umk0R1ZRdUlvUlJnMk1HWURFYy1hMV9TRThsU3poXzdJbG5rSFB4ME9GaWlNck5xTWt6QnRUMmFIRjJmbG5lNDNsT0F3RUhVYnA4RXdfenpLYWVrZXlVSVFtM0ZxLU1fYjkzYXZVbDBCNTcyejZxN080ZkVWdE1TZjdCVVBkdW9MVVB4VFpTVFlHZGZoSktsN2JVTWtDWGI0aWE?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wMUd5a3ZCdTEzTUNKbFpDdWgwU2RTLWRyYllnaGxLVk9Lc1JVbkNrOW1TWGwyRmxlVjFWTk9BM0MzeUV2Y0dTZHdBM0p6LXFkMHBYTHA2a3V5YmYxYjV6VQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wMUd5a3ZCdTEzTUNKbFpDdWgwU2RTLWRyYllnaGxLVk9Lc1JVbkNrOW1TWGwyRmxlVjFWTk9BM0MzeUV2Y0dTZHdBM0p6LXFkMHBYTHA2a3V5YmYxYjV6VQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5KdDZtMXloLUp6MHlDNU5HV0g2LVZLVEw1Y1FQaGtZdjB2S0RrdEV4MnY2OVlCS042aGQ0dmNaSVZ5V0pXU2c5T1p3?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN0U1dGdubm1WeUNsU0lIdlZyRVB6cHFiTDZjNWM2Y1JPSUE2NjdBZHp4dkFCWkRHc1NyajVBd29rSVNtdGV4TmQzVEV3VHBxRWFTcDRmUWxzLXZwbHlrTE9YYldRekZhY0pLYlhXTVBNdGR4b3Z2ZmFHV2hFUnhVYTZxV1JoSnJ2NnowTWE1ektFanBmUDBpNi11UzRMV3Raak41by1jaTFrT1AtVlNxRGprbUtGbEI4czYzamRkbTEyNHh6MG1LWHNmd9IB0AFBVV95cUxOWFNEM24xRlZPX0l6STdCT01TS1gwVURoTnl1YzZMUFpuX05zWmxTcEYwbjhLeU9uQjZGMWlxODUteFB5RWNESkpEZ0QtU1AtaHZ5czZ3NXgzWWQtc1RYQmdBWFdDcG54LWg2SkdSZWowUkJuVlRqaF9sb2dWN3pObEtzSXZnbXRmUzFnTDM5eDM5aDl2dHp6ekNMU2JHMml5T25jek1Hc2JFYTNtaFZFWFFVT3Z1Rm1MQVNKNFQ0dklkRlJvTHNYRGhOdjhOa0FK?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRNjZPQ0QxNlp1cEhUX0xVbnRlUXBZUWNHblg4dDkwcS13M0cydlV0MldKWEpSWlBMbWJkZGRXMHIxcG9UNnRGZkhVc0JkS2Q4cC1qZ1BoMVJqbU3SAWBBVV95cUxNbHA5NGxBRFFFZjZiLTJIV0ZXQjhLMFg0SHdndmJQLUdUcUhyMmNoMkRnTVd6RTAxSHRsVjlQQ0xLZ1IwMENvSUxUTnFtSTgtUG9zUFFmbjRaZTQ3OVBxUUQ?oc=5"
   ],
   "titles": [
-    "Iran's military chief warns next conflict will cost US more",
-    "Iraq sets school enrollment targets of 100% for primary, 70% for intermediate",
     "Iraqi military office chief says caring for families of martyrs, wounded and terror victims is a national duty",
     "Iraqi lawmaker says smear campaigns cannot erase martyrs' sacrifices",
     "Iraqi border forces down drug-laden balloon in western Anbar",
@@ -1501,6 +1499,8 @@
     "[2026 핫이슈! 보훈 분야] 2029 인빅터스 게임, 대전을 세계적인 보훈도시로",
     "Badal seeks anti-drone shield on Punjab border",
     "CISF discusses AI, Anti-Drone technology to strengthen airport security",
-    "Morocco Plans Smart Surveillance and Anti-Drone Systems for 2030 World Cup"
+    "Morocco Plans Smart Surveillance and Anti-Drone Systems for 2030 World Cup",
+    "Bomb hoaxes to anti-drone systems at airports were on the agenda at conference of CISF, operators",
+    "핀란드, 영공 침범한 드론 추정 비행체 격추"
   ]
 }
