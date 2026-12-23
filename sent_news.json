@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mT0NNb3FIVXQ4LUZLS3BJVGlyRENiMWpBY3dpMlNORmwzV0ZVa2ZCQ0ZxLXExN29JaVA1MFBSQUhOWHZNTnBZYUNZMXlDZG9vR1NXZ1RIT3FqdE8zZEJob3JKWEVaNzRsTTZz?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUOWtROVc3a2JrbG1ZTXJVa2QydDVaU3plX0JTMFJmTUVNX2Fac2MtdTRrblRrNTNUdVEyT0JyUHUwTWpHLUpPWi1JVVFXUkFNRDJSbWdKQmVlc0dhNzVpSlBQYXNfdUU4Z0Y3VXh4Y3U?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UZzNaRDRESnJWVDhPLTQya3Mtd0piNHhYS3hpeVo2SEV5cWcwVGRwdXJrZk1fM1RSZXRmb2xPaHJtZEJUYXlkSGVDSTE3UExPNEpYYXcxTzdTVkE5M3BSTFoxUzgtZFpVQXRtbg?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTFBzc1hJMVJBY0tQOUd2VVJESXdzaGZqVWxJY1BmbC1lR3djanBaVVBBWDVsNXVCLWhoeGJPRGRHUExLT2dBU1ZwQ3otcFcyOTdHclNKVzFBQ0N1dW5JVVdmbXhFWlRfczBGVno0eEpRVzZuQQ?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNT2JkdWxocXYwdTVhMTk4THoxelpaYjZqMXNIb0gwOFpsLUNTaDZ2R2dScTN5a1FMZWVxblktclFmOC1XQy1vcXRuM2FMVEtKUEtYYXgyWnprVGU2QWN0WUEyeXliVXp1blEyTWtpM2g2UmU2MzRVc0hjbTd4U0U4UVljaUJJSW9NVlNOYS1SWVluZ0U3TmhTVGZYSQ?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LTXpBU2NCbzRSYnNVQm5kcE5JLUd6VnJhMkNKQ0Z2SW8wd2dDX3BTZ2xHYllmX0RKZzJqNldBMU5XTGxzQU50OFlPU3RhSHJ1ZVhtbnJDVGtEOXFibUE?oc=5",
@@ -999,10 +996,12 @@
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16R0VzSXpyTTNKYjZQSl9xMW9CdFJvQ2Q3NkFZSUU2S0lwMzd3UUFKdjRsTUs4eUxORWYxNndtMjRTSGpCVDREWFlQM0lzTDJqYzNsM192YkdhRXl1WVhWek9FZnpFWkhj?oc=5",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TOW9Hd0JKSEhYY1lTeVFNOTlTUm93WXNJaHl2RV9rY3d1d3dRdXBKdHBTdUZlNWU5V29xOGdDZzFSTU5pQmFIa1k2cUJvcmszbHpucW1hRHk2WjNQMEpkR2R3?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QZHpjaVROTGFfR1hhalZrMWJqTC1pMjN3bDZfV2N3VElGQVlwRzM5QVdDV0l3N3Fza0Q0TTRUM2IwOFJldFU2UzBYZWVzcDVlSE1ndzlyNUhvS3VSUU5DSHJBQXNUeUdYNjdMTnBLLTBxOERudkR6RzRRc09pVEnSAXNBVV95cUxOM1Q0QWx1ZldZREs4S0JaX0pmUjAzOEdOQm1UMlVDdVVyQzhwRk9wTm1WVGdmVGk4T3I5RlNtdVdRSGw4M1BqOGpyUk82eFFkZ1kzOG1lb3FYaFFsQm5PVWYzUk94YjZ3QW5zRDV6b19seWpV?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zWF9XcTNxdHRMRDBpWUZYU3V6Z2Rmem04MEczWm9ac1l4TFNPRXpfbjZXb2VINXJXQlZRclFhdVNHaFNhQnlCRDhmbFpTLXRzeTBpTWZfRXotcW8xNTdGM9IBYEFVX3lxTE5zWF9XcTNxdHRMRDBpWUZYU3V6Z2Rmem04MEczWm9ac1l4TFNPRXpfbjZXb2VINXJXQlZRclFhdVNHaFNhQnlCRDhmbFpTLXRzeTBpTWZfRXotcW8xNTdGMw?oc=5"
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zWF9XcTNxdHRMRDBpWUZYU3V6Z2Rmem04MEczWm9ac1l4TFNPRXpfbjZXb2VINXJXQlZRclFhdVNHaFNhQnlCRDhmbFpTLXRzeTBpTWZfRXotcW8xNTdGM9IBYEFVX3lxTE5zWF9XcTNxdHRMRDBpWUZYU3V6Z2Rmem04MEczWm9ac1l4TFNPRXpfbjZXb2VINXJXQlZRclFhdVNHaFNhQnlCRDhmbFpTLXRzeTBpTWZfRXotcW8xNTdGMw?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zdUVseUVCeUdqelRKQzFzLUM0a3pZUTRnaW9SVm5scWJDM3lMRnVqY3A0bm5aRWtDV0tVMVhnSlVNUTdUSjZaT2w3VTNqS191OXFSU216dDAxNkpsdTc00gFcQVVfeXFMTTF1YW5kU3VRSVlOZENKR3NERUxyR2tILXlrcXExRktUZlJ0VDJkejBrbl80aUVrMENVZXcxMnB6Mm5Mc2VkY1VNbXo2OHlfVmNEc1h0c1BPU0dtcE8?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS2RuRFBTSjVrZEVGOFJOSFJjZUlBSkVSVVRkT0FDbzROcWtRMF84dV9ZdGkzNE1wV0o4SG5rVS1wTUc5bXkyRGxmUmlKVzJZWDlyVnVYX3Fud1Q3SUtENk96LWtMTWNQMHRrR1R0RFJmXzNCckgzOUlxbzZYY1hpR19jcWdJckQ2eWhHN3VXWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TZnFaUHc4QUpWLVNZSVpWdVpSbG8zT2l0NmVzbGVwc3ZmM2pydWxOeW9rRFhJejlzOWpSbENvTUxEZFZ4aUFycno1b1BwNm03UVZGWjdFdFdTQ29xNElxLdIBYEFVX3lxTE9TZnFaUHc4QUpWLVNZSVpWdVpSbG8zT2l0NmVzbGVwc3ZmM2pydWxOeW9rRFhJejlzOWpSbENvTUxEZFZ4aUFycno1b1BwNm03UVZGWjdFdFdTQ29xNElxLQ?oc=5"
   ],
   "titles": [
-    "북, 노동당 전원회의 확대회의 어제 소집…새해 국정방향 토의",
     "앰코테크놀로지코리아, 송도공장 테스트동 준공… FDI 2,661억 원 투입",
     "부산시, 서부산스마트밸리 통합관제센터 구축 완료… 스마트 안전 산단 전환",
     "전문가 모여 '소방드론' 재난현장 미래전략 구축",
@@ -1501,6 +1500,7 @@
     "‘통합 시너지’ 대한항공, 내년 영업이익 53% 증가 전망",
     "포천시 '국방자원→첨단방산' 대전환 승부수…경기도와 방산혁신클러스터 유치 총력",
     "'수사의뢰' 한다던 '지방이전' 지라시, 이번에도 85% 적중",
-    "발언하는 강신철 장관"
+    "발언하는 강신철 장관",
+    "공정위, 대우학원 부당지원 행위 심의절차 개시"
   ]
 }
