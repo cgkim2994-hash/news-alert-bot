@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9UdzVoT2gwSkVlb2lzV29seGJaNkhndWpDUlpLZjkxRnY4QUM5SW9XNGZCWVhVa0tyWjg5WDZWaDFQNVRITThhMlF3?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wWEFfRlZjMnp6SnFoUDNQT1p4VjlIUklKRm13WXJOVDlPZUVBS3ZCRk42OU5MUUhfVTNkNjlQcGhRYlVHX2NXMjJaWmtLTXAxdXVfQUFuV2puVkxXZUo2dHBzaE1SUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRTdsQVNvOFdtNGRGOHJQNFp5X2ZIVEZTckp0dGJmQkVjeGg0aEo5T2tZZ3oyaWhLWHZwekY0dmx3RldSM0xKTTIwcUhtY3JOdS1CMkQzVkVoVWZ6RU41N1E1c0pWa3hZeDNYTjRMWWJRNDkzeFRMMjlIeUNoSUVOa01QQjNBQi1RZndTbnJxekt0QUJxWUxObnVTWFNRdkFENm9z?oc=5",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Wdmx0cFBWN0FJZkpmYl9MZWMwTDFGdUJNTjdpbU52NlpQbGxvYUNiZkxFN2Zhc0U2TUpxaWZPelBvcDVzOFk0ZlVZZS1tZGNoMFB4SDVwZzlSSDRDZ3lnSnl1VW9XNlVla1Nvc04tT3lEWW9IYlZCeUNEVQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qaUhjWUNWOHNtSkt5b0dXVHlMTmJQdUtKel9NV1ZybUpFOV9KYzFVR05jMVpiUmNMS1htMWVYZ20wc0E4aHBrcjhNLTRYUHIyQzJmU3BDTUJrNjFOc1BPSkJZUDU?oc=5",
     "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoOF9ZbTJMbmpaVlZYcksyaTNaTVZkZlk4eE5FWVFTTzlrNV9WZGM2d2s3SXBRR0JQVGFRUVI5NGVHZnVGRWdCN2x3eGJtTVZVTlhFeFB1M2hHR1NNVjNEOU9HRjNMTjI5X29YTA?oc=5",
@@ -999,11 +996,12 @@
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xdUh1MTVfa1MtWmlGUlA4Y1VTNE5IVlJ0Zk1DVTc2MUFVYk01blV0bkp3TnI5ckVhc3FEVXFXbGhtX1NqT2FDd1hMa3lUTDVUZVF4N3FKOWlrMnIzZERRM0hBdFBrVG0zRVA3UjFmYktlaVJPdnQ1SEFnSGw?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlRWdVV19hSzhwaDZIMW5sa3k2NlZxTVdCOXJxRWhhZlRKalFDcFU4RUw2LVdCS3RPNElBckVzNFc2Rkk0OExuS09yVDVFWXJnMUQ5NjdlU3Vld2JNbnc?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtRm5pRHpZa3dMV1FHWmg1ZmxwUzJnT25GSkIyMTR0aE9zNENNLVh6Z1FSdU5YcGdZYXVvWXdNQUFFZkF2eHdYY1dTRVUyYWxHajJUaUh4UGREN0RUbEFub3g0Xy0?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52M29CQmlJVVBIeTFnWnRDSm11bEpELWVmTUJrUXB5dklZNngtbDh5S2FjWm53N3lNME1ySE95VHZNUzJvMVBoUGNyVmxUa0ZfY2EtNW5Lb3pfUXdxVUdsbNIBYEFVX3lxTE52M29CQmlJVVBIeTFnWnRDSm11bEpELWVmTUJrUXB5dklZNngtbDh5S2FjWm53N3lNME1ySE95VHZNUzJvMVBoUGNyVmxUa0ZfY2EtNW5Lb3pfUXdxVUdsbA?oc=5"
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52M29CQmlJVVBIeTFnWnRDSm11bEpELWVmTUJrUXB5dklZNngtbDh5S2FjWm53N3lNME1ySE95VHZNUzJvMVBoUGNyVmxUa0ZfY2EtNW5Lb3pfUXdxVUdsbNIBYEFVX3lxTE52M29CQmlJVVBIeTFnWnRDSm11bEpELWVmTUJrUXB5dklZNngtbDh5S2FjWm53N3lNME1ySE95VHZNUzJvMVBoUGNyVmxUa0ZfY2EtNW5Lb3pfUXdxVUdsbA?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jQndrRU9kaXU3VVp2OXUtdnlIVFVmYXA4STNENVdhV2tzOFQtT2tkU3lsRXIzMEdSeVJHbmU5VUd5eEZ1OTlORDJEV3R2Q0NmZTVxMjVrYS1mNjJIVXZHajlGYjRTdi0xdHJFMk1R?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWWhRZHdsZzhVbmxjN2FiZlR2VnlQeGY0U2NKUlk3NGxkdGd4SDV3VzU5Q0RIbkM4eFV0SkRkRjY4TXFSc3J0QkRocm11eS1iQXVqcHhWc0J3V3pMSzRwMEh5LTdpMVpOX3czQUVVSlg2dmIydmpBa1lZTTRoZlJsdnJmUm9mZGM2OF8zVUFXRGxCajhDc1F5eGxoN3gtY244ek50YlJYNldYVmtLRFJEQzhiUUxwdllnRVJlcg?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVFRORld5MkRqVGY4WW5FcE4xWDFhZ1hFSThJdUFLLV9SSEM0emtNNkZIQVNsVFFQYjZvVDh1VGJJX0k0WnV6dHVkek56M0lQd0VZY3dKNUdOcnVhMGhTcFpwZUMzb1VBUFVZbUVEWUcxYUk0eUpzZnFNdWx0WFJxaUFVRmRJWDB5ZlpZZ2E1ZElNQktWdy1ucWZ5TVpPYTd2UkxCWVFIRklsd3RpQlNLeVpuNy1PZEtjYmlhVEVOTWhxTjFZV2toamFhcmI?oc=5"
   ],
   "titles": [
-    "전장도 ‘가성비’ 시대…K방산, 저가 드론 잡는 ‘저비용 요격무기’ 경쟁",
-    "그리스, 연 1만5000대 군용 드론 양산 공장 가동…‘방산 자립’ 시동",
     "Mojtaba Khamenei offers condolences on death of Ayatollah Kharazi",
     "[2026 대전일보 선정 10대 뉴스] 충청",
     "Iraq to end displacement crisis in 2027, return all displaced people home, Shammari says",
@@ -1501,6 +1499,8 @@
     "'천궁-II 도입' 이라크 軍당국, 신형 대드론시스템 탐지·격추 역량 검증",
     "핀란드, 영공 침범 비행체 요격…드론·미사일 여부 조사 중",
     "반도체 소자로 끊어진 신경망 잇는다… 아날로그 ‘전자 신경다리’ 원천기술 확보",
-    "[송방원 칼럼] 구호뿐인 드론 육성 10년, 대드론 산업은 달라야 한다"
+    "[송방원 칼럼] 구호뿐인 드론 육성 10년, 대드론 산업은 달라야 한다",
+    "UK designates 155 more defence-linked sites ‘anti-drone zones’",
+    "Iraq Tests System Designed to Detect and Shoot Down Drones: 5 outlets compared"
   ]
 }
