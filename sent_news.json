@@ -1,13 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Wdmx0cFBWN0FJZkpmYl9MZWMwTDFGdUJNTjdpbU52NlpQbGxvYUNiZkxFN2Zhc0U2TUpxaWZPelBvcDVzOFk0ZlVZZS1tZGNoMFB4SDVwZzlSSDRDZ3lnSnl1VW9XNlVla1Nvc04tT3lEWW9IYlZCeUNEVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qaUhjWUNWOHNtSkt5b0dXVHlMTmJQdUtKel9NV1ZybUpFOV9KYzFVR05jMVpiUmNMS1htMWVYZ20wc0E4aHBrcjhNLTRYUHIyQzJmU3BDTUJrNjFOc1BPSkJZUDU?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoOF9ZbTJMbmpaVlZYcksyaTNaTVZkZlk4eE5FWVFTTzlrNV9WZGM2d2s3SXBRR0JQVGFRUVI5NGVHZnVGRWdCN2x3eGJtTVZVTlhFeFB1M2hHR1NNVjNEOU9HRjNMTjI5X29YTA?oc=5",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NWFlrTnNEMUgzQzV1NmRhUk9oMjFycHJhUi1SUzBiTklPM2I3MnZQc2ZfS3E1VFI5UlFiSE5YclRkR05LeXFXLTdOMnd6SVk4ZWFBZzIydS12ckxMRElqMlhCeWg?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Tb2k5cDY2THBpZUlMVlRSeU4yTnFwVlNGbThsd216NHJZOTl3NUYzdUdPSk5SdjZhY2JWelpacHozOHlrU05PQm1DYzlNbURfQnNKeVRubFp5akxnWWdkdFVhMzd2bGhlRnpUNVRB?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQnpIa29YZGViZGRJblNYU244ckJxYkg0SGhYWHgwMVJadklUWGJkcUdOUC1pRzg5bUJVa0NHQ2xMLUV1V1BNRWZibnBQaFBrdEhxLWFJZ1I2a1hYWC15d2dnd1FudkYtSmprclVYZU1HMUxpMVZKazdPTmtfSHl2ZHp0VTJmb0xZUld0N1R5RGJFcDd4NmFyZlF0NVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90bzJOdTdXQ1hVblhrLWx0WGNoeF9jcUkxV3kxcW1rdGRPSWxxT0NsMnVVY0M3WS13eTA2OVVfeU4zT0NoUlBuT0V5YVNXMTg2ejU4eWNJa0hOY1FTUnpNX3lwZTU1Z9IBZkFVX3lxTE90bzJOdTdXQ1hVblhrLWx0WGNoeF9jcUkxV3kxcW1rdGRPSWxxT0NsMnVVY0M3WS13eTA2OVVfeU4zT0NoUlBuT0V5YVNXMTg2ejU4eWNJa0hOY1FTUnpNX3lwZTU1Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96czZ4cGkyb1Y4cXRtb0J2TXVfRHJHeFQ1b3VPYklpVFJ4MDR0UlJxVzJaSjZ3ZGUwOTk5TTZPamEwcmFtRlpPdUNJSzlSd2R1RGY4blVFX3lfZw?oc=5",
     "https://news.google.com/rss/articles/CBMickFVX3lxTE1NTzREUm1EaWJMR2JQNU0wYk9LblhNaUdhbk1qS3FlTlBIcXpIb0JNWDh0d3FLYWg1dXdmOTh4V2pEMmhZSUY0elo3WWdjcWRVTVc0dmpPeTFuTlFodXZjeXI5RmxWZy05ZzZWVkZxN1V5UQ?oc=5",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5TElUam9iVnJZRW1pQjNIeUpSZUJCVTJ1blQxWlQyY2NWSE5FVk5HUy1xcmRvamJ4cDNaTUN6a2ZnY3k0dGdqaWJqYkFfeTk0dW95d2dnTm1GdXFS?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oeE9YUUxDZVowU1RPN3BCbDdnNFk2YlBoRmtrZ2xyZldZOFJKU2plWFB3d0IxeE14QzFnWXZ2SXJMNHJuZ0JJZ3ExZDZRNUctSXBSb0FlY3BjWlh3U2lDUThzQVczVEZFNGFDS2dRNk0?oc=5",
@@ -999,13 +991,17 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52M29CQmlJVVBIeTFnWnRDSm11bEpELWVmTUJrUXB5dklZNngtbDh5S2FjWm53N3lNME1ySE95VHZNUzJvMVBoUGNyVmxUa0ZfY2EtNW5Lb3pfUXdxVUdsbNIBYEFVX3lxTE52M29CQmlJVVBIeTFnWnRDSm11bEpELWVmTUJrUXB5dklZNngtbDh5S2FjWm53N3lNME1ySE95VHZNUzJvMVBoUGNyVmxUa0ZfY2EtNW5Lb3pfUXdxVUdsbA?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jQndrRU9kaXU3VVp2OXUtdnlIVFVmYXA4STNENVdhV2tzOFQtT2tkU3lsRXIzMEdSeVJHbmU5VUd5eEZ1OTlORDJEV3R2Q0NmZTVxMjVrYS1mNjJIVXZHajlGYjRTdi0xdHJFMk1R?oc=5",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWWhRZHdsZzhVbmxjN2FiZlR2VnlQeGY0U2NKUlk3NGxkdGd4SDV3VzU5Q0RIbkM4eFV0SkRkRjY4TXFSc3J0QkRocm11eS1iQXVqcHhWc0J3V3pMSzRwMEh5LTdpMVpOX3czQUVVSlg2dmIydmpBa1lZTTRoZlJsdnJmUm9mZGM2OF8zVUFXRGxCajhDc1F5eGxoN3gtY244ek50YlJYNldYVmtLRFJEQzhiUUxwdllnRVJlcg?oc=5",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVFRORld5MkRqVGY4WW5FcE4xWDFhZ1hFSThJdUFLLV9SSEM0emtNNkZIQVNsVFFQYjZvVDh1VGJJX0k0WnV6dHVkek56M0lQd0VZY3dKNUdOcnVhMGhTcFpwZUMzb1VBUFVZbUVEWUcxYUk0eUpzZnFNdWx0WFJxaUFVRmRJWDB5ZlpZZ2E1ZElNQktWdy1ucWZ5TVpPYTd2UkxCWVFIRklsd3RpQlNLeVpuNy1PZEtjYmlhVEVOTWhxTjFZV2toamFhcmI?oc=5"
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVFRORld5MkRqVGY4WW5FcE4xWDFhZ1hFSThJdUFLLV9SSEM0emtNNkZIQVNsVFFQYjZvVDh1VGJJX0k0WnV6dHVkek56M0lQd0VZY3dKNUdOcnVhMGhTcFpwZUMzb1VBUFVZbUVEWUcxYUk0eUpzZnFNdWx0WFJxaUFVRmRJWDB5ZlpZZ2E1ZElNQktWdy1ucWZ5TVpPYTd2UkxCWVFIRklsd3RpQlNLeVpuNy1PZEtjYmlhVEVOTWhxTjFZV2toamFhcmI?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pQlVNa2d6YzJhV0M0a1NVcUg2Z0psQU9UM2NTUTlZMEsxVGk1SWU5SEdUYktrTVQyN1pDZmYtbk9GX2N0dDY4TV95TmszeXFUcmtveVBtUVFDUFZOVkJmT2JzdVNyUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSbjBTX2NibTBKb05wUkxfRm5teWtBYUtKdGpMZzA5bGJCQTNwY3JSSjAybmpGT01WMmlQVUt1UWxSeHFJaU5FLWpMUVIwZVNnUUtqVHBoRHFMenPSAWBBVV95cUxPNFBrQ0ZfLW9oTkRodWdROTh1eVR4Y1I4aFd1c1hCNTl0QUIyTE5wMzhDeTA3QTVOWWVLa08tVWRVVFhDdDhKZVpmVEIwOE1BVmdCYjd5WnRJRkREdHotc2Q?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE55b2p2dzdkNlhFZU5BR3RYWmxZakFlRWRBQ2lFbTFmQnNFQUpfMnE0ejgzbU4zb2t0eTZGQkNPWVdaYnRod2hsV2JNTlFjMjA5R2QwSFFPZExfcF8xTzRLQktsckZZYU5mdWNSQg?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BQVc1dTU3N0p4MWVQTVBKbEJDQzFvdTdJR0V3bHFVaWd1SElERXJvSnhZaUZWNEt2WUhTbEhNVnN2WVpzeWRGM0RYTkJQVGJQM2l4VWwzNXBSZ010NTFPb3RYQm5kNXpz?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wVUFrMGExNWdKQjg4N3piMncwMmczRlNpelh4bmE0dGJnekJORFpfbld5RkZPaTNtN3NiMmwyR0ZFVEN5ajIyNDItaUNvMHRGcE5HNDdydDR2UGtmM1YxQVRJeTNtRXl2UnhWdURqVXM?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94RWVhNlBnTkZnV1hkY0s2Q1d1MlQtcm9kOW5FYnc0Z29QZ1I5NlZjTVM1cXFDWlR6ZmF0eEwxcEVfTFk0VExjdE5nMVRqT05wRHVQa3pRcnZqajA5N2hGUU9XM0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VYXV0cnpQSjc2MUxQcWlkOXh1cGVqSEJ3aTRoTnRkbDMxRjJ3bHZidUZac1B5NS1NTG4zYWtZWnBFWjVBRWIwQ2haZHAzZ1A0VXc1MjV3elpvVU0?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwb1ZxaHN3aTI4ZDZDdDF4RnBCTFN4emZzQlQzLVJCZk50OGdBZTY3QUlWbGJudlFTc1p4UWx0VTkxdUw2SUtiQkR6UzJ4Zkpsb1dUc1k5Q3VkeG9hNERUeNIBYEFVX3lxTFAwb1ZxaHN3aTI4ZDZDdDF4RnBCTFN4emZzQlQzLVJCZk50OGdBZTY3QUlWbGJudlFTc1p4UWx0VTkxdUw2SUtiQkR6UzJ4Zkpsb1dUc1k5Q3VkeG9hNERUeA?oc=5"
   ],
   "titles": [
-    "Mojtaba Khamenei offers condolences on death of Ayatollah Kharazi",
-    "[2026 대전일보 선정 10대 뉴스] 충청",
-    "Iraq to end displacement crisis in 2027, return all displaced people home, Shammari says",
-    "Iraqi boxer Jojo wins sixth straight pro fight in San Francisco",
     "Four Iraq Cup second-round matches set for Sunday",
     "Dollar rises against Iraqi dinar in Baghdad",
     "Iran bans Grand Theft Auto VI over violence and nudity",
@@ -1501,6 +1497,10 @@
     "반도체 소자로 끊어진 신경망 잇는다… 아날로그 ‘전자 신경다리’ 원천기술 확보",
     "[송방원 칼럼] 구호뿐인 드론 육성 10년, 대드론 산업은 달라야 한다",
     "UK designates 155 more defence-linked sites ‘anti-drone zones’",
-    "Iraq Tests System Designed to Detect and Shoot Down Drones: 5 outlets compared"
+    "Iraq Tests System Designed to Detect and Shoot Down Drones: 5 outlets compared",
+    "구미국가산단에 약 5,000억 원 규모 비메모리반도체 ‘이음 파운드리’ 구축",
+    "쎄트렉아이, MNS 송신기 시제 계약 종료일 2030년 6월로 연장… 정정 공시",
+    "농심, 냉동김밥 제조사 ‘올곧’에 150억 투자",
+    "쿠키뉴스"
   ]
 }
