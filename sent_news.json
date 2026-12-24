@@ -1,9 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVk4ta0g1cFFZR0E0U2FvS3Y4eU5KV2ExblBZVGphdEtSM0xHVm43Z0haN0RhWV9ZZVJDTlVBWHBjUzhyWWxfQzAzWWNBWkg5T0xiel9Sb1l6MHhWVFYxdkltMmw0bHhVWkZ4WDRSTl8xdWlzNTVFbTVzdzZucEtvUXRmVi1neGRXck8xU3RZWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQlBra2dBWnpTM0lIemNfbmstSmU1amNjZmxOUENtTEdEN3JyZXF3N1JKRG1YSjMyT2xJYWZpWFVnT3IwQ1R1cF9qa2pxb0t2UFFoMGEtZzIzYTFQdHRPYURVd3BYWEI2UDBJaXlwN0RMQW53WTM3RkpQUHlsSGxYUnFhXzBKc095NnVBV2MxWUhvY0gtdnRDMzhhQW5ObVhFcjRkTk1jNnpRZTNqUHNNbmFScUN4aWp2LTJpWDJyTVNHN09TSHpIaDJHRHpXVldXNW4tMERfLUlETXdSdWl0bU1YRVFSNkFEN3BTZUNEaXloNldQbjh5a3V4Z2M4STcwNEE?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE85TnBlVWRwSjRzektDRGRZS2UwSEI4b3A4T1RMTFB3LTlvbnFyNjVJN2dLNVExX19WNUNfbWdUZEU5NEl4dDcyRU82ZlNnbW9TOFE3YXpfNEVRMUgzYzlrMl91SHpLZVFOSXBXUDV4cXZ4YWxsbF9pMnh2a0U?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lcTBTS0VoWE9aUVFWSC1SWHRhb2hVa0JPRmpNTjJ5TTFRRFE2WVRrNzRpTTJQVDN0WjhBR2VYVmYybE56UHFpbVZNcHVVWVJkNEJOX3F1TXZEbUNIdU5WcVo4ZkwwQzJfdnRWaVRJZGk?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPay1wajVsZ2RpNmwyZF9wNTd5Yk5YV1JFYndaaFAtMlM4a056T0lPY0NRMEVpamFKS1pFeXJMMEk0MF9UdHBNWDl6NWxTaHN6UnJtWktFb1hZeFRBa3RLeEhDQU9CUmJIaUxtQ1EtdGpoWUlVUDJiMlMzdXF5Y2N2dTlET2w3QXdHbkU4YU82NVhVb1ZIWDAzN0d3UThJMjg?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rT01xQmU0Mng0Ym0zcWVaUnd3UG1XNTNZTHByMjdtVGlkSnBqcjFxQzRXMHlZbGMxSnRoTnlkeTBYeld4MGlCRm9Ba1IwWnpTTjdQdHJQZmQ0RWhqSy1DWHRRcXZUVGVURUE?oc=5",
     "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95RnBpam5fM0hDMnY5VWJ4M2dkQkh2bEc0NEtpbnlBeEdScFFrdmdCWVdTOF9uUHdCYjZVRFl0Nk9FbVBLMTFj?oc=5",
@@ -999,11 +995,13 @@
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNDd1b0lrMjVVRENzODVid1pyTW5hX2J3Mlk5U1F3STdFZG1yVTctNDZCR01xNTR6VXNnZjRONDVBRnhwWnMyNFJmdllRT2NMdFF5eW1DbGU0cUlfZ3ZsaWFQTzViSFM4SnRWNWdkeHhYU0NJU0R3UmZWRV9NWUhUck1zLUJpQUVfaVlXTktYWW9CWlhBUlBHMzhR?oc=5",
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcWl6NFlBbmpnMmR0RVJhMk1Tcm9kclRncnhMMXkxZUxwMFY4X2tTZjMyQ1R6X1VnOEVtWHUweE84TDJDRmdLTGtfMk1waWZmNmdwQkRRR0ZsS1Rfc0JXZmZCWkpkZkozSFRpbzZRX0Z1blg1WWlOc3QySnl5LTlKSHpUSnFWd3E0LW45Y1NRUGVsNXNRX0RpcHRESWJEZ0Q1cE80aFB1b1VpTGZqeVQwdFVlcTdSWk9BX1Y0R0NIWQ?oc=5",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTHhBeFpLRHBCcktlaFlfMDhROFd2WTVZMXBLUVlESjVmUHhybmw2VlVUcFMyM3oydFNlb29CTVpNUndOMmk2YzVwamdTRXBvNTVCUmswTjg1dUNzS2tZUXpLUm9KeDkzMTJPTXlNRDZwanhSTlZQQmtQXzZKUDE1eHMwUFBDNllDSmd3WEhtMmN3MFFqVEV4SGpR?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZGt2eV9RYklzeTBJdG9sR01YN2F5cXdMUG4zX1NKSGJlZDhtdUdMd3Z4UElHbUY5OG9FYXF1QWtPZWtNVnVvVElWdXJScDZTOTI2U2RIUC1EUjJ2X1o2MmxMWmljQVpCZnZFSWViQWdoampKWXItbHJKYXU4TklpdF9ic1JISWZIcWZCMGtvMks?oc=5"
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZGt2eV9RYklzeTBJdG9sR01YN2F5cXdMUG4zX1NKSGJlZDhtdUdMd3Z4UElHbUY5OG9FYXF1QWtPZWtNVnVvVElWdXJScDZTOTI2U2RIUC1EUjJ2X1o2MmxMWmljQVpCZnZFSWViQWdoampKWXItbHJKYXU4TklpdF9ic1JISWZIcWZCMGtvMks?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kNHdickZiMGxUdm5BYjNHZlkxTDZ4NGpQTWZlSUhfNGVIdmF6VGVXRGJXQmFRa1lLRlh0UnJpTm52TC1LTFNuN3MyRTdoc3RKSHE0bHhFQzJ2SnZXaFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByVnpfQjB5dXprLWJfZU5RY2M4YXZpcWdTenJRX1ZJdmlqQTdPaW1ySTg2NTh5V2c3M1QyWEdIMnR3UWVMeUNCNzZBNFlrZHp6U1NEc1NxQlpJUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3QnNIeFhPUXc4bXFwMHNScXo2bXl2cHBWX3pLc2RnalRRMndyNjV5cU1Wb21yRmRLQ2pIX1pMR09TWk5MM0V5RnQxSFZVei1GUTNRZUtCUEo3dmxqa0NuQUhab09MdFhl?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8ydjc3YU9pSURRRkc1dTE5LUNYeVNNTlpha3NteTVyNVFCX2VDaEt0UkNmUmg4M1hFNFdSaUJGTmNqRURMY3dRZk9IRS1QREwtT2x1cXhiSzdlRHZOVURpTEROeE5kNmc?oc=5"
   ],
   "titles": [
-    "홍콩뉴스 2026년 12월 21일 (월) 홍콩수요저널",
-    "Earthquake strikes off Japan's Hokkaido",
     "Gold prices steady in Baghdad",
     "한화에어로, 8612억 규모 '천호' 3차 양산…대드론 방공망 강화",
     "공항경제권부터 백령공항·방산 클러스터까지… ‘항공 수도’ 인천, 하늘길로 여는 미래 [굿모닝 인천-파워인터뷰]",
@@ -1501,6 +1499,8 @@
     "Zaporizhzhia welcomes Christmas under anti-drone net protecting city tree",
     "Air Force Reserve Evaluated Anti-Drone Lasers at Homestead for G20",
     "Sealand MOD base becomes ‘anti-drone zone’ with new powers to destroy drones",
-    "Iraq Says Anti-Drone System Passed Trials as Drones Hit Tankers"
+    "Iraq Says Anti-Drone System Passed Trials as Drones Hit Tankers",
+    "정부, 드론 산업 육성 및 민원·국가유산수리 혁신 추진",
+    "韓 총리 \"드론 산업 경쟁력 강화해야\"…내년 하반기 군용부터 인증제 도입"
   ]
 }
