@@ -1,9 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0THNkeW9FcjBMMmJmMC1zTmZTYkZWLXA3eU5HRk5kOGp4REdNS0xoSzQxenRzRVRTM2YzSmtBMW1pNDZWQ3Y3WExNYm5aU0FEczVhQU8xdFBWQUwxSG5CWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBQQklramE4cWE0S2NSR0oxcnB6a3pNY0dFU1FFX3EwQjNKbkNhQ1czdVU0SVdKNDhlRkpLRU1aUVZFZTdGZjhPODFsQ1ZmZnVHZm0yT043eUVXYk1jVWh5TWRyWHlQTHduWWhPQmZ2RHFKQklpTTd1OEVsTWllQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE11Nl9wcWVzbG5BbzFuX0NNMUNSNGpwTjl5ak1pWGNyN3VLdFFqSkZYcDVTRWhQNDZxUktpS1ZkM19QT3ZfNDNKbzdSWk9jVzczcHFRX1ktNDN4UWhtM0ZFTWZ6TEd5NURaOUlTT3FMYXM?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRcG1uS0dKZFZfT3hYdnRvMllGZHhEa1hGMFFVTTZCZGVoN0lPNC11N0M4bkZ5NjYtYzdISTl2Y0ZnUmZ6TU82aXZpbGg4WFRLLVpnR3FkdWN1UUpDaGZIX3pkU2Q1dWkxUVZB?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVExqQkYzRnVGdFlTVVJzRnNMQ092X0tLaHR0NHJ4YUhLeXhYZWFDTTZyX1RVNTFDYm9ZLXdvMlkzNUwwTEFFU2pMRFA4dnVSa0Q5TkdCeWt3SXdUM2J4X1FNbVJubXBONlY2d0FHYTRRRUFDT29uRWhSQXVNNDZURUR3ZU9Eb2FCTVl1dHlLQ2J4S0lzMUE?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOclQ3Y3dWcV9lQ18zMUF4bXc3aVdYNEZPTXIzV2s0Rm1JRlMwTGJyd3ZrMGU2eE8zOFFUYlhKdzQyaWZpb3pYSVdBWlg2b1d0cXBadXJoRmZOdjQ3akxncEhkLWJSSkwwNUtjYThobFJsWEF6d0tUMHJhQi1qX01QS0VZSlpBbXJ4bzR2WTlmaTVBNF9sMnRoR1ktdlE2YlBYLWJHdUZZVkM5OU9TNFdsZFBXcmg?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE95SHBiRl91c29TWUNyNWVpaV8tTF9yUmVTS2N0T2ZLUFhCM1pjcFRfbXB0T1RWQmxlYWtqXzl0UGpSSERxclF1b2NtSktFWFlfZENLNkhwT3BHWGdOckRYbHhTUFlOS1A3cU9ZT000bTZHbmJJdmtQN3ZrTE9NaWc?oc=5",
@@ -999,12 +995,13 @@
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GRWVmejBsUWlPSV83WVNJS2lNX0I2ZTc0Rkt1LUJUc1JlcjNRVHZnYUVoUkhrdlNsdGQzMmtJV3ZVdXl4RzlidnVsX3BNbVltbFpsRWN2U1h2Z1RoelIyRVIzdEI?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTnVsYVVOZDk1MTNHUTNaMlZFb0dtYUp6N21DVngzX1FqbFAzbWJ1STJDdDQ5eUdOLUpWRWxJTmRjd0s0X1dGeUczZGthZlBkMm5Tc3ZqS01uVEFyUkJHeEZxVWZTeTJWMndCNVZhTHF6clJGSDVKczNKcjd5V3pYUVdJcFNaWU1VTUh1dXc4WGdJME8wU3hR?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmVERTUGRSMVRZSmNtcDFvXzFGZnRHZS1yN1RSMG8weWR6NjFkLW5oNDFNbWdqSzZ0b3dqdVRSeTFEX0FZOE85cFJjbmktWFRneUpSNmhkZ3ZPOUwwTjJrTUhnTVZWZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNOTFLVk9DRXNiN2Y4QjVhNkNEczlMMUZUOG1hN0NPR2c3TGI2TVA2eEJBc0wtaEVQY1IxSGpYd1M4ZWgwZVNyMEpkdEw1eXN2bDJQYV9kaENGYzJETVE?oc=5"
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNOTFLVk9DRXNiN2Y4QjVhNkNEczlMMUZUOG1hN0NPR2c3TGI2TVA2eEJBc0wtaEVQY1IxSGpYd1M4ZWgwZVNyMEpkdEw1eXN2bDJQYV9kaENGYzJETVE?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9YcFB2MWptdG1nTDRQMnRQRlFqdHhGQ0xuNmxVaEdUQmpmak5tZW5SZmExVUNZNEw1a0pDaXZ4WlZYYWY2R2d0UnROdjhScDVBaDVLbXFoemZhTGYtcnJ6VVhScVdxQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhOVFMS25yeWo4U1I0VXBld0NiR1JOb01uckhsc0RISWd4U0w0UnlEZmpMSElBY0N3MmpzczYtN1hiOEFNcjlsWWdmUkpOR0N4aXRWcGpnTm1LLUNHcHoxeWhjOEpQeElBV2dKek1tUGYteFp5YUNXb09MWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYZmNnOGNZdVlpeEVRZzlkcmZnU0JCWHgzbldXZ0R3UjFwNFFxcU5oOUhrazJYcjlneG9wRnZGUDd5THEtZHRPakptRW5FLU41OW9WWGZyTzh1aWZfdnRNbWc0V2VjRVFFejc0M1pNVmjSAXRBVV95cUxNaHV0RkFmbVFkSFVuWjBGOWVTbUlMeF9iWUhGcjhNMGVDWkVzSzdnaEZpUjROVzFsQXdtZEVPTmM3dGZNVG5zeHctUmxwaUxEbE9WdC15SlpaQWNFQ01KY3NSM0RMVW9RYVZpOUlVMWZCSkk3NQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01Q0VCLWRoMHRBdHE0MjlIYmFZNnZLbTd5MjVjUXhINlFGa3MxZVlfTkxVTVQ1TUZoWUR2N1Bocng1dkI0SVRtU0prYmcxZ2d1anBOMWFsOUJxRGVlUDRESkl6WUstOGc?oc=5"
   ],
   "titles": [
-    "[최기일의 방산보국㊿] 국방첨단전력사업법 추진 실효성 높여야",
-    "Senior Shiite cleric Grand Ayatollah Kazem al-Haeri dies in Qom",
-    "Yemeni forces say they hit Saudi military sites in Jizan, causing casualties",
     "Two killed, five wounded in shooting after Hezbollah rally in Beirut",
     "Military expert calls for closing unofficial border crossings in Kurdistan Region",
     "Federal Integrity Commission arrests Hamdaniya hospital employee over embezzled birth and death fees",
@@ -1501,6 +1498,9 @@
     "한강 물에 뛰어든 사람 ‘풍덩’ 소리로 구해낸다",
     "[크리스마스 특집] 루돌프의 휴가… 전투기·헬기가 나선다면?",
     "정부, 드론 인증제 도입해 국산 제품 수요 확대 추진",
-    "기품원, ‘자랑스러운 기품원인(人)’에 김창영 수석연구원 선정…36년간 국방 품질관리 기여"
+    "기품원, ‘자랑스러운 기품원인(人)’에 김창영 수석연구원 선정…36년간 국방 품질관리 기여",
+    "ETRI, ISO 제조 분야 첫 ‘피지컬 AI’ 기술보고서 개발 주도",
+    "New adapter could let F-15 fighters carry 70 anti-drone rockets",
+    "광주 동구, ‘살던 집에서 건강하게’…일상부터 의료·주거까지 돌본다"
   ]
 }
