@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oanR3LWJmYUw3T05TWEV6SzNTYWFRTC11MnNKM196OWI2T25BVHNLRkd5X1FtNWIwNnJkTHFyRzFNOGMxaTVzdnFibjBqNHZxVnBPY2lGUVpHZkp3S3BtVDg5cm1NQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ1Q2LUN0NUNNUXJLTDlYbGRWVkxmeDNNZHRNNHNKRWRzUDAzTVk3WDcyTHZfbGlySlhtamF6UEdxbUlLMTI3SDIzVU41WTlGb3REejg3NmxQNzNpQVRkTmhfcW5JV2xCWm84U3laNjAtc3FxUFVteWtPUGRTalczRHRoeW5abGRPd0ktQy02aC1Fb2Z2UkY0?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Rb3ljZUFkSWt3SVhUbG12WnZUXzRzRk5jZzlkemlzbVZUVE9QWjFMRzIyMkhYVTdvMUh5ME9KVWlQVFllXzM4eWhra0U0Ym41V2FJNHdpTFFFS0VJSlRzY201TncyVVpsb2Jz?oc=5",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6cmNSU2pVTE5zZDBfRG8yUk5sTnd2RDhrM3lna3pEOThISHFrZVNVRk5ZeEkwZVpSSHlrd3F6OWhTWE5zX3I0enVzZTh0NW50?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY2twRVZsWU5wMVl6YklHcXJFM1AzUlJ3QUltTTlmNEFhTElmR3g2WW5YU0xmUmtVRHFwWWdGeEMxakhaemlMaWNic2hnYXc2V18zRHZhRmZ1V3hWajItY1ZRcmRUc2g2TEs5VkJXcTNhWWxEZmthRFNEa1FxNlJDVmJEM3g4ZGgxTDVVWmcyYzVoUQ?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTi1iMXpUSFNSQXhFaElTWWl5VjY4cWNmdmZvNU80dGludS1uRWRxNDN6MmFQQ0xSRE51WDFLRElUR3N2QTlIZlRKVVZoNURjdDRGZE83Rmp2RnhTSnJRX0g1THFhNDlKZDh1bU8tdUYweFBjaVlUOThIT0JLRGNpRQ?oc=5",
@@ -999,11 +996,12 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5Y2s4RG41Tk50WGNucDdVQjlrbllPMTBWQXUzTS1BTGRsNmV4ZjFxNG91bnlXd25rQjQ5dHdMQkNwZHpTLXpDZXVfdURCZXRJWWc2YVVB?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WSlFqUk9UWVdoZHl0ZU9pQ1hpb0lVcmxFYmRHRy01SXhzWDZja2V4SC11Ni1lQ1Y5dklualB0b1ZwbjF1NTlrMlFPdl9TbkNBUjVqUTd6OUM0VW9jbWFKWNIBeEFVX3lxTE15SmpMOGVLcmdWel9zSjMwWjN1dktDeWhYS0d0WE9RZlVadFVYamVXMm1DRDBjeHhKRDN4NTZFTllYb0Eybl9CQVIyYVlVQjlSVkhKX0V4enRGUkFabkxrdWY1VWZuSnJwTExVY0ZydkdRblFfdXpxcQ?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjNjQwekMxSTRiRG96eFp1OVo2YUMzdUlxbGVUeWhlblhLcjBNRVkyeUFrODgwSzNqZ1BJd1NNSlVhU1RMTFZnY3A1WHFjQXY2NmlvLU53X29QLXpwLW1LR2kxQThQUjBBN1dr?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CekxSdmczRlRoQ0dvb201QzNxRWJiY1FHQWdYM2JMcDMtaEtacUZVRTlicjE3bUpxV09CX0NLc2NXTDRsZ1g2QlVGZ2tJNmw3ZkpyckpuZklHZHlvdDJKVtIBeEFVX3lxTE5LVFdua0RTNjQ2ZlJ2Mi1LSV83dEU3ajhRazFTWlUwUHBOdE1JSDR2dlY0bnJCSUJYX1IxaU9hdEtGWjlpRllFc1Z3UW9aUE5Mak1IRGRUUzY1c1pMbzViM2Z6YmpCY3V2Q09acWNubFpEb2J1dVpENg?oc=5"
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CekxSdmczRlRoQ0dvb201QzNxRWJiY1FHQWdYM2JMcDMtaEtacUZVRTlicjE3bUpxV09CX0NLc2NXTDRsZ1g2QlVGZ2tJNmw3ZkpyckpuZklHZHlvdDJKVtIBeEFVX3lxTE5LVFdua0RTNjQ2ZlJ2Mi1LSV83dEU3ajhRazFTWlUwUHBOdE1JSDR2dlY0bnJCSUJYX1IxaU9hdEtGWjlpRllFc1Z3UW9aUE5Mak1IRGRUUzY1c1pMbzViM2Z6YmpCY3V2Q09acWNubFpEb2J1dVpENg?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa0dRaWxYYmtudmpWRm8xb1hOdDlMX0RoU29CaXhSMGNFcktXaXV0U1pONkFMZjlySmNGWVU1ZmVUQWp6Q1Jka3c3bTlza2dQbFhNZFdUcnJ0TkdxNVdaSFNFSUhGRkE2Zy1kQXNUbGVaclBtckRicHVHc0dQemxGMWw4QnFjLVBtbW1oclJvNnItWk1MT0V0WE9zaw?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRElmMUxjVW1VUm04aTlyZ2ktMEhrVnpiYzg1Z2dEdDREQWJyVVFGZVZRckx2MWQ1Qzc2Y2hHVUJFU0NKVF9HNE5fWDFCS2NSckFDV09BVzkyUGxqREVkN1dJRVRSZkVIczZrYXB2ZUR6cXNqNGFFZUVQS1lNSk5VbGJjamxLaTN1S0pYVV9BVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QYjlyQUpBNURkRnZwNGdYa3R2V1pXa0p5RVdqRW5UQTVfWHhDYnJYaWd4YnVXVURQQy1vVkMwNERSRTlERDZNVEZXaw?oc=5"
   ],
   "titles": [
-    "러시아가 저렴한 스텔스 미사일을 실전에 배치하고 있다는 보도가 나왔습니다. 이는 기술적 돌파구입니다.",
-    "Why Russia has intensified strikes on Zaporizhzhia and whether they threaten an offensive on the city",
     "Indian army divers join search for victims of coal mine blast",
     "KAI, FA-50·무인기 복합비행 성공… 미래 항공전력 시장 공략",
     "고양시 중학생 드론교육, 수요 부족에 드론축구 도입",
@@ -1501,6 +1499,8 @@
     "광안리 드론쇼부터 기장 용궁 파티까지…부산의 볼만한 연말",
     "한강 '풍덩' 소리에 출동하는 AI 구조 드론",
     "中 우한 대학생들, 폭설 속 드론으로 농가 비닐하우스 제설 도와",
-    "스페이스X \"우크라 드론 속도 제한, 군용 등급 스타실드 사용 허가 없기 때문\""
+    "스페이스X \"우크라 드론 속도 제한, 군용 등급 스타실드 사용 허가 없기 때문\"",
+    "우크라이나의 F-16 전투기는 '망치처럼 작동하는 현미경'과 같다.",
+    "튀르키예 S-400 처분 절차 착수…F-35 복귀 길 열리나"
   ]
 }
