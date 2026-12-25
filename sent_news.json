@@ -1,12 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6cmNSU2pVTE5zZDBfRG8yUk5sTnd2RDhrM3lna3pEOThISHFrZVNVRk5ZeEkwZVpSSHlrd3F6OWhTWE5zX3I0enVzZTh0NW50?oc=5",
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxNY2twRVZsWU5wMVl6YklHcXJFM1AzUlJ3QUltTTlmNEFhTElmR3g2WW5YU0xmUmtVRHFwWWdGeEMxakhaemlMaWNic2hnYXc2V18zRHZhRmZ1V3hWajItY1ZRcmRUc2g2TEs5VkJXcTNhWWxEZmthRFNEa1FxNlJDVmJEM3g4ZGgxTDVVWmcyYzVoUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTi1iMXpUSFNSQXhFaElTWWl5VjY4cWNmdmZvNU80dGludS1uRWRxNDN6MmFQQ0xSRE51WDFLRElUR3N2QTlIZlRKVVZoNURjdDRGZE83Rmp2RnhTSnJRX0g1THFhNDlKZDh1bU8tdUYweFBjaVlUOThIT0JLRGNpRQ?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVm13eTgyZExHZHY4VThjY3p6NGNoSXlSM3JOZ081TVN3LXRzc05YdlF2VmlKRWRLejBnQzVUU0JvLUVJM3N5NGxOazVBSGE2eE5NVGJ6R2J3dTQtb01XaGdieWROQzJaOFRsa1hQSmVKVm5SRWJXVFJPNjJXZWtWckRrWFE3ZWJvVkt6NzVrd1F3MVEyVHBvZmRIRzFZV1M0?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpckktRDhJWXNxb19KSHg0NUNMVjRCMXowam9aTXFWOTVPUklSUVBGaFFqZG5MeHdxd1RkbEMwSU9uZW4xd2hFLVl4Y0lDNVBrNHZFN1laMGRKdlFhakJ0cdIBeEFVX3lxTE05dDVCMUJaUFRIRG5xQzdwb2l0MEdLb3J6TkJFU1ZJQTRoQ1VPaE1nSEpjZEJhSndfM2h4NDFoR2N1ZXlaUDBtWjE4RFM5bzFfdVB5Y0tqRVRlVmFxazFNbjR5cE5LZ3JlVE5qYjYwU3JEdlgzSHVqWg?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSlBranlaYzJzM0dkUFBhekpsUl9GVDkxMGJ5UUE0clhqdVR6STd6T1JyalRfQ0hqTmNUNm1RNmVUZDBNX1J2Q0ZMenBPZmlnUGhxX1hxTkJyaXVudkVPb05SVTh6OURMZjdjVktUaS15bEN5UkE1TWp2X293ZjVQREt2WWYzNno1U0NocEJQVEJKZVFjd1A5UklYR3E1ck1xVmZSUzRZRDg2bU0?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0WkV4MjR5REw2QXBHNWplQ0VtYUVYVHpOWVg5Q29uOGVuc2l0VE9kTDR1VnlGakdHTUtEQmpYSl9aei1KWEVyUUM2S25rUldIb25YOGM4TGFqS2VPeFhKeF9mNW9Jb1pFTDQ3WDJ2eEhDb0FIVnfSAWZBVV95cUxQd2M3a3lXWURBcU1iN1c2cEJhUmlqR1dhM2lHOEhoOXlVTDhCdXhWMHduUXkxcWZHZk4wVlZFdXlTUjJpb1hwYkRPUVc2WFlPVEZaN1ByZFRkdWZVWXptY2oyTDMtTXc?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zMlBkbWxVODkydG5CMEpaQjJNNjVBMG5PWENfaUpmWmFwUml5VWxTalRTZjVYdHpmRkNQNWNrZnJMUGgxeFFJWVZxQ3hrYzB3dGlZWEhSWGV3UGJOX21fNGVwTHA0Um8?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTjZNTXN4bG1Lc2RmbDk1Njc3UndNQ1NHNlpoWllsek1hUVZIVXBlVDhXUGtfaTBiSXVJSFlPdEtmbHFSd3NnUWFSVUI1d3FwaERZbm43czM3THlUX0M1dVFPR0hKa2lQd1otcmlobThpWUhRLVF6UGZ5QkVrOUdDU085UzNNak41dE11N1B0c1d6b3hZUnNCU0FMZzlmMTBXQ3owTw?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpckktRDhJWXNxb19KSHg0NUNMVjRCMXowam9aTXFWOTVPUklSUVBGaFFqZG5MeHdxd1RkbEMwSU9uZW4xd2hFLVl4Y0lDNVBrNHZFN1laMGRKdlFhakJ0cQ?oc=5",
@@ -999,14 +992,16 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CekxSdmczRlRoQ0dvb201QzNxRWJiY1FHQWdYM2JMcDMtaEtacUZVRTlicjE3bUpxV09CX0NLc2NXTDRsZ1g2QlVGZ2tJNmw3ZkpyckpuZklHZHlvdDJKVtIBeEFVX3lxTE5LVFdua0RTNjQ2ZlJ2Mi1LSV83dEU3ajhRazFTWlUwUHBOdE1JSDR2dlY0bnJCSUJYX1IxaU9hdEtGWjlpRllFc1Z3UW9aUE5Mak1IRGRUUzY1c1pMbzViM2Z6YmpCY3V2Q09acWNubFpEb2J1dVpENg?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa0dRaWxYYmtudmpWRm8xb1hOdDlMX0RoU29CaXhSMGNFcktXaXV0U1pONkFMZjlySmNGWVU1ZmVUQWp6Q1Jka3c3bTlza2dQbFhNZFdUcnJ0TkdxNVdaSFNFSUhGRkE2Zy1kQXNUbGVaclBtckRicHVHc0dQemxGMWw4QnFjLVBtbW1oclJvNnItWk1MT0V0WE9zaw?oc=5",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRElmMUxjVW1VUm04aTlyZ2ktMEhrVnpiYzg1Z2dEdDREQWJyVVFGZVZRckx2MWQ1Qzc2Y2hHVUJFU0NKVF9HNE5fWDFCS2NSckFDV09BVzkyUGxqREVkN1dJRVRSZkVIczZrYXB2ZUR6cXNqNGFFZUVQS1lNSk5VbGJjamxLaTN1S0pYVV9BVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QYjlyQUpBNURkRnZwNGdYa3R2V1pXa0p5RVdqRW5UQTVfWHhDYnJYaWd4YnVXVURQQy1vVkMwNERSRTlERDZNVEZXaw?oc=5"
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QYjlyQUpBNURkRnZwNGdYa3R2V1pXa0p5RVdqRW5UQTVfWHhDYnJYaWd4YnVXVURQQy1vVkMwNERSRTlERDZNVEZXaw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lcXBQRFUtZUhqdUZDRHhNdml3WU8wVVlYbC1sSDVkUlpiUGVHWkVPdl9OZVlzU0VFUlBZQmJYUjFkR0Q1UlVjcDBNSjVJWkYwclFyWk5ONGp3d0NldUotaEczMEVoZlE?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPT1JWX1NkUkVfN3lsbUI3amc1VkJTSTE3blo2WUg5NTU0QUV0X2k3TVlQWXdIYzU0allBdW5JdU0tRU96cjM3WDJpT0E0Z0ZiTGlSQ0lObkZybV8yNnVyV2ZwU0FEeWN3MXFBalVMVlFLcGd1TmpJVU84c2J1WWJPaWg2d3pkdGdkUUI4YWtGVkhfMklUa2sw?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYVdVbEhhLVZhdUpueWxNVzJ5b01LUFF3X2hoTzB0UTRmbzkwX1RXel9KUl9uRkFJd2dsUHRUamx5S0NnT0QzWmZ2am9iWi1MWkRBU3c0TDFabVk3bHdJTXFNVVdmLUJXbkFtSmFmTjd5UHlGcTFNZkN5dHlDVEM5TU1MMVZUVVdZOHZF?oc=5",
+    "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5lQ25zS2VMMF85bkROZE1WUmsyeVF5Y2FHbHJHbEQwV1FSOTZvY3YtYXVIbDBsYm8zMEVVVlFvMllkak0?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JcjJTOHFZZS1MRWNyTTc4clZqaDRwMDhIVmQ5M2JZZm0wdkhKczZQZHJEa2RST3ZxSjl3YUphb1NXSGRfbnZWaEd5dDhtUlNaU2tVQ3ZoQ01QVXM?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1MREZTOHdYQW1FOHR1eHVrY0trTnJvV0p1RWZTMDBIenlNcDJiY0dtRm9FX2xFVDJQUlFhakxLdktmSHpzYUJoZU03WU4wTHB4cW92UDVSRzRLQzItQUpSbmszbVBoWDBEbnpKR0kyem4tZw?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PNVRRZURfOWJNU2tJc0JqNHRQZlBTQnpicGdqWFNDaExaeUVpRTBxOWczTHIzZDR4RWFKZndFeHRLR1Iwbk5UeGFwYmpqWFFRMkhsZGdoLXpGaFZabGh3RS05NVQxajExaEd6RzF3?oc=5"
   ],
   "titles": [
-    "Indian army divers join search for victims of coal mine blast",
-    "KAI, FA-50·무인기 복합비행 성공… 미래 항공전력 시장 공략",
-    "고양시 중학생 드론교육, 수요 부족에 드론축구 도입",
-    "[보도설명자료] 「[단독] 원전·공항에 '드론 방패' 세운다」(12.21.(월), 서울경제) 보도 관련",
-    "Tamil Nadu Chief Minister Vijay Examines Chennai-Built Vajra Sind Anti-Drone Jammer Gun",
     "KAI, AI 탑재 무인기와 FA-50 동반 비행 성공",
     "Ukraine's Zaporizhzhia Welcomes 'Holiday Spirit' Under Anti-Drone Nets",
     "국과연, 국가연구개발 100선에 4건 선정…‘천검’ 최우수 영예",
@@ -1501,6 +1496,11 @@
     "中 우한 대학생들, 폭설 속 드론으로 농가 비닐하우스 제설 도와",
     "스페이스X \"우크라 드론 속도 제한, 군용 등급 스타실드 사용 허가 없기 때문\"",
     "우크라이나의 F-16 전투기는 '망치처럼 작동하는 현미경'과 같다.",
-    "튀르키예 S-400 처분 절차 착수…F-35 복귀 길 열리나"
+    "튀르키예 S-400 처분 절차 착수…F-35 복귀 길 열리나",
+    "Second Punjab Anti-Drone Unit Cop Arrested in Heroin Smuggling Case",
+    "이란의 지하 무기 제조 \"요새\" 내부",
+    "유럽 뒤흔드는 ‘러시아 사보타주’ 공포…방산업체까지 드론·방화 경계령",
+    "[KAI 4분기 전망] KF-21·FA-50 생산 확대 힘입어 큰 폭 실적 개선 기대",
+    "\"풍덩\"소리에 드론 출동…AI로 한강 구조 골든타임 잡는다"
   ]
 }
