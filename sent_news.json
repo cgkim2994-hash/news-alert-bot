@@ -1,9 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DZE94SGJGZlctVGFZWlRndG0tMlVLYUVzWGx3RVhEcjgyci14RWRFbGZKMFppVlA0MzdzYmIxejE1RHhoZ0dDQjE1YWJzNlVKTHpaLUNUYlhPcDE5clBLZnVPSmfSAWhBVV95cUxPQmYzRHNWSnNsSkFPU09qak9RZ2I0dlNWU3BzOUQ1RE9XdTlxa2JiaHdlVGxoTXFTVm1sTmRlcWJmSlpzRlVfSDhJWWVmTHRSM3h1TFV2bnhsRkRhOFYyWGNsal9POFpneQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aYUhsaHFFX1RabDZERElRcE9EemVMQm9FQ3ZuNC1RR3R5U0pKTnVDUGFXVHpLcE9ZcHRjRXdjTEV2ZGMzb2tRWEVyMDRNX2xMRTJnYnhDSTZ0Z3hYa3c?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aRU16aVktaTlXTG9kSVJha1Z0dTB3bWRYWFpmR3c1NHVqM1R0UWx0a2tPUk9HOW1OTWI4WU52RmtIYkZJTE02OXhieW9ibXpzNGM3QmJJS2lLN1c2NVNPeDh4MzFVRVYyRlNuZW1Tek9RQ0Fa?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE5va3NrU0FSWnF1bEpBRndBTDh1WjZ5eDdoTnhmSkVsMEhUelhHcUhacS1FNVYxUllMV1JKWEw5czlvUGdtaWV6V1pwNlZkVk1qcnRtSV91U3VCOWxWX1ppQkYtbnZ3dVZhMGZuNjc2Sk5WWVhMbi1J?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zTTZTaTNWVklwM0tFVVUzWk5CN0J2aEZzYUQ0R2pDS3BwS3cwb0hoYzNhTldFYVIyUUtKNUt5QVdMTmJtcVhzSUY0X1dFSVNRSS0zYjRIUG1sNjRIcjVqOFBUZlRKeTZZdmc?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM05oN1Iyei0tMnNCcHlocnNrWkRyMlBzSTN2ZUpYY1VXLXExQjY4aHFVdFQ4eTZnXzMxWVZrNUNVZFdzNzR0RGxSTkZKMzBmSjRLXzYxZU5DazUtaFhCRW1LRFIzMW9ZbXhBenlBRU43UkxXLWRodXN0aDlueERJRF9XWk1oQ281OVZaT1Vfc21MVlN5ZXF1T2dxQ3p2LUJQOE1kaXR1aXRuenRvbXp0Qk1VRmNNOWRQTEZN?oc=5",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWGhEV0luM2swQ2JDaGt0dnBneXMxd3RadTctT1M2MWQzME1fTW9HLV9KbnNhbGxDaHlZREh3SFZrLTBod3U1cEtSZ0xhNmh3NTFnLVI3WVpkQ0dwVHNBZkF2Z0tONm45OGdwUGZtcVQwOTQwUWtlMjRhMjE3bEltX01BcEpjNUpNc3FDVk9NaEVEV0F0aEUtSVAtWW1kNjJzb2hrdA?oc=5",
@@ -999,12 +995,13 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3RkkwQnZEdXBSa2I0SFFWcV9xOHV4TVhaVm9yVy1PclFmX3RtUE5Za1NpNHZFdVE5Z0s3VEpERmY4YUJCRTYyVnlZVkFuWmhy?oc=5",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FY0FWT25maGZ3dEdRWFlEaXJHNVV1V29odm5PTEZXeUt2TU8taGpVQWFmNEdKZldTZHdWcHBDVE9Qd2NjWDVHODhab25qR0tnNHVJ?oc=5",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQTVicHpTQUc1THhXaHQ5a0xtMEJITjJ0Qy0tRzlsRmJFQWVQcVFxd0VLMWZYZ21tSGJlY3QyVzdzb3UwTHVZNE50dGcwVUFtbmpQWjBqMHM2bnZ4NURTZTJuSS1TNmFWVUlOWk51RkRQdW14UDBfTG40Qzd1bGMzLWdwbTRDdTgxZlRFQ1JhTnI0YUw1a1E?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nRFMtc3F1LTBmcmFLVUFoX2hwcW01QjMzMW5lYXFINHJyemEzdm5ydE4wWVV1andMQ2l4alhPQXlzSmdxcWdWTkJ6MG1YZHdMZFE?oc=5"
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nRFMtc3F1LTBmcmFLVUFoX2hwcW01QjMzMW5lYXFINHJyemEzdm5ydE4wWVV1andMQ2l4alhPQXlzSmdxcWdWTkJ6MG1YZHdMZFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjajI3MG5aRzJuU0ZsV3JuMk9tTUVLTmplT21pY0FzQjV3YUdVNlJJLVhTbjBMQUpkU09ldHltRUtXeEotTVJlaFlxZ3RoNXdOWVFWM291UEY2UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44ejlrMndPWjVSbk5YVEM1MkVKQWJFNHhQclF4OXFaNkRwRFYxWktvX1BoWGR2Q3pzdzE1Zmtmal9GeE5nWl9vVl9pVFI1RlB6QThmRHAxa0dPbFhXTzFiRzZyejl4Nzg?oc=5",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16aTlqdmo0LUIwdTU2MXY1NTBSYVJVYUpOY0NIMWlzUGp5SGc3am4tRVlDcmh2ajVyLVdxQ3ZoRndzd1h6aGtOMWF4dmdUX2t3a3BBOC00Uk4?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9kakRNTGpQdFFHSGt1dlhPcE1fdElwVjR0a1ZfOUIxNDJwVENLVnRadjJoSUZIUE04Q0oydFFma2JXbXVzbDdQalZvVV9Oanp6?oc=5"
   ],
   "titles": [
-    "춘천 세계태권도품새선수권 경제효과 110억원…후속 사업 추진",
-    "친인척 위장전입 혐의 성주군수, 첫 재판서 혐의 부인",
-    "제주해상서 낚시어선 침수…승객 등 16명 모두 구조",
     "[속보] 국회 측, 헌재에 '曺 탄핵심판' 입증계획·증거목록 제출",
     "서울대 학생총회 참석한 학생들",
     "전남광주 반도체전략위원회 제1차 회의",
@@ -1501,6 +1498,9 @@
     "구미시, 동락공원서 2027 새희망 카운트다운…드론 900대·불꽃 5,000발 새해 밝힌다",
     "48시간의 휴전이 종료된 후, 러시아는 우크라이나의 발전소와 화물선을 공격했습니다.",
     "[현장] K뷰티도 아닌데 굿즈 경쟁?…K방산이 장외 홍보전에 나선 이유",
-    "트럼프 대통령은 우크라이나가 패트리어트 미사일을 더 많이 확보할 수 있도록 지원하겠다고 발표했습니다."
+    "트럼프 대통령은 우크라이나가 패트리어트 미사일을 더 많이 확보할 수 있도록 지원하겠다고 발표했습니다.",
+    "핀란드 이어 폴란드까지…러 드론, 나토 영공 20㎞ 날더니 추락 [밀리터리+]",
+    "첫마을IC 개통… 국회 세종의사당 준공 직전 이뤄질 듯",
+    "올해 첫 황금색 베레모 쓴 ‘최정예 드론팀’ 탄생…육군 ‘최정예 300전투원’ 241명 선발"
   ]
 }
