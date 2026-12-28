@@ -1,9 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MeXhROUVuRU9aU3JTZ1hPQ3BEMlNib2ZrYVJwQ2loSEFfd1hvTGtPNzNRcERXanRBS1hJcFB4SnZqT01NT2lvNzZtZU53RnBCYW9RTmRvMGE0UHRFRTBYdHJlY0VvTlRHdUxtSjdaY9IBc0FVX3lxTFA2RG1yLTl5SFVhdWpKQlRzM05DMnotMW1DZWZLeGtNbk9PX1RoQ25iZVI0Ukpjbmt6bVVFb0w1RFhjYVYzSVpxOTNsU1g5U0NlQWVhRF9meXdKMU9aOVkyTzEwNW9udWNJbWFzOG1SSUtfQkk?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iRHdxWXRRcUdRak5OSEVSM0R1X0Z4TGVpbndPUFVhRTJnYkc1VkZpVGhReTEzZ2RsRHFlc0g4Nm8tWTZGdXpSZmNXbXVJOWVTWGc2RUFzdkVJbTRfRFJWd0hha05OQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rT0x2ck45a29WSER1c09uRDd6cHBTSjY3UE0wb0E4ZXViSXRxRXl3TWQ2bUJfc21JOVZ4dUZHSE5jUVdIVHJHZjRhVkE5dW1ZbHFFbU5CT0t6VWotMm1JMGp4am5vd01LN2VGeG1yYXloWVk?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5hbzhDVFc2ZjdibTNGblpJUEhEN25sU1YxeTFrWmF3b1ZCNDA5YjJsYzNOMnlla1pfbW9WUE5fVHZnVVdHMXVPOV9sM2hUa0FCbzZjd09JcXVqUQ?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hbDY5N1Njb3V2ZHpKYlVkY1VackVUU1FnMGNiUTk3TlBqMFlka1NHQ2lUUld6b09RUzJ3RXdjRTJBOUN6UTEyZUV6Nnp4eDJ0a19Xbk9nN0xzQkRLNGtWQi1mLWFEOWVIRkpV0gFuQVVfeXFMUGJiSTRkcXdvOHd0NkJUS1BiZXhOY2cteWlOM2ZNMDA5QXAxR0JGZlhCXzNJeG55OHJCS19pT3ZkbWlkUFZ0ODR2aEc4andCNGF0eXVZQVRza2o3SkRwcnFmU0xleHBCRE5uVV9vR2c?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxNblhzMGhsU293bDE5eW1JV0E4MmR3clpTT1FnM0VJR0JOUE9lUU9VbDdvd2hldUY3em1OS0tNem0yQVdfT1hsa3c0bEpLRWFnYm1qaUJaOGkzaTRnVlZES1lXM1ZBNFYwWENjekh1SjlWeWcxdlY0Q25ZVG5uZkRiUDBn?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTFBPRVUwaTY3NU42WVJRU3NXNGtSWkVGQ3J4ZmNfeVJmc0pFYXFxVmZqeFF6U3ozcWJJT3FZUG1SNVJpMlVUdlV0RXFYUGZlSEhya2tsWmNxYlMySzE2dWh0YW85ZGxuTEVZaHhHSXJB?oc=5",
@@ -999,12 +995,13 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NdmwycWtBR0NTTlFEbGFBVUYyYmdJdDcwYmhqd2JyejRLcUFGdXJYazUzb1NnbjhOYkdyZWlING9iTjBZM1gzUUpZd2NCUDZ0amfSAVNBVV95cUxOb1JxQ19QTVl4ZjJzRVhNRU9LZHJ5M1pWc1d5TTdhNE9vem9mNllBeGZwVXZ3Mi1yVE5QYVNyVjAxdEtUUE1hOU5JOG55bjZhX3JwTQ?oc=5",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE9adHlhay0wUzJiTl9lWnJiaHhaaVFEM0hjQ1VoSDRqSUxvNnZhSjR6eXRkZWQyN25SV3pRc1MtUzFWOXZ2S1UyZGtDRDRQTmhGRzJhOTliVm00MWkxVjBWRzB0ZjhUVEN6TktBQWJWQdIBc0FVX3lxTE82QUx3QUphWFR6WVFxbC1zTmZFbF82YU95RUJUc1d2UjBjSjB0bTJjeVh3YWQzVjMwWFdvc1Y4dG50aGx1RlVSVEpMU0JvblA3Z0RfVS01TjJheDZ2cE9LNzdtRTU5eXdPU3dXQ2NOaTBCZlU?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPbGxXQUNJOThJaFUzci1KNkRLdk9PVkk3UUdzbmtxUzBTTjh6WDBDOEJxY2F4MmYzcW9FQ3VHUjcyXzN5bTB0NnJpWUJWMkZWbXYzdmlQZ0VPNENPUm93MQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVJxVlltcVlJQXFpZGc2T194R2tDVFg3cXRKVVlVbXlheW43QlRtSTlaN3JCLWE1b3Vxb0hKSVNlelFlc3NGQ0VDNVVWbmR4TzFtS0ZoRkNSYWFwcUNRLTNmTmhrT2RQMmlFX3lvOGthcTdrVkFLRlNGb2tjYUt4NFhGNzRseWRidE5Z?oc=5"
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVVJxVlltcVlJQXFpZGc2T194R2tDVFg3cXRKVVlVbXlheW43QlRtSTlaN3JCLWE1b3Vxb0hKSVNlelFlc3NGQ0VDNVVWbmR4TzFtS0ZoRkNSYWFwcUNRLTNmTmhrT2RQMmlFX3lvOGthcTdrVkFLRlNGb2tjYUt4NFhGNzRseWRidE5Z?oc=5",
+    "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQY3V6dGxmTHpCMkUzU0w2RTRSclRkbTNDOHQ0YXMzNENVZXB5el9LTlZ4bGdmT0RhMVdwcG1tTjBCQ1ZTSXo3Mzc5OXVUZ2t6TEQtdTlabVE4X0pKeUVRNUxBczVLRGNyajZsMDM2ODhvem9GVTJwaGNkMllLZThMbERUNnlnb1NqSFNQbkpuVXc4cGVJeTBLUUFJc0pnUzdma2hoZGlJZ0xxdGhYZzFyY1FuQXpBdld3ZFhEcnl2NnMxamR4M25CWGowRHRvZHViNGowRGFGd3dTenFZb2haemdhYXZwSkwzZnJ0VWRkbWg3a0J1dVdrSDRDVUxTdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE53dW5FaVdqUy1rc01ic0VrZ21pbmtwc2wyYnZ6VU1PYTk1RjlkRGo5aTBITTdnSmpDZTFTLUFSZmJHT1ZQTEE?oc=5",
+    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5hdFBpYmRSWTlhREExSkpPamFqUG5ENl9vTkNnYnNpN2t2YnpYZEJtdGhhaTl2QWhRam82eE16SU1xb085UXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA0TlBJVUE3ZjVhbnNhRF9GQ1FCRHFnN2tMbm82bWV1cWtrZEU1T0NiMFMtdS1QbldxWEQxLXFlWjNzSlJCV0E?oc=5"
   ],
   "titles": [
-    "핀란드, 영공 침범한 드론 추정 비행체 격추",
-    "“정치에 관심 없지만 나라 잘못된 방향으로 가고 있어”… 대학생들 총궐기",
-    "15화 러시아-우크라이나 전쟁에서의 법, 안보",
     "Türkiye to Sell Romania Another Warship and Anti-Drone Systems Amid Russian Black Sea Attacks",
     "Iraqi lawmakers warn airspace is exposed, call for stronger air defenses",
     "Iraq launches 'Fist of Justice' operation in Maysan to arrest wanted suspects",
@@ -1501,6 +1498,9 @@
     "수주 절벽 K-방산, '한국형 샤헤드' 소형 공격드론 승부수",
     "‘미래戰 최종병기’ 플랫폼…국방 AI 발주 1100억 돌파",
     "한화시스템, 위성사업 보폭 확대…탑재체 넘어 본체까지",
-    "한화시스템, 12월 국방사업 6100억원 이상 수주…AI·전술통신 R&D도 확대"
+    "한화시스템, 12월 국방사업 6100억원 이상 수주…AI·전술통신 R&D도 확대",
+    "Portugal Plans A Local A-29N Super Tucano Assembly Line By 2030 For Anti-Drone Role While Ukraine Bought Four L-39NG Jets",
+    "엔젤스윙, 호반건설 ‘시흥거모 B1블록’에 무인 드론 스테이션 공급",
+    "벤처기업협회, ‘2026년 벤처업계 10대 뉴스’ 발표"
   ]
 }
