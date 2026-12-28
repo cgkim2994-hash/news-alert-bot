@@ -1,9 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzTEF6YzUzV2NjeXhiUFYzRC1uQXZsaHdFb2didElQdVlTN0Z4LVBiLWR3bWt3cU5KLWFOUlc1bjE3dHVQdkFBc2NnNFVSWWd4dWxsYlNYNUNXWl9hMWpOQURLN3VLUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Lc0RqYWVRdnRHZE5fQmlVRkhudVBzdTQ1MUVPajRpNmNOZFBXOTJDSXBSQ01Rd0oxdUJhRmtrbVZ1WFFYVk9VaTJlLWMxcEtlcGRGQ0Z0SGxtR0xlSEhMU0d5THg0QQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ORHRpQjYzXzBxbVpoTmNtY0xXbFd1U1NVLS04aG9ENC1vTGg5S0cwMFRZY0pLaURDZ2Z3aWRCdkI3UzVNTlM2WXd3UUtZU29OSlZ0cDEwV1ZTQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vUFRrNGVjWmNrak9Yc2lZZ2tFcXpYQ3FXTFNtMy1WZ2M2UGlLTjBpTm9VZGVpdHl6ci0tNTRuSW5QNDNZSklBYU9qQWs4YzhVb25Z?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqdDEyZEFsajQ5ZDVTd29GQW5lSDlnZDN3MV9qdnkzd2NsUjAxbHFKV1FiM1RlUUJObU5GV0EyUEFFZXU0UXZLd0lUcDRNWjlyUWNGcUpLSEV3UElmLXVVdElPU0JGa2c?oc=5",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFNyMm1jbnJXRERMX2c4MkhSLWxpd2RiOWNXXzFqWDM5MUF1cUFESzBUZkc5LWpSMFNrZHJyRTNhSUE4aFhWR2s1X0wxRGxGZ1hQWmdscUJDdDlZVnNrUWVqeVlXdDJlcmR3d0NLZ08yZmpoUTlUQUFLTGNuNnF1LUVReVZ6RTYtZTRjVVRMQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRkpidDZacXpBS1pDazRuaHRXXzAwSEowSW85R1Y4cmkxOV9Pc3RXZk1SNzN0RnUtRzlBb0dtVXZIN3pIVXVDREtoTGlKdG5uZThsUU55VlUtRllWQXVuQ3c0MExqV0NUa09sejdBRFNtSHRZVVdKa2J4bTBaWGk5UmpaeGtjdTYyRDFmVU41VlB0UTVjSHU0eVRpZjZuSjRseXRlNmpkdTVwcDgwNGdEbUc0UFJ2YWJmbl96TDJId0U0cVcwd0g2dzFn0gHKAUFVX3lxTE1GSmJ0NlpxekFLWkNrNG5odFdfMDBISjBJbzlHVjhyaTE5X09zdFdmTVI3M3RGdS1HOUFvR21Vdkg3ekhVdUNES2hMaUp0bm5lOGxRTnlWVS1GWVZBdW5DdzQwTGpXQ1RrT2x6N0FEU21IdFlVV0prYnhtMFpYaTlSalp4a2N1NjJEMWZVTjVWUHRRNWNIdTR5VGlmNm5KNGx5dGU2amR1NXBwODA0Z0RtRzRQUnZhYmZuX3pMMkh3RTRxVzB3SDZ3MWc?oc=5",
@@ -999,12 +995,13 @@
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE44cFctUlYxNmNmS3plei1LLVdYUVhsTGM2amU1Q2d5RUZ4X3JGbDhhSnZVd1hzbzFzUGtmdkFtNmV4dHhUWXAyejl4WE15ZkNBUVROWmxidDRDWlg0WmtNSVNNYUV1ZW5sOTBoVzF30gFwQVVfeXFMTThCUTRBMXA1YXNjM0NoTUU3S0hoTzRSYWNkUlRLVWxrSzZZT2t0MzNuaWFuQVlZS2NwU3o5YVduYjFxb3hqQWFpazJwWl9RUHd3SExrS0RrZ3lRaUs2UDZXMlNBN3ptVWxuTlZGYTNPOA?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CQklidGNRM0dXNWZzZWdYeG9VQWxSbkdwdVotTEYzclhwMHFzelV6S3B0VnVkSjFlX20tSElSTmg0aThzRVpaSnV0SmItbE03QTkwSmZDS2hfbmRaOFp0cXlCV3d1WVkzV2c?oc=5",
     "https://news.google.com/rss/articles/CBMiYkFVX3lxTE85bnJCU3ctTXo4T21ZSTNEZFBjQWNpaVNQVjQ3UUhveDBJNXcxa0JOVzFWaUh5aElRU0RmX3pJUS1ZWmtjM3FaTzgzOVNqdlltWHBoRlFoN2R1MjFpTDRqbVd3?oc=5",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtUTB0UXhCZy1rRkxXN1l3ZDc1ZVRGbHM3V0ZTUFlSdEpDdUhENkVwWmV3c3JqY01ERUUwb1l1TTJMTlFDVll4Ny1TTG9QZGhPY0VQWUFNcG82UGFjSGxjUVVR?oc=5"
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtUTB0UXhCZy1rRkxXN1l3ZDc1ZVRGbHM3V0ZTUFlSdEpDdUhENkVwWmV3c3JqY01ERUUwb1l1TTJMTlFDVll4Ny1TTG9QZGhPY0VQWUFNcG82UGFjSGxjUVVR?oc=5",
+    "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNVdCbGNXbUhvRmVnRW9mY0JBVHpFQWZQeVdoUS05YlpXaVUtaEJhZUNhYUdENEZNTFBPc3BScm5oMWhmSlpoNjZVTHhOZkRFM3lycWdiLVNWNmFrcmlhY3hjQ3BtaE5fNkZrWmxXZTR0d2oxZ0drM0pxdE9tcTRDNVhn?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QM1RlY0cyOGdqMDRMSC1NWUlVVUdzRkpLUzliYkxoYjRCc0lSbzI0RFJFTU1vNmV1MDlleU1MSHkyWGJnSkRLUWxXcWxibDRMOGV5SGxhVHJ6TVlIU0FkNzB0d3F6S0FlaHFQZTV3?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJNHVHam83VTFsZ1RZbk15aHZlRndxclRoZlBmbExTc3lSRHdTRmoxZG1IcERrejh0UVh3ZEw3bW9mcWJGSTJMNHRqQzhRV3NMWW14N2h2S3RKWDQwdmxKddIBeEFVX3lxTFB6MGpHWXdOWmhyZmEwcXQtc0F4aTY0MS1TSkZsQ2pISlJMczhXUVVqaTlzam1nT1VVeGxvdjJ3SllfQnFPMEZKYXdkeDBKOEtzODZaY3U5bG9OeDBKRjM1ZGdKMHNxaWppRlZFbXMyWjZQLUxacDR6YQ?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLRU05TlpyUFlOYlZOeWMxSzlJbWhOQ2Z4RFp6alBnOW9uemxuaTNneEZxbXR2VENKSWhiMExUVzFUMnBjdWFnLVY5eFk5TGxKdk0xNVRZTkdvQnl3WjN1S2dpTE9xLXdobWdubEVodw?oc=5"
   ],
   "titles": [
-    "우크라전 주역으로 떠오른 드론, 흑해 떠도는 바다 위 폭탄 됐다",
-    "[게시판] 하나증권, 서울 취준생 130명 건강검진 지원",
-    "[게시판] 국방기술진흥연구소, 세계 방산시장 연감 발간",
     "[게시판] 한국방위산업진흥회, 창립 50주년 비전 선포식",
     "\"거창군, AI·드론·로봇 실증 수도로\" 전문가 머리 맞댔다",
     "국방연구원 유치…계룡시, 출범 23년 만의 쾌거[공공기관 이전]",
@@ -1501,6 +1498,9 @@
     "대장홍대선, 인천 계양역까지 연장 추진…3기 신도시 교통망 확충",
     "구미시, 31일 '새희망 카운트다운'…900대 드론쇼·5천발 불꽃놀이 장관",
     "\"발전소·데이터센터 위 드론 금지\"…사우스캐롤라이나, 규제 확대 법안 상정",
-    "아주자동차대, 충남 자동차정비업계 대상 하이브리드차 진단·제어 교육 운영"
+    "아주자동차대, 충남 자동차정비업계 대상 하이브리드차 진단·제어 교육 운영",
+    "UK Adds 155 Anti-Drone Zones: What the New Rules Mean for Pilots",
+    "드론 잡는 레이저, 광섬유로 빛 증폭…핵심 소재 국내서도 개발",
+    "고흥군, 남열해수욕장서 새해 해맞이…드론 1000대 공연"
   ]
 }
