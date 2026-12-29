@@ -1,9 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81ZVZPY1puay1sZnhPNVBRWjB6bF9YYXdlUTYzZktSRGZkSHlOa0UweGRCNlhhTG5CZng3d09ValJNVF9wN1ZuVEt3bzU4Qi11dEVuODlFMHNVNWPSAWBBVV95cUxNLUEyMF9HakM1dHRjRVl0Z2FhYWpzdjduUDVSV1JiSFkwdEk4YjdveU5Jd1lDVzN5eFRrYXc2WGdLMzJLRlVHQUVRTjY1VUdHRXF1dWp4SmNndmtHWWdKMnA?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6ck9pMVNkb3pQVG5IMGlUQnRqc0VXNTFlYzcyQXgwYjE1UTRrUHB5aE14c2lESlJPbm82UkNSdUFDNmVDUzdhdC10aUhXVllDcS1WeGhLU0FPak0?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ta1JUbU5jaXVQXzBvckoxRUpyQlNsMGtNYl9RcUhEM3BHWWFsYkxzSmNfV0JBY3U3Ym9Dc1VWOWJLWFhucmZOYkJwbm5oT0k4cUtaNWZfVFNqNzNrcFo3S3FtcWxUcHdyc3dNdE50My0?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE14VlJYd1N4X0lndUVONFN1RGxTYUQ3QU01T0dlUERMcHdOS0VMUERfdVVnOHg3cEpTTThLVUd1aDViMDVJVDQ1VjJjVnBuQVo2LUxnM0xCakJtLUpTaDY0QWtZaUFETE12VHp3?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE16VDMza0JtOVJvbnc1TGFRX1RHcnFhaTlwUm14MkU5SFNXdm5Pd1ZfeHhLTTBtai1peHhXSTE3VDBqcDZxMzFSSDVqaVVIbzRnbnFHSkYxcE9EREg4bjMwbHp1b0JKNlNTb1Vn?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NWHJXM1BlS19meFdGNko5c2NtSjVYS3NONDdyZk9Sc3o1VC13ZUdJb1ROdFAtLVFaSmx4elFLVDA5dENUdUdqelFCM3ZzQWxIVXl6WlgtV1FwV0tOMWZmNlVCMjR3QQ?oc=5",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aeXc1d2NJbGMtV1A2a0dET0FrSXkyeU5VOHRCa2dYTnBpMjJjNE55eExMd2dzVGtodUxXb3Z4SFBhc08tbjBXR0hpMHdPazZzWGt1TGxBU0JEaUtFUWZBZlB5eEVkcUNkdGg2N2s2RQ?oc=5",
@@ -999,12 +995,13 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1Y0Ytc2dPdVpoSjlCN1NDRTJuUVRaVWJhSFc3OU9PYmpNQ1BIOWVubTRYU2x5SWMwZ19CN0hyNF9PU0lDS1M2Z251YnJRZW1NNjdNOGJWRDZhV0gtNmdSbmR5T0RtaVE?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mNnVwbU5XN1U1VDl2MkRlRmVJcHJFRHY1bTBqYS1LVlhreVhGWE93TEtURjM1XzMyRVRwSV9WRHJWMFJha1ZTOGh5UUFLaktTRVl4MEpB?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mN25DeTVVYnFMOG45MXVwYXp3ekNaQmYyN0p2ankxUl8ydk1qZUFIa09JSXYwQWNpdTh3M2NUTHRmVDYwOXQ2TnlOWGZLTTV4X0lQYWd1SmNwZTZGNV9qNzU3dlpVbEVhbkIxZHBBUkU?oc=5",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01eUd4b3lLMUc3Vzl5dHBZUWZPNUZFcG5JU3lScE9YMEFWOVpmbzdxcjJoQXozdW1UU2xsc1lCTFpIcThPcHBmWk5RMmo?oc=5"
+    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE01eUd4b3lLMUc3Vzl5dHBZUWZPNUZFcG5JU3lScE9YMEFWOVpmbzdxcjJoQXozdW1UU2xsc1lCTFpIcThPcHBmWk5RMmo?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fOXA1TWNqWXFYQ0FzWkk1TWtmZzdNLW0yWUJleU9NRl9VVEVXdVpYZ2JZQW9WT3kwbXk0X1pxZlRxakJ4eEEwT1Q0MHU3ZGt5OGlqWkoyelJDNTNqR1NzaklpWDRRT0pycFVmUmdFZkE?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqRm9ZanowbFh6R0NjWmRJSC1aQWxiTFpJenZsUzFmcnhoNmtmTWZYcktBQngzVk9lMkt1TFNxVkhyc3ROam8tbzRGQk9RbHZ4Si1ZSTBoMHhNVFRLMG9Ld2pQYzk4d3M?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVY0OVJ1UllraE5OX3Z6RnFHTkdiUjE3b2l1eEhuNFhqX05URENEYkJPV2NvaFFkNExlTGg5b0lhWVNOTGF3R09lT2c0SDlVUUZyYWp2OUs1RFFld0ZlWU40X2F2eGsxRnZtUjh6Y0xFVG9wcjRld2xfWDlVdU04LVhZdmNhdVBGRXdtazA5NnduSkNVSGxWUHRuRFlqYXlIRHBzakNHbXV3ZEx1S0JZOGl4WG8zR0I5SGo1Zk44RXFaYU0?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xM3Jmd0JuSWNxYWlFclpuaDhCckdYMXRjdVQzLWUwRVRYZEFfZXZub3FQX3BJRGY4LWhYOFlqTTB3aTNKRGx0UzdXaWk4QkxWNDJEWk83bUE3dDBTNkJ5M2hqaEhEZw?oc=5"
   ],
   "titles": [
-    "한강 드론라이트쇼, 시민이 뽑은 '2026년 가장 큰 행복을 준 정책'…서울시 10대 뉴스 1위",
-    "미 육군은 기존의 전자광학/적외선 센서를 활용하여 중동에서 AiTR AI 무인항공기 인식 시스템을 시험하고 있습니다.",
-    "[르포] `풍덩` 소리 듣고 피지컬 AI로 구조 돕는다… 반포대교서 내년 실제 운영",
     "간절곶 드론쇼 해바라기 ‘세계적인 명작과 드론 기술’",
     "간절곶 드론쇼 해바라기, 새해 하늘에 뜬다",
     "[사진] 추락하는 러 드론…휴전 직전까지 치열한 공방",
@@ -1501,6 +1498,9 @@
     "한화, 이웃돕기성금 40억 기탁…8개 계열사 참여",
     "국무총리실, 제20회 국가정책조정회의 개최",
     "‘드론 3대’ 들여오는 데 5000억 쓰는 일본…한국 예산과 비교해 보니 [밀리터리+]",
-    "JD닷컴, 로봇 300만 대로 물류 재설계"
+    "JD닷컴, 로봇 300만 대로 물류 재설계",
+    "1발 2000원 '천궁' 레이저, 한화시스템 후속 양산 1653억 수주",
+    "Drones and anti-drone systems to be bought for Latvia’s borders / Article",
+    "‘1,000대 드론쇼’와 함께 맞는 고흥 새해 아침"
   ]
 }
