@@ -1,12 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoLTVXWjZlSVJXRnRVNkNrRFVsVHRjWEJrMHVQMF81dXZBaVBHdFp1RlhKTXY5cDFObFowMGVkR2lpVWRVR0VvbGhwdDZTSDZrMlpRVkNBcUJfcTVJT0pYQtIBYEFVX3lxTFBoLTVXWjZlSVJXRnRVNkNrRFVsVHRjWEJrMHVQMF81dXZBaVBHdFp1RlhKTXY5cDFObFowMGVkR2lpVWRVR0VvbGhwdDZTSDZrMlpRVkNBcUJfcTVJT0pYQg?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9MbnZZcGlIX1pQU3Fvc0ZJMXF6VDB3VmhOM3pQM1hCLTVFY1g0UFZOWEZTd190TlUtcTZRR3Y1a19Lb2wyT3BKTXB3dzI2S0FrZ0h6Y0M0dDh3YzFwc0JKNdIBYEFVX3lxTE9MbnZZcGlIX1pQU3Fvc0ZJMXF6VDB3VmhOM3pQM1hCLTVFY1g0UFZOWEZTd190TlUtcTZRR3Y1a19Lb2wyT3BKTXB3dzI2S0FrZ0h6Y0M0dDh3YzFwc0JKNQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xckk2SGE1eWZfUzRVenhPaF83RVNqVEduaDJJUmpWSVdpNkhCbDNWOS1DM2tlM0ttdlAtZWVuc2h5MEVoWUVNcDgxZmVobm45bEMyQjhONXZxc2szWnZVRtIBYEFVX3lxTE9xckk2SGE1eWZfUzRVenhPaF83RVNqVEduaDJJUmpWSVdpNkhCbDNWOS1DM2tlM0ttdlAtZWVuc2h5MEVoWUVNcDgxZmVobm45bEMyQjhONXZxc2szWnZVRg?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nUTUydk5oTDBSeHV4cTZna0F1UldZcEFlNUJKSVlVdG41VWdkdnBmWGc3V2NocDd3bjFuamwzMFhBMDFkeUx0b3BjTWJXbFJxMmx2UmozS3k5NTJhN0M1TdIBYEFVX3lxTE9nUTUydk5oTDBSeHV4cTZna0F1UldZcEFlNUJKSVlVdG41VWdkdnBmWGc3V2NocDd3bjFuamwzMFhBMDFkeUx0b3BjTWJXbFJxMmx2UmozS3k5NTJhN0M1TQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43Snl3NGVSd0hVVXlLVlVSSmJxR2Q2MlhIMVBLYldxQnlFNGNISUI2Uk5KNXBwaWZ2QWFVVXFTLWtTalY5S19pUS00aU82Rmx0NGpHWHBqUW43YjBmY0ZqWdIBYEFVX3lxTE43Snl3NGVSd0hVVXlLVlVSSmJxR2Q2MlhIMVBLYldxQnlFNGNISUI2Uk5KNXBwaWZ2QWFVVXFTLWtTalY5S19pUS00aU82Rmx0NGpHWHBqUW43YjBmY0ZqWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vS1hPWkFOa2NqZzB3bE1uMVBhZDFVeFRjM2xMM0NnS25JSVJUZ0JjWmdlZU1ldHItdWVaeHBIN240MmpySDkzMVd0a3p5Si1XdTFTQ3ZCNWlVbHdPTFVVctIBYEFVX3lxTE9vS1hPWkFOa2NqZzB3bE1uMVBhZDFVeFRjM2xMM0NnS25JSVJUZ0JjWmdlZU1ldHItdWVaeHBIN240MmpySDkzMVd0a3p5Si1XdTFTQ3ZCNWlVbHdPTFVVcg?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kczZ3d2J3STdfSDVPVkZicUJGcDFmNHVhSFpDcmYyX3ROU210TWxXZ3JlZWl2Y0ZDSWtoVEtvYXB3TTRNZ1otc0FfN2ZreTJEbzgwTHFaV3BBMUZOWTZqYtIBYEFVX3lxTE9kczZ3d2J3STdfSDVPVkZicUJGcDFmNHVhSFpDcmYyX3ROU210TWxXZ3JlZWl2Y0ZDSWtoVEtvYXB3TTRNZ1otc0FfN2ZreTJEbzgwTHFaV3BBMUZOWTZqYg?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VbWJicUlzOGdDUktPb3RJNWkxUUI5R3F5MXI1R2M3YnpLM1FXRTlLbzRveWZTanRvWnhtQll4Yml3VWx2SzBNRzdLVFVWSk5PSnlvWnJCeW84ZXdqU0JSQdIBYEFVX3lxTE9VbWJicUlzOGdDUktPb3RJNWkxUUI5R3F5MXI1R2M3YnpLM1FXRTlLbzRveWZTanRvWnhtQll4Yml3VWx2SzBNRzdLVFVWSk5PSnlvWnJCeW84ZXdqU0JSQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zalpaSmI2RHNmRDBHVzRnWFJhR3BjaC1uMks0alRTbURneTRZM0lGTFkzSDBGMmZfXzRYRkNUWndoUnBxeXlkTnYwaGwwTTFITmMzMGFHdnVqbmNzamhXONIBYEFVX3lxTE8zalpaSmI2RHNmRDBHVzRnWFJhR3BjaC1uMks0alRTbURneTRZM0lGTFkzSDBGMmZfXzRYRkNUWndoUnBxeXlkTnYwaGwwTTFITmMzMGFHdnVqbmNzamhXOA?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwaERDQ1Znd21hR1QwdXE5SE1BTGFMWkxwZlBYQmppczduUVpsSnpwQU1ZZDNQSE9sU3NvZUNEaHdRZWhqZ1ZqZ0Z2bWI1RlREVnZLakNDWVQzNXVKb2Ftb3FjYTM0Zw?oc=5",
@@ -999,13 +992,16 @@
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xYXc2b3MtZ3FFYmRqZENaWlJxN1Z3bWh1elJVYmF5Qnp4SnZGR1hMMzV6RTgzYTIzblhnX0pkLUdHNXp3OG1aU1BCZ2xnbjBlXzJSYUpsQUFWYjhpVjBPZnBjNG94N3lB0gFrQVVfeXFMTk1EckZWU0YzZVRaaEFnOUhvQzlsQkpDdXZBcmRlZlluUHRFZUk1SUlBbHJmVUZtSS1ZNFVjNHJOOU96SGx6VHppS2pUYlo1UlpuQlJna0gxVmNkQXhZd2JQUXJLRk1XeHVoU3M?oc=5",
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5GMHpUVEdHZXRZVlZNX1hqZ05lWVI0TWhhQk13WnZFb1lZOVhhSURqY2xpWUpxTVF3aS1NcmtXVS1UZzQzWVE?oc=5",
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tTldHcXAyRnl5cnhwNDBhalV0V3poel83OUFIWVRGQ2s0MG80SFBaVFVidF94OXBYZEI2YklSUmZyUEtVZFE?oc=5",
-    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1DOExZVW1jN282a1hheGE5YjlzSGl4QllPWlM5WGtmWHRQWG1oNHk0V3dvYmxOQzlVMUZ1dEdKZ01BSldZaXc?oc=5"
+    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1DOExZVW1jN282a1hheGE5YjlzSGl4QllPWlM5WGtmWHRQWG1oNHk0V3dvYmxOQzlVMUZ1dEdKZ01BSldZaXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WMEl2MTllSV92ZWxTMkdsNWsxTXp1TFJTMEFIZjJhWW1iRUtxUmNfYUcxMjNUM3d2MS1CNkRueUtUQXFjcWx1UjNSVXpIcmdqdVVuMzVkVTNROWhZYzVF?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa2ZFQVZZcG8xcDJ4RUxpUVFET2J1Vi1FTmMwY01JcDF2WTJZZmZyTEdfU2cxdkdockJDc3NQLTJxckR5dENOS3FIQWVxUlRCdzEtOHk0Um5wazRaWDlnZW5iYXhLZUtIeVg0cHQ5anJBWk55c1hFUm1xTi1MbV94ckdZVVdJRGxtb1J1bmlVdFEweTdlY3hGcHl3eXpyOTdBSzNEeQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPM0NtVU9nUXNKcGFEZ0hESngtTjNWZE0tZDFqSEN0SzhJVjlYLVUyTXVhN0x3Y01pR2dqbVlRX1FHaEFUY2JwOWxkZ0c4b3UwbjN2eFhwTnRORWl1bkJNc2dGdlcwSHFFNy10SkJZSjdwNHdHMmctWWRSM3EyTkVFWUVSSnZtX2xRZ3ViMFhZajJoNmxFN2NCdWx1T1hGZHFYdVVOc2VBRQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Wc2paUXlQTWNsamY4aUlXWHFhLWF1LXRYbnVFd2NrMmhRY3gwYU9zT1RORDZ0enlBYlpVRmREOHluWjlrQ0xwOV9ySVB6a28zOGpIcVhn?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTFBFR04yeEV3ZU5aMkQxNXJuNHdHMVd3NlFlWXlsdUV0WV9qTl9UQVdHZ2tUTmtMV1NoSWQ4Z185bFM2aUl0V1ljMmI3TjZMZDBFM2pIVW9hNXJrZ3N6NGpZcXF6bzU3T1BhVDEzYUpGSDF3dw?oc=5",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSzFnUGl4MGlxeWZhQU9CT2FOZkVEbjV4Y2dHRVdiRl9ZalNqc0F5NEdKeVFVVTQzdXFTYjFHV1BvZnE3VzZNR3NnSlRlb1FxekpCa1FhdWZxZi1UYmRTX1VVbFNoLS1LTUZCSDJ4enI1WXU4VjZLZHVOYmpiMENqQUh5WTAwLXM?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE85ckN5akZabDA1NlJ5WUc1M19zb1dIZWkyb0ttSGt2elV1WEstbGxWaEZDR2RUek1CVHJyZnZ4Z3ZkYVpqd0hjZHBqUlY2Q09MMkpLaEY3T3BoMFZtZmpZSG84TnRqWDNXWV9XR2RkYm9fcjJSaXYyLU5PNDI?oc=5"
   ],
   "titles": [
-    "'성탄 휴전' 앞두고 난타전…수십 명 사상",
-    "정부, 드론·대드론 표준·인증체계 구축…민원 혁신·국가유산수리 제도 개선",
-    "AI 잡는 'AI 무기'가 답이다 [AI가 바꾸는 세상]",
-    "Anti-drone nets instead of traditional canopy: Zaporizhzhia puts up main New Year’s tree for first time since 2021. VIDEO",
     "Zaporizhzhia welcomes Christmas under anti-drone net protecting city tree",
     "Air Force Reserve Evaluated Anti-Drone Lasers at Homestead for G20",
     "Sealand MOD base becomes ‘anti-drone zone’ with new powers to destroy drones",
@@ -1501,6 +1497,10 @@
     "고흥군, 1,000대 드론쇼로 여는 정미년",
     "고흥군, 고유가 피해지원금 집행 평가 전국 ‘최우수’ 쾌거",
     "고흥의 흙, 여섯 작가의 시선으로 피어나다",
-    "고흥군, 지방세입 체납관리단 행안부 성과평가 ‘S등급’"
+    "고흥군, 지방세입 체납관리단 행안부 성과평가 ‘S등급’",
+    "스타트업",
+    "Finland to buy $85 million anti-drone radar system",
+    "한국공학대 연구팀, 드론 통신 연구로 국제학회 ‘우수논문상’",
+    "[밀덕텔링] 트럼프가 두려워한 건 ‘드론 암살’? 쿠바 공습 두 달 전 ‘마러라고에 생긴 일’"
   ]
 }
