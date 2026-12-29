@@ -1,7 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjRTlvdFRDY2t3NkRUc0xPTmxLUENvQnBILVFPcXZHSUF4RzQ4OVRfTVBkdG5JdFpPd1V2d0NfakRCVmtYMFJvOVQ2YW5ZX2RweDNGUEdYdl9RRmNI?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDQlUxcmd5Nk1NbkNDTFZPZmxRQlhPTmQzXzRtQnVhRlJ1UEtfVHZIbmFQWVZQTFhmRHVzbEVDQ01LX2hLdU9ndmdvYTAwTFpGUHlac3czZUdmYVJfUFpCaDJ5d0Q3a1o2NXlsWmYtREtSb3Y5?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UNkc3UmRVSDV5b2FwSlpIYUJlTDBoVFRXdW1nNUd3MmFQTE04UU8wMkZzUmx4NWRROUJQN1FieUYyZDg1RTdobnB6VjRYeFVKaFpVQzY0VnZoY210MXZCOWdIM004SDN6dXBOcGppc0dBNkk?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JeHFwWXhocXV2aUhUX2dpeTlpUTc0cnNBZ21ESmhrRERTWG1DRGEwV3RINmhvd1pMaW1XWE9yVXZmSThqbFJLZk9OWXNFX01uQVUxZVpqOTRWZHhsSTFTSF9JY0ZnRlp0?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96b2dZZE12ZGxRNUlQMVdIMGd6dmlTQ0RqRVVuckt3cm9xYmt5LW43c2xoSVB2WE5tZTUzZ25kLURtT3VXNU1OemxyOFZfQXFxMUhzNlQxU3dYRXg1Rlk3b9IBYEFVX3lxTE96b2dZZE12ZGxRNUlQMVdIMGd6dmlTQ0RqRVVuckt3cm9xYmt5LW43c2xoSVB2WE5tZTUzZ25kLURtT3VXNU1OemxyOFZfQXFxMUhzNlQxU3dYRXg1Rlk3bw?oc=5",
@@ -999,10 +997,11 @@
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1mTUpNZzMwcnhYUzI4OHk5cElsQkdESVlvMHQ2dm42U2NXU2hrOXpEMmNmOEhiaVZzcERhMU5VYnJFUVZhb2NhZEg5bUhybm5WNnFaY2JJaUpQU3c3ZHpIS2UyYWpmcHVh0gFrQVVfeXFMTk41Y3NBbVFVTUlleWxRZW5VdnVNQWtJV3pvNHJybG9HTHpKTDNPOHlJUXVJS05PUm5KdjBYRm1hS29GNnhiajNOZk1sdEZMUHRXM2Ywb25hNHdjZnJmRmJIbnBjSGRFWnhHMm8?oc=5",
     "https://news.google.com/rss/articles/CBMiQkFVX3lxTFAyVVFPVHpDbkZCZkRGell5dVo1LVVVWXo0dlBfeGxyQm1ZempabEVSRVdnYmNFMEFDdVNjTDRsTkhsdw?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SX2s5WFBUOFV2SXoxTE1pTTU0a0xJY2ZlUjdISVUzelhnNkxIc0MxQzBpVzVKMVZndzk0YUREanA3cUhGdldLelBxN0QwUXFjS2dOZ01XSWtYSzdaVlMza3hXazY3dGMybkR0OTlJZURRbmdHVVF6QUtYaDBtLVk?oc=5",
-    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tNjE0R3FxeHpwelUwNlpDdFlJOWItUllyY1VzNFpZXzRIU2xMeUtjQVpoRzdlSm1fR096MWNVZ2RWZ0Q4MDlLdWVfZF9Wc2ktRVJR?oc=5"
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tNjE0R3FxeHpwelUwNlpDdFlJOWItUllyY1VzNFpZXzRIU2xMeUtjQVpoRzdlSm1fR096MWNVZ2RWZ0Q4MDlLdWVfZF9Wc2ktRVJR?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50TE13NFRfalp2cW5va0ZadjM4TWNvMkViZmc3MU50eVIxSktnSHN6UDFuVzc1VDFJN2doenBQXzFydTlTczEzTmhtMlkyekRBYnpSOXhSX2tzUUtZ?oc=5",
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYkExOEpDRHU0b1NHbFBCb3Fyc3BNdnIwT2JlWm55Z3hwdU1qX1ozalNSSGkybl95T0NhWWdHZFRCNnhnVVBUU2VhclhTM3VTYUluNzN2RVVxX0pNTlpHZFl3aDdWczJ3X1RlWUlDMkk5MEhiRzA2bjMwbGx0UmY5RG45YXQ5ZnBUNWxtNENR?oc=5"
   ],
   "titles": [
-    "[사진] 추락하는 러 드론…휴전 직전까지 치열한 공방",
     "Ondas Is Up 26% in a Week After a “Massive Win.” Is the Army Contract Really That Good?",
     "휴전 몇 시간 전 날아든 미사일…성탄절 앞두고 숨진 우크라 세 모녀",
     "한강서 '풍덩' 소리 나면 AI가 드론 띄운다…인명구조 '풍덩' 내년 2월 본격 가동",
@@ -1501,6 +1500,7 @@
     "Drones and anti-drone systems to be bought for Latvia’s borders / Article",
     "‘1,000대 드론쇼’와 함께 맞는 고흥 새해 아침",
     "쿠바 공습 11개월 전 “게란 띄우면 백악관도”…러 매체의 섬뜩한 ‘드론 영업’",
-    "정부, 드론 표준인증 도입·민원 개선…국가유산 수리에도 현대 기술 확대"
+    "정부, 드론 표준인증 도입·민원 개선…국가유산 수리에도 현대 기술 확대",
+    "미 국방부는 제트 엔진으로 발사되는 무인 항공기를 파괴할 수 있는 무기를 개발하는 사람에게 포상금을 제공하고 있습니다."
   ]
 }
