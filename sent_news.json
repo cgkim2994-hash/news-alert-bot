@@ -1,9 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZaElOeGNNNDVja0wyd0ZkQ2RVcEVEYXc3eDVyS1BqeEMyRUZSNXc4WFpJNGoxSnJVS043ZDVqRUFyVldraHNzaDFKYw?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NY1JJR1A3WXp3dTFTdXJreUhWNEJZZlNjd1oyNWIxT3ZULW13ODNyaHgyb3VrOXRnWFBGVUhyd095QXRjUHBsdGU3YmxqNzdXNDJVVGwxc013TGPSAWBBVV95cUxQWlNwS1NHNVM3OE5rSGZnUTBYb01HWGdXM0NFQmJkUGpsWWlTVHVEOC14eDYxbmlPdFFwM0s4MzJxN2Y5MThlNkkxbHdvSnlqaWkzaE90Q3FBazdpeUFtU2o?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE51eUVuNmxEMXZhMjIzQmtOY3c3WlBEcHVWS2cwcEs1MW5KUUR2eG0zM09IdzlfRW5Ccl9faXFhdC0xN1Vkc1U3M0RCc2NTVzEydnZJVWhUeGxvM2xDUUUyOEtmOXNzdzV3YVN5WmhIU05fU082ejFvdzZRbHM?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nbDVKaWhfYVRFeGhGTlpEMDMtdjBYLWdvNVZ2bUNaZkF6T0lYMW1ZSjAyamxyeWIyZXpMS0hjOVFKZDBIOHhCeEplNEgxbkhZM0toZ0hoTUQtT3I1V0VuZNIBeEFVX3lxTE5UeW50T1RWX1Z2d005TF9OVnNkWTlPYi02NnhhajBqZmhZZWVoZjhBNktKVGh0cVlTY2w3NFNJb2liVzM2Y3lXXzZsb2lFTGZmNmxDajNaaXVHREJCdFBpVC1MWnJENUhxLWY0ZFlGWm5hY3d3QmZGbA?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBudkZqSkJ6ZnYxaWJERXd5QUk5VHI2U2tPTkJZdHlRWnNRUlZGblZUWUtBZGtxMXd1NTdHYjIwU3FKV2dhdFJMbmdBYnZoSmt5a2hrS09LTW8wU0JYaE9IWlQwY3M?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85bFNkdjc4UUlmOGdFTnZRNzRfTGkwOGdhWV9ScWxtN0NGckl2RGxqbzNIWGZNV2Z6N1I0dTllU0RRQ2prTmJtdE8waXNGS25leXc?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxQamZJUEd1MERYdFVTcTdaSzRWWEtrZjZsbk91ZTJiTXMxOTh0dEpsTDdpcVZzQ0pWWHhDYmFYVmVacUZVXzV4ZWdqeWJVZFNHa1VOa3NoVGE0Nk92am5DVVFXb1pyVWNhenJfbXdBbFZ2TnZLRDNodDkzc1d3SEhDaUROS0FVNVAwY0ZuVkJxbkJvMFk?oc=5",
@@ -999,10 +995,13 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zYjFFVm9JaUptQjJjSTFuOTJXSzlONFp5YllsdjFjQjBTZUg0elFUSzg2N0lvbFg4UC10MUJBMHlpeXZTOGdhX2lmSVJpdy1CaWc?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yQ0l1emQxZnd2b3RCdElfT1RWc29lWEpCSk8zYk9KblhkTjJVRUtYcWVBeUJzUUs1UWRoOEZ1YnlveXF5cXVRY2pBYktMd2x1eWlCWTk5aljSAVdBVV95cUxOZmh4b3k2cUpwbnhzZW52UW9sR3NJUjZ4UWl0cFZvSmZ0SnNodjBHT1NKRmNXZm9ZaE1BUFllZGpHdThhN3N4UHkwdHBQanZ4QXRleE5maGM?oc=5",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aa2VqV2d0QWJXMlI2ZWpQVFBrVnpNbUNyR1dUSFdfeFBZUnlUdjhfU1dDTXhCRW80dDR2cXZ2cjU1MFVkNTFQRTh1MGFmRl9mckczUzB0bWpnSjdnSy1Nc0lQbG5HbDdqbUVVeHkycjA2QXNM?oc=5",
-    "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBVWlJCaE8yY29DZURpY25QUTgtNDE4bEJVNkxwdXJlcnJaNUZXM0Nfd1pxRzlTUmhJOEV6bWtGSENfNlE?oc=5"
+    "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBVWlJCaE8yY29DZURpY25QUTgtNDE4bEJVNkxwdXJlcnJaNUZXM0Nfd1pxRzlTUmhJOEV6bWtGSENfNlE?oc=5",
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tLUk4Vy1NampPbjZpNHpTMnVKLVlmS3ZkakpRSUZ4b1RzLW1oQkppc1B4a1Z2Z3dBN2NoSFdBQmN5LWJKX2FxczdZTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKY1R0Z3BJalNxVmRrYlEwNEc2bHJySVo2MDdtYWFna2w0a2RnZHZRVmZUZ0ZJb2llb1RiSDNlOWNGX25BTS1NOTdzXzZHLUZhVUItXzRFYkJGMjlk?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kRnh4NWI3a2pxNERwemJRcUgtZS1wSXNhXzhyNjBnTm9KV0FOcFd1V0p3M05rOTZRVkRGb2JlRmVxc2JZVndmbDQxdmpTY3REYzZJcEVPX1gtMDFvSmk1SlNyTW1JaDB0TlE?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zOHZ4YmswNDVtWjRkS043OWdLenk4N19YOXh3VFVRcldzSEE5OXZnNnVNbm81d3hqZkJJLWFVS3JIOE13RWJ1VVRGRnltOHBUOGdMcFp0bnFfa29NMG9FanBQTGM0REgzaFHSAW9BVV95cUxPci0yUkt3UzhkM0hFUzh0dGVnTXRzMkNvZFpKVVpXTXAyNkI4ZVpreFlacjQxV2RMMVFJMlBFS01hbTJldW5SMlBrcm42MkItY2ZuX2ZWeXNnekl3VUs1T2gtSm1vUXlLanZ3NzVhTlk?oc=5"
   ],
   "titles": [
-    "“내가 미쳤었나 봐”…‘100만 유튜버’ 서인영, 다 사라질 위기 처했다",
     "NCB arrests 2nd anti-drone unit cop in two months for facilitating drug smuggling | Hindustan Times",
     "부쿠로혼마 파주점 오픈…스크린부터 아카데미까지 한곳에",
     "중동전쟁 장기화로 K-방산 ‘시스템 수출’로 중동수출 전략 전환해야…“對드론 무기 패키지 수출등 고려”",
@@ -1501,6 +1500,7 @@
     "유럽연합(EU)은 체코의 방공망 강화를 위해 23억 유로의 대출을 승인했다.",
     "트럼프, 쿠바 아바나항 공습…드론 위협 놓고 논란",
     "소형무장헬기용 국산 공대지 유도미사일 ‘천검’ 본격 전력화",
-    "‘전투력 80%도 못 지킨다’…미 육군, 정보부대 없는 여단 ‘맹목적·취약’ 경고"
+    "‘전투력 80%도 못 지킨다’…미 육군, 정보부대 없는 여단 ‘맹목적·취약’ 경고",
+    "국방 AI, '깜깜이 판단' 넘는다…박상혁 중원대 교수, 정책연구 완료"
   ]
 }
