@@ -1,12 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aUldsdmdMaHJGdFVRNXhfZWM2elVvc1NsaV92cjA5RFdBT2lDMlNneUxFYlFiYmVuU3o0RE5iR3hJeWlPVWFHZmlWeEJHVUxnOFVaNFFySV92STdmT3U5QtIBYEFVX3lxTE5aUldsdmdMaHJGdFVRNXhfZWM2elVvc1NsaV92cjA5RFdBT2lDMlNneUxFYlFiYmVuU3o0RE5iR3hJeWlPVWFHZmlWeEJHVUxnOFVaNFFySV92STdmT3U5Qg?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHZnoxOWpqd0lMNFpaZUMxbEFrbnV3U1FEVzlxaHR3RkUwNjNQeHlfNWhXU2h0YkhmVmZWTmJyY1lzTVc2MDJra1JNQ0RRUlgtanlDdGtmaWZQWGRYYVRzc1RpLWFzOHhmc1pfVTVTYm3SAXRBVV95cUxNZUd6bkhidnhCc1VFMFZNUF83dzlOdjAwR3piUS00OVBPNE42NXNHY0ozdXgwTjJWaVZBcklLamR6RWZLR19HUnZ2MFBxRmxBM0dnNkg5Nmd6czJUUFMtNXp4a1pUSkJ5NmF1ODcwY3B3dGs1eg?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE00SVJJQkQ3WmhpaDNlMUNqeGZuNU5XOTlNN2dlUEZHSDg0NWc1ekhuUXIxNEozMXE4bjZ2cVJJVUIxRDNDWk9meERuVUl0OXZmaXNMdUZIRUZWQnlLTW5BVVRGM1BJMndkdGhJNkxQREl3SFU?oc=5",
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42SXYtN1JjS0pFR2FERS1xMEF0NC1PT0VkR2JLMS1iVlNPVUVHUmFGZ2xVd25yQmVaVXhKSHMyQmloa1hhWmhpcEdpVU9DdXZWMWc?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNkdLX050c0RoUVl0VzRRZjVLcE94Nm1NTEx5SzRXNm83VFE4NnhTajhheUE2dk9KbS1Oa05QT3BPZVV4a0FJZm93cFhsbjFNSmxjN1dJNVQ2OTFxMWwwQnNESzcxSzV2aVFOOTJNTG5La2VTZzJjTW1DTGdjU0xmZy00SDlJbURSOElQeHZvS2UtbXdlSzdFME9Hc0fSAaIBQVVfeXFMTnpnVVk4cXV6LUxQT0EwNW9ST0QzQzZJM0hnMUxSTTBEMGZPMXdKOU4zRlQtbDZRbWU5ajFCM1Nhdl9YMlZubUk0cGNUcExGTk9xcHIyNXZqeVRXcmRKNUhTR3ZNUWplWmkzRk84YmljX0M0TFZlVENGY1l2TXRiZGVRTXJrck82ek1iZkVkaWZpXzNLQ24ydEo5cmhTeWFvXzNB?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JeTJWcUFlcXhFZFR1RFR6eV9oTkptN2IwakhER0dzTzFyNWZJQmJadXNfa09GWXpkdi1BbzBVVUMtLWNUTFpvbGc2d0Z2aURaSzNWbHVpYUlZTzhQaHdYMThtTGtsSmFRYWduaktUR0RfQ1g5cWdHNEV6VQ?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE10VUJlWW5oYzNLMUdIRVZPeTBfUmN5TTJBVUl6N0h4cEpSUUpiZnJLdXdscWY5eVVsMlhCSEJyOHA4Ti16ODdaSG01RkZNd2Q0MVVweE9DTGZYV3VXR20xQ2tsQ2xEZF9mWlVxeQ?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FVTZzTWh3enVTa1RRWGZQQTB1emppeWJBbnJaTDh2Uzlzbm5sMkdjRUZwSGpDcnFpYnVuTkpLcWRTd3ZpOFlxa0ZnVG1jTWZMc29VcWpCNXF2N0NFeHdLQmwzTVc3dTNM?oc=5",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TZXdqLVRJaGRVZGFWR3VHREVnQXozRm5KTnhld2ExVnRTeE9qWUtlVVpoQVhEN1RLQmRVZjI0NmlIZXlmZ1VtVGxDTG1RVW9mNHgwVU5FM283U3ZSdE9rUzRON1JHVnBM?oc=5",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUWdsWDc1TU1rQTRnOXlEZHhLZE9adWtyZkR0b201UWctVmNzazZRbTB6Sm45TzlZd3BKOGJ5aDFSNjhwQTlwR1cwcWQxUG9LNjB0bGNpZEJJTU5XaW43clhsM0FJTkhLVVAxOVhtbWpHSmhCb1plckx5MFFpX1JOWkk1T1A3TFJ5TW9xZm9FbHg3d01BUEp2VlZnZGVrb1hkQVFR?oc=5",
@@ -999,12 +992,16 @@
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NbzVZZWhkLUN3alQ0YlpCNXUxd3V2RjVwbmhGSVU1ZnpRRVZzQ1IzYUZlTGhHTTIwYTc4bWZoN3pjd0VyZ1BVZHJzWHplNlF2bHNvcEtZNzlReEVnNXNLbTZ3eXB0NWp3bk9oNWtXSzE?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZMkxHOXhCdUVJQlRvR3ZaYUV3ZzRacXA3WUhEZzF6clp4ZmJyX1F6V21xOW00NGhETHViLXZTc2NfZzU2OTROaDczRHpMUzI0aUo2bm5lWXY2ODhKelQ2eV9yUXQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rZnA4TGEtSUlWLWFLbWNYVzBsemx0YmVpT2x5TlJtWURyX004S0lMUWRTaERBWGY5Vms2aGIzMFZSVkpMUFU0elhnTlZSdzBNZXFpRTN4SWZmZEJEU0hQYVN1dFM?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kZ0laZlR3QmlwQjN2bUxTVXZzWEZKdEFqaVpkTlhEZDE4QWtzWFRsV0p2YlctMnJWLV95dU9idm5oaEhNbnJCQU9OZV93ZHFhbmRleGk3Ri1BUjRsUWg1MkRlQTU2V1ZTeXEw?oc=5"
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kZ0laZlR3QmlwQjN2bUxTVXZzWEZKdEFqaVpkTlhEZDE4QWtzWFRsV0p2YlctMnJWLV95dU9idm5oaEhNbnJCQU9OZV93ZHFhbmRleGk3Ri1BUjRsUWg1MkRlQTU2V1ZTeXEw?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXVy1VUlEtUXdQY29sVFZSUVdScDUyXzNvdmYwME9udy1BR1ZIaGd5SktkMzVabnM3VGZmX1lYak03dVA3LXUtdUdKQ3NfbHFESHV0Q2EtbFNUNDg?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9TLWpWekxZX282andkZjBISG1RQjY2dnpaWXpEY1VaUjBlN0xIRDA3UjBxWE5ISUhXbFN2ZlV3eWRrcUo5VDh3Y19IY01iX0FSLUZoWmlINXF4LWJ3Q2xGdXdHR1RHQW8?oc=5",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvcmtoUTRBOHZwajlNZHBGZjR6cktraFlzLV9fSE1pNGgyclg3aWlvX2F6LU9lbnpVQnlTcjZLWUFIRkhrSm1tRXRmRjBHWXBDd0p6M05HONIBU0FVX3lxTFBtRVhhb0QySnpqNVZtVXN4T094emlRMl95aTBISHFZSHdiSW9paTlSNTZRbEZzQ2JLWGg3QXlKN0s4WnNmVUhJSjByVnJSVjY5VG8w?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IX3o5d3NnV1F1bFJhdlFxRjRrRTBTLWkwUl8wNnNUM2VfS3o3QXUyQlZiS1hnSm1WRnZUVUlMZW1NN1dvMm9OeXNNZjJFdDhEMVhxUzVzdDhxQTd4bEk2NE5ONHM?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hZ1Btdno2d0RmYUNabU5QSmJCZVhsV0F1NEhhTTVSeXF5U1lkWExwSzJzYjRKdWJpNE84bXQwdkJQNDNJLXR4SXowTnNLMXFaUm9leThJalVZZmlHTG10YnVxMnBBMTA0dzBwT1Fn?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EbTR3cVE4SWNySUF6T3pqUzNESC1wNm9KODZOdGdjanlFTjNEcXdmM2Z5ZlBLS3FmNFpLUEY3YTVBWU05cEEtd3VFd0R0cGY5RlhodEc1M1RrVGxuSUlpY9IBeEFVX3lxTE9UNmJXdHlKMk1ZTkkwdV9HSnR0TE8yUGdBUU1JcXppclpyOWpFX2lZcXFJc0xhd3ZRMlQ2M2loOFk1bzJLNXFHdkU2Y0VPTjE3RjhGV19iVnpDQzZWZ1NRS19xTHdmMFd0RjJlWVl1dUZvejl5a3A5aA?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NSi1QM29laHRxbjlIdS1KNDVHMnh4cS11QXoxWWJ0ZFlUS3FUN2plcTFmR1hxODBJOUk4MjA2bHU3cU92WUs3U0xuVTVJaGd4S1p5QWphQjdxZkFCWkxPStIBeEFVX3lxTE84Y043dE0tdm1sejhueWhTWndXbDlrcVpPcVFDY1NVYnNJcU41UFVUd21HQi16ZnRxLUVjd3gwTTVWTmcxakVTT2QwSVpOM1VtX2hlRDJISFRLd3dkTUI4WnNMelFxRzd4bEJKa0FjTXMzT0tvdzdPUw?oc=5"
   ],
   "titles": [
-    "제트 자폭드론 잡는 요격체 공모…\"성능보다 킬당 비용 먼저 본다\"",
-    "[기획 시리즈:완결] 세계 무기의 발전 현황… 시계는 얼마나 빨라지고 있는가? ⑤ 첨단 무기: 화약과 강철을 넘어 빛·전자기·양자의 전장으로",
-    "2027 울산 간절곶 해맞이 드론쇼…1800대로 고흐·모나리자 등 세계 명화 재현",
     "전파 안 쏘고 항공기 찾는 '패시브 레이더', 獨 공군 실전 훈련 투입",
     "러시아는 우크라이나가 휴전 협정을 3,210차례 위반했다고 비난하며 보복할 준비가 되어 있다고 밝혔다.",
     "[2026 핫이슈! 방산 분야③] K-방산 호황에 전국 지자체 ‘방산도시’ 경쟁",
@@ -1501,6 +1498,9 @@
     "스마트레이더시스템, 'CES 2027' 참가… 레이더 등 피지컬 AI 기술 공개",
     "스마트레이더시스템, CES서 방산·자율주행 공략",
     "\"드론 실증 확대·훈련장 연계 모색\"… 육군 36사단, '드론 혁신 랩 세미나' 개최",
-    "부여소방서 최동영·홍동기 대원, 드론 정밀 수색으로 실종자 발견"
+    "부여소방서 최동영·홍동기 대원, 드론 정밀 수색으로 실종자 발견",
+    "삼척시종합사회복지관, 아동·장애 청소년 등 103명에 성탄 선물 전달",
+    "이부환의 한화에어로스페이스, 3877억원 규모 국산 대전차 미사일 '천검' 군에 첫 공급",
+    "한화시스템, 방사청과 1491억 규모 K1E2 전차 포수조준경 양산 계약"
   ]
 }
