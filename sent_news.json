@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52M29CQmlJVVBIeTFnWnRDSm11bEpELWVmTUJrUXB5dklZNngtbDh5S2FjWm53N3lNME1ySE95VHZNUzJvMVBoUGNyVmxUa0ZfY2EtNW5Lb3pfUXdxVUdsbNIBYEFVX3lxTE52M29CQmlJVVBIeTFnWnRDSm11bEpELWVmTUJrUXB5dklZNngtbDh5S2FjWm53N3lNME1ySE95VHZNUzJvMVBoUGNyVmxUa0ZfY2EtNW5Lb3pfUXdxVUdsbA?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5jQndrRU9kaXU3VVp2OXUtdnlIVFVmYXA4STNENVdhV2tzOFQtT2tkU3lsRXIzMEdSeVJHbmU5VUd5eEZ1OTlORDJEV3R2Q0NmZTVxMjVrYS1mNjJIVXZHajlGYjRTdi0xdHJFMk1R?oc=5",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWWhRZHdsZzhVbmxjN2FiZlR2VnlQeGY0U2NKUlk3NGxkdGd4SDV3VzU5Q0RIbkM4eFV0SkRkRjY4TXFSc3J0QkRocm11eS1iQXVqcHhWc0J3V3pMSzRwMEh5LTdpMVpOX3czQUVVSlg2dmIydmpBa1lZTTRoZlJsdnJmUm9mZGM2OF8zVUFXRGxCajhDc1F5eGxoN3gtY244ek50YlJYNldYVmtLRFJEQzhiUUxwdllnRVJlcg?oc=5",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVFRORld5MkRqVGY4WW5FcE4xWDFhZ1hFSThJdUFLLV9SSEM0emtNNkZIQVNsVFFQYjZvVDh1VGJJX0k0WnV6dHVkek56M0lQd0VZY3dKNUdOcnVhMGhTcFpwZUMzb1VBUFVZbUVEWUcxYUk0eUpzZnFNdWx0WFJxaUFVRmRJWDB5ZlpZZ2E1ZElNQktWdy1ucWZ5TVpPYTd2UkxCWVFIRklsd3RpQlNLeVpuNy1PZEtjYmlhVEVOTWhxTjFZV2toamFhcmI?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pQlVNa2d6YzJhV0M0a1NVcUg2Z0psQU9UM2NTUTlZMEsxVGk1SWU5SEdUYktrTVQyN1pDZmYtbk9GX2N0dDY4TV95TmszeXFUcmtveVBtUVFDUFZOVkJmT2JzdVNyUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSbjBTX2NibTBKb05wUkxfRm5teWtBYUtKdGpMZzA5bGJCQTNwY3JSSjAybmpGT01WMmlQVUt1UWxSeHFJaU5FLWpMUVIwZVNnUUtqVHBoRHFMenPSAWBBVV95cUxPNFBrQ0ZfLW9oTkRodWdROTh1eVR4Y1I4aFd1c1hCNTl0QUIyTE5wMzhDeTA3QTVOWWVLa08tVWRVVFhDdDhKZVpmVEIwOE1BVmdCYjd5WnRJRkREdHotc2Q?oc=5",
@@ -999,10 +996,12 @@
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGTThFbmkyTFFWVUwyaG02NnEtMjZkYlMzMXRWcGowMmdEVi1lanlHWTNfbTl5YjZEVmNGRHd1anZwZktrMXFkeElDSVFoU0JQcmJ1dGRqMksweVh3dEJEQzVVUUgwRDhh?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NajhzQXZmUENIZWtkT0ttQzJNQk5oanFic01fTGMxRmZhLW0yUDMtT0kzYXpIU0d2V2xZT1VUamI5ZTVFLVNLRVpxWGd0V1N4N21nbHpBQ25yeU80SDYwQzlnazE?oc=5",
     "https://news.google.com/rss/articles/CBMiTkFVX3lxTFByR0R1SVJGUklrUHpfMm5IdDhPZWt4Zkc1UVI3YzJGRGdQSDlrYXJybnZIQUVISFJwY0Z6bzRwMnA5UFJrQWsybnJfZ245UQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90YzJrRXBKc0RhZHFOaUlMRnFNWjhWdDNNT1FKVDg3bG9WWi10YjV1WWVlLU53aGpqd2thTmM2Vi1IOWxSX2cwNXpaWEh2ZnZ1U2FDcFFtUDdwdGs?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90YzJrRXBKc0RhZHFOaUlMRnFNWjhWdDNNT1FKVDg3bG9WWi10YjV1WWVlLU53aGpqd2thTmM2Vi1IOWxSX2cwNXpaWEh2ZnZ1U2FDcFFtUDdwdGs?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ob3R2MEpBU3NRY0JOc29FaEh3ai1lM0EyLVBtQlR4YXdiUllKcEF2U2JBVXJGWkgtd05WVm9RSHhjX0lEajdkMlB2NFJqZEMzVzBtWk1XdDVLV0RTOXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hUi0tNjhOdlhZZnB6QlNrRU02SGx3Znc3SUI3VVEzdzVjU3pKVW9QeTBFQW1UUTNKUTBVVUp1ZmlHbjFoWE1nQWR2b1U0NnFQNmc?oc=5",
+    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zTGlUeXRFOGZfOGRqaERtQXVyMXRGTVZnWHFPcGNDMjUyaWNmSUwteG9CbmZsNXBVQzVRc203a0FBLWExZnhOZ0lzR21RLXRrai1FSWFWQno4VVNxS1lkUFVXWjhheGtBaTFadFFDNzLSAXRBVV95cUxQRlZwZjMtVWxJY3J0TWlHNk11UmFxNlFsYWVYY2dUTWZhLUY5UXJKbkprVVJDci1JWkxsbHA0XzhFdGRYaDRWSzNmdzM1SnAtX0h3SkdXa3Ftb2NzYWFvVVA0dHZNS0hpbFZfRlRlaVZTUTMzbQ?oc=5"
   ],
   "titles": [
-    "Latvia to create a unified anti-drone center",
     "Ukraine: Tree decorated after 5 years - Anti-drone net installed for its protection",
     "NEET-PG 2026 Cutoff Drop Proposed to Fill 20,000 Seats",
     "Britain expands number of drone no-fly zones to nearly 200",
@@ -1501,6 +1500,7 @@
     "한화에어로 '천검'이 뜬다…'3877억 규모' 독자 대전차 미사일 실전 배치 시동",
     "독자 기술로 완성한 대전차 미사일 ‘천검’ 첫 출하…2028년까지 군 전력화 본궤도",
     "한국대드론산업협회·에어빌리티, '2026 대드론 하드킬 특별 전문가 세미나' 개최",
-    "[방산 동맹] 유럽 재무장에도 수주 줄어든 K방산, 돌파구는 공동생산·안보 협력"
+    "[방산 동맹] 유럽 재무장에도 수주 줄어든 K방산, 돌파구는 공동생산·안보 협력",
+    "독립기념관, 국방보훈 공공기관 브랜드평판 1위…국방과학연구소 2위"
   ]
 }
