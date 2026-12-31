@@ -1,9 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE91aXU2RFFfc2Itb1hNMnVodDZEUlJsSmNsazJpLW13Z1NrcV9WSWFiS3U3R0VpUWJ5eEhNMUJtaDl5cFhtTDJMb3BFRHF6dEMyWGM4dzJuRGNpVXJKTTA2YVNia2U3aXotX0ZzSUczVFjSAXRBVV95cUxOQkFtR1lxMTVENHJDVk9JWDlVTmhXQWE3dXE4YTE0bm91YmdhR0h4QzY3S0ZCN2tOZ3V4VG1GbkR1Y1cyVzhsSXd2MDlOZGl1c3BoT1dHa3ZEamUtZzhhUGU0ek9WY3dJMWNtQTIxWDBhRjUzZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZY0pVUm9vVk9qVncyNXVJeUpacFpERG5faE91Ul9FU0g4cGpSMlNsakJZMjVnS2ltRTVxdEVGWlNFSk1xZjB5WVVReks?oc=5",
-    "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tTzVzbFBmb2VLUjFLcG92ZlZmazVKZFYtaXdXM3pnRTUyMmQ0UFhKWjd5bWMtMXhyV2NGS08yREhIVnAzLVdtMHdONF9sY2s?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NU2JEQkF5OTJPQ1JIaTlIaVZjb3FJRWpzaWU3OUh2cllJUXFnb0pLa2czTFptWGJjblpVQnRZbnZGZTJSOW02QkZOdjdWYkVCa2trcU5NUEk1T1RYQmQtQ094NWhqTGMwZjdsUQ?oc=5",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE50RklmQTI2enJrTzlhc3pLUnQ5dUk0eEhoVjBKMDhRcnRXamJXUi13M25GOEF1aTQtYl9maHFDQXFINFZpaFJ0STEybU80ZTNTYzB1TmxwYmRNODJHblN4emhBdDdGc2RpUG0zUnNKRQ?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN2ZhSUVLVVlWNHkyM2k1NzR1UGZuWlRLMnRkbUxIVWRoWVJveC0yX1YtTnpZZ1RPSUVZWFNDQUhnWlQzY3V6cGVRMk1xWFFaNy1JRlR0WFJrTEtzcmN3MXNjS1dPanhPVHFYa3hTclluMEdVUENEUDNHYy1tek1RZHc3VlhXZlJNSk5IU09LU2VOcmtDNE5NelVUQWllQXJCODRQV0VCTzNjUGdld3ZUOG83LTZSbTQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3OTFCak9hdWJQZjhPQlRFRTlBazdVUElhWlBfNW9SQ01NaU9qSEVMQWdoaFdKaFdyRVNJVEI5bXV2SFk3UUNTaG5ZRkpwNWFsXzJ1c2hwRW9RSTRXUmFYTnhHRmM?oc=5",
@@ -999,12 +995,13 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zWEE5VGo1N0hYQWl0dVZ0NUZsWFBLOC1jNVRZTlE2cWRSOXBIeHNwX1QwMFpPLXhXQmdTMmVJYnpuNzhqN1FSQ0wxOVRNeGRUYkE?oc=5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxQUlhVUnZURVlnWS1NSzhUU3loVDJWVzY4X1A0RDJNN1lrdlBWTTFIX1BLbnVwUTBPeGZJMGxGRkhydXBmTlRra2NlNFNiakJiWEVURXZtMi1aTWZBVmJIYkZRY1haaEFFNmNQUFRzenF0UTN5N2VFaVlNUFFqaW9VVS1NYjlRdDk2cHo1ZVNNNU1MWGxwUkI0bm5HZ2swQQ?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE9rZjZxUTZlWVhBSHhKMXVCaHdzcld5UGhsVmxPV000V1ZXS2gwV0R2VEw5UGI5Uml6bHl4aGpVQU9odWVHLWtsTzI1ZDJuel85SGRVcmZlV2hMYjU5Qmp5RnFUNEZjZU5SNGxj?oc=5",
-    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OcC1OOGNkdTR5M2dwMF9wYTNDX09MUmNSc2dMVHdrdTlieG9CVzh0cUk2Y21JcjVHYjlnNUhJZFA3Zk5MVU1RVTZyc0pTUkxQWW9Ea0Z5elNVdEo5UllTalVmcFh6R2dZ0gFsQVVfeXFMTUV4UEV6eDg5dUQ3aTl5ZlU0Y19nNkphVHNJS014N0dlZ3N4VV85MC1QT3R1VWhWQ21RZTRUTk1tMEpSOUhGcnhXWHBWYnpwdktUdnpFY1JTTEdiTW9tOG1mZ0tIZk9GcUcyYXhF?oc=5"
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OcC1OOGNkdTR5M2dwMF9wYTNDX09MUmNSc2dMVHdrdTlieG9CVzh0cUk2Y21JcjVHYjlnNUhJZFA3Zk5MVU1RVTZyc0pTUkxQWW9Ea0Z5elNVdEo5UllTalVmcFh6R2dZ0gFsQVVfeXFMTUV4UEV6eDg5dUQ3aTl5ZlU0Y19nNkphVHNJS014N0dlZ3N4VV85MC1QT3R1VWhWQ21RZTRUTk1tMEpSOUhGcnhXWHBWYnpwdktUdnpFY1JTTEdiTW9tOG1mZ0tIZk9GcUcyYXhF?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qV3NEUVFOeWthTFZFQzE0MFRyaktxVENNTFl5blZzZ2tYbC01cl9rQlBVXzk1eWppV3VPYjJnQ1E1Mjk5ZURfY1RwbXZDZ19PLTNaY3RDbkp4ckFscUtLYlFNWjI?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBySlFjUVBBSllzQmZFZ2VxNC1BMkZoUmRlVUlkblNtZDM5TVBOM0NPV0kzTkIxaWYzWVhnZmhsQnk1WmdBV09HVVZpVThnWFhJNGtFaUNZSnRTd0xLdVRnQlNnTndrTHNYWHdn0gFvQVVfeXFMTi1jOGd6Zm1pZWJwNXZJMlN5aTFFbHJsQm1uS0hTR2tMQURZaXgzT20wREt2TU54RmNBdzZjTUdfaW1WdW51RmhNbVBUZVM0WlBXVnowOUdfaXpLVHBsNXlHczZleFd4TDJBN05XNzdB?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84TXY5eXhjRTRiS2tndkVrMXNwR0NxMXFLR3ktdlVUX1lRVnc3a3BNc3NjLUFwT1locm5MdU96T1EwTEEyTTdfNlBTWm13TzJYMFoycThKUWZMMlFvbWZ0eWM5X2s?oc=5",
+    "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8zRnA2TXZuZDN2MjFUZ0tNd2luWFhTSEhSSGRaa2pzelpUVzNLUHJ6R0FGRTlzcnVrc2ZuaTQySEpjZw?oc=5"
   ],
   "titles": [
-    "광주 북구, ‘주민 공동자산’ 꼼꼼히 살폈다",
-    "전남광주통합특별시의회, 일본서 ‘의료·돌봄 해법’ 모색",
-    "900대 드론 새해 카운트다운...구미시 새해맞이 행사 마련",
     "35사단 방호위원회 열어 통합방호체계 논의",
     "﻿﻿거창군, AI·드론·로봇 산업 실증수도 조성 본격 추진",
     "Gulf AI Data Centers: Underground Sites After Iran Strikes",
@@ -1501,6 +1498,9 @@
     "\"시속 300㎞로 적 드론 격추\"…미 네로스, '밴딧' 실전 배치",
     "이스라엘 로봇군 창설",
     "나치가 전투에서 실제로 사용할 뻔했던 기괴한 센서 무기를 직접 목격하세요.",
-    "[기자의 시각] \"군대를 왜 가? 로봇이 대신 가는데\"…달라지는 미래 전쟁 시나리오"
+    "[기자의 시각] \"군대를 왜 가? 로봇이 대신 가는데\"…달라지는 미래 전쟁 시나리오",
+    "트럼프의 쿠바 공습 배경에 '호르무즈 해협 악몽'…해상 드론 위협에 주목",
+    "[현장] 육군 52사단 송파구 지역대 창설 및 송은섭 초대 지역대장 취임",
+    "금강 변 사각지대 훑은 구조대 드론, 부여 80대 실종자 이틀 만에 발견"
   ]
 }
