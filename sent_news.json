@@ -1,9 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9tQnhjQW12QUQtTGhPUlZhQjFKeVltWURuWkF3Vl9fSHdWRmNfZ3hVMnAwdjI4LWtQN1VZSFV6YUhLZUh6cEQ2SkpqWVpiUXJf?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE10V0FXTk83U0l1TWhTR1E3WU1pbzNXZWZxcUlPcWpFcGNPbmcxb3d1MzFRUkhEXzB5am1FSkJfaTdRZ3JCSmhNRUZxeV9VLVlCSDhTVUdzd1ltWmJFZ1FWX0RTazFFaE45LUxNMmRFa09HR03SAXNBVV95cUxNdFdBV05PN1NJdU1oU0dRN1lNaW8zV2VmcXFJT3FqRXBjT25nMW93dTMxUVJIRF8weWptRUpCX2k3UWdyQkpoTUVGcXlfVS1ZQkg4U1VHc3dZbVpiRWdRVl9EU2sxRWhOOS1MTTJkRWtPR0dN?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EVHVDMC1aTVdCZTctTVcwSFUxa0pBc04tQTYwZnFzbm95M3BjdHVFcjcwV2N6WXdIbFFOdE5fcngwajBLb25WQ0czLWduaTIzWlZKbThOV1RkdGR4VFJyOXVmMEt6Nm4tS3Rsb1BB0gFzQVVfeXFMTXRXQVdOTzdTSXVNaFNHUTdZTWlvM1dlZnFxSU9xakVwY09uZzFvd3UzMVFSSERfMHlqbUVKQl9pN1FnckJKaE1FRnF5X1UtWUJIOFNVR3N3WW1aYkVnUVZfRFNrMUVoTjktTE0yZEVrT0dHTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fV2VoaENoZkVrZEd4aERhMDJ4Y2R0eUdUOXNULU1DdXY4VFNjYnZYeUMySXJobXoxZkpZU2VobFdKYy15MFUwN1Bxbw?oc=5",
     "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVFdnNF9CUHpnLXI0TGYzRWFnMUJrZmd0Nkd3TkRuTG0xdGZtLS13R1BuV0ZvTkY4WjlmZHA0VlNtSl9rUzNrYnFiY0F1Z0tVZnR2MTdQVnU1b3VGZm5jbGFqeWhjLXVfeXpPcmRXQ0dMaTJoUHB3MmdmcGZVNHhKdUFfZ1NITGo4bXNjMWtwdFVvaG9ieG85aEg4UE9fTFdlQXpLbThuR0V2WU53MVhOUGhFRW1MUTQ2VVJsMGZ3eGlqa3Y1RnY1b1AtaDVmVXhXUmtUOWstZ3hXR1llYUR0SGVNOG9fYndaMjh1QjNMWXJDR3QtZUtYTUVR?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1Tng2dE9TeG5sNVh3dGxmMnhKQTZ3ZlIyQzNReTV6R3ctNWJFYUx1cTZXVzlUVEhfUjRXeHZDNzYtbkpHekw4SjJLQ0x6LVNmSVFfMG8zcDJFYmJ6T3c?oc=5",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QNEFQZVQxa1lhenN2c3dQQU1pQXJQUlFaZWU2NVBETlFuc005Z2FpekJ0dUpDakxweDg5aV9RVXlRTDhKWDZMNk5abXNJb0JhZWc3c3I1ZU9zWTF6ZHNGMnZKSE5QNVUwUFB4S0RwYzZweXNZ?oc=5",
@@ -999,13 +995,13 @@
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QV3RWRVpJRUp2eUw5bnV1Xzk5dk9qS3d4RG1oSHp4dmR0VE1XTnphcDgyTzZvOEp2VTJ1WExKYnJaV3FLUndjdDd4TXJvajBvRHg5Y3B5RnNfTGtLMVlfSE96NE5XaUtvMGpDRWREQ1dJMVU?oc=5",
     "https://news.google.com/rss/articles/CBMicEFVX3lxTE52ZzVmM05SMUUxOUFSM3J2dEhvTzBXQkIyVHlCR3R2aWdFM0h2WmptM2w4ZzJqOEJMd1hDVFl2dGtHWGU5eHV6VE1qMndyYk5GUmxZa2dwUGl3eWh1UlliX0FMX1lsQ0RvWXdrZi1VSzg?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XYlQxaGI0eGppVHFGQXdIanF6MVU1SDZXaFU5ZlM0eno0SmtXbmFoQjZ5R2VzSmNUcFFBR0ZZWjhwUWYySkg1ZGk5T3JLYTdpSHNCa2dQT1NxOW9zQ05qUVZXcDVQWHBZYkRV0gFvQVVfeXFMUFh0Y1RDVXVjZVVpc0c0RVBCaTVmY2F6V1hyTkREUGtZSlFZY3Itc0JyWnN3YVJRcExmMUJJUWJDRHNULWUtVWJlaVdrQTlKdVRFRGlHS3Z5WmxnYXZTdFhJU3RtWHBvcTJjVDlyZWpJ?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wMXFsQlkzTG1Bd2F0QllGN3AwYTBSd1hJYmtjS1N4TnFJcVUySWI2M2pmVUhxbGRGUFpWcGtNeWpsNFdYclY3WU5UMXFYeW9SZkptUmdwM293RExUcGJQM3hsNWJBYjcwSmc?oc=5"
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wMXFsQlkzTG1Bd2F0QllGN3AwYTBSd1hJYmtjS1N4TnFJcVUySWI2M2pmVUhxbGRGUFpWcGtNeWpsNFdYclY3WU5UMXFYeW9SZkptUmdwM293RExUcGJQM3hsNWJBYjcwSmc?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE1JWmk0OXF3RUstV1VSZkJ5ZkpMQWdmdzctN0prSnNKS1VhQ0U2cW1STExlWDZ1UElWQkZ4bm1mZ21jZ1BkODFvRVZIRGNQRFFFX0E5MGgzNjVHMUd0bmM3bjRIamZJQmtXNm02X2R5Yk8yQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBYUkwcTRjbVpLRGZmN0hEUW16M3p0R1FfOXp6YThwRHJad2dfemd5REM4N2ZuWFRvZzFlbjdOM1Q5UFEybDlYYkVidEd4bGR6NGc?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR3hWNDQzUVR4Sl9nWmx6aHdEcGFHeGpNNm4zYjFLaVFPdHBGZHdhMWxsMmFwZ0szRWZRVHZiMWJ0TW54andXQkswS2pnOEptSW1PM0VzQW9jNEFWZTJET2t0cXlILUdtNklPdHB0aW0xUkFMUU9pNFpjbzZaOHJKeGJPMzktYWpXWUE?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1pUE93QmZNRHdMRWxVQlRFNVNWWXdaYjZOMFpwU25tb1V0R1FzcDFQM2Z0ckxNUFRDc2ZwR2pIankzU0pqVVZlYXYzRWIwNmxyRkM1YWhUYlIzUzA5MUVKbdIBYEFVX3lxTE1pUE93QmZNRHdMRWxVQlRFNVNWWXdaYjZOMFpwU25tb1V0R1FzcDFQM2Z0ckxNUFRDc2ZwR2pIankzU0pqVVZlYXYzRWIwNmxyRkM1YWhUYlIzUzA5MUVKbQ?oc=5"
   ],
   "titles": [
-    "외국인 근로자 지원사업 위·수탁 업무협약",
-    "벌써 상세설계?…'비닉사업' 핵추진잠수함 건조 어디까지 왔나",
-    "한국 수상함 선체기술, 세계 최고 수준의 92%…추진체계는 79%에 그쳐",
-    "고흥군, 드론 1000대로 새해 하늘 수놓는다…남열 해맞이 행사 개최",
     "고흥군, 1,000대 드론쇼로 여는 정미년의 아침...‘2027 남열 해맞이 행사’ 개최",
     "20·30대는 해운대, 60대 이상은 남포동…통신 데이터로 본 부산 핫플은 어디?",
     "\"방산-평화특구 다 노린다\"…기대·우려 교차",
@@ -1501,6 +1497,10 @@
     "핵추진잠수함 2027년 설계·건조 착수…연내 계약 추진",
     "폴란드 K2 전차대대, 플라이아이 드론 첫 인도",
     "[단독] 군 장병 생명줄 ‘방탄복’… ‘AI’로 노후화 잡아낸다",
-    "[신년사] 최유철 의성군수 \"4000억 교정시설 유치·신공항 축으로 새로운 100년\""
+    "[신년사] 최유철 의성군수 \"4000억 교정시설 유치·신공항 축으로 새로운 100년\"",
+    "K9자주포의 진화…'완전 자동화' K9A2 전투용 적합 판정 획득",
+    "되살아난 중동 리스크…유가·국채금리 급등에 세계증시 '덜컹'(종합)",
+    "블루돔 다층 방공 시스템의 위력을 직접 경험해 보세요.",
+    "드론 3000대가 수놓은 새해 첫 하늘"
   ]
 }
