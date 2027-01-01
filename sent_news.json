@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pMWpUaDJsUVpLanctSUduNTlyY0hHMWpMOExRdHF3VFZRYWhVajNSc1RhWjAxVkd2S05DeXhvbHVJNXBqN09PSl9Tbw?oc=5",
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CU1NISUtZUExuamFOc0FyQ1plMzBqdUxUcWNjZEtNTGN0cHptUHhIYWd5eVpxcUdzam5vM1ZzVXNIazlGQXNoZUFyYw?oc=5",
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjdDZPLS1pV2lOQy1XMTNzZGpVb0tScjFLSEpqUU1DdW9pVDRZOGJNdjdXMWJWTTJuUFZSeEZ6Nm9NN2d0cnBpdE5WTQ?oc=5",
     "https://news.google.com/rss/articles/CBMiREFVX3lxTE1SUWhKaHNodHpPZjRDaXNKQjMzcWJwSW5JTTFrOGtuMV9WS1FVZTR3STcxRGV3elNGRWdRZ0RwTjh1UmVE?oc=5",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zWGhvNFlBbmR5MGhILTl5ODdHUldCSHN1QjNuRFN0djVJU19ERzlFaVQtVUhDUFpDTHcxVUtGWGhoV3F5MW50NGdHQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlZ1JwbklFbDNQaFJ5Nm5vT1cyc3dXd0xzMU5pNzdDdkpTWWs0Nl9ydWVDWURGeFJMZVdFTG9qS3JxRTBQSDBOVWZGMA?oc=5",
@@ -999,11 +996,12 @@
     "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbGY1X1dia1lhRGpMazVSNDB5WkRnTEhsYlVoZy02MmZGMHZwSHRqTG9IUG5XbHFNTl9tenpIOENuU2JXeFVRazRvQ1dJTENITThobGpkaHF1VHZRYnFLVEpOcllmYi02bEJtazJuaFMteVZkYi1ZanBLQi1hQXJmTThfRmFjRjA1d0tRRmY0bTFkc3R2NDhxRVRzVktrQVk3YWUzRDg2ck9pNjRScldWRTVPZGY0Uk1fTldsd0FSX2lUemJLZlNIN2lXVi1NbTMzR0EwNThCdXhtdVhNSHluSUViV0ZHcW9HRzItR3hROXFfRk1tZVg5WUh1ckJoTTVBYTFVU3JLbw?oc=5",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLVdSWkJTaWxoaXdjNGZ0M2d0VjQ3Q0VhYmtMNUZETXRRVVE3YTBnRVE3NVE2NWh0MFhoaG93WkhHWllnOXpydjlQMFpxbFVqVFVxWmMwOS1SQVRYZU9rZHRMRDM2eWo4VjFBTk4wWXlkRWxMYzZIdENsZ1A2U1J3Qzk1S1dSRjQ0bUhuSE83Y1h6Y2hUeGNpam9ya3VqTDM5aHJzYXMtLWJJYmJzLVdXLUljY01YSUQ5?oc=5",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV0hHZWxjWFgwcTFtY0FtdjNGT0V6UFpRNWZBWXREcHhKMk5hVzh6X0tqZnBFWE9IZHVRYmItcVI5NjBxT2xEeVNrbTNWYzdvYXJ5bW5JcGVkYXBNVHRuSXl4d1pwNVJrZ3VPOXE1YnpjMm1vcFo2Z1lTWVBOWmJjaFh0U29PbW5LSk5oU1RqVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vbGRoaFk0YVpFYUYyWTFSZGM4X2JhNjBWTTVsdGNjWEpld1RhempxU0puR3hreWF3UG5jbW5kdGdxWEdRR19hbGhXWFBBV0QtRDN5SGZYdUVnaDl0dXExQm00MTRCa2JjRGc?oc=5"
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vbGRoaFk0YVpFYUYyWTFSZGM4X2JhNjBWTTVsdGNjWEpld1RhempxU0puR3hreWF3UG5jbW5kdGdxWEdRR19hbGhXWFBBV0QtRDN5SGZYdUVnaDl0dXExQm00MTRCa2JjRGc?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM1V2a0pEZWZtRUVLSTVJbGJZYTJETlNtZEZDVEw1TUwtRlFKSUZnZkNiaXhCOGtQTVFabndQMG54MU05MWxxd3N1bWx2UzNPVXY4bHZJQm9XWVFjYUlrcVBMWnRXTE8yb1NRZFZaWHVxTXVyOTREbTVrbnpqM2JQQTFRWFFPMXcydV9XdTRrOTVYSUpLbG16RHYxUlFCWGFPNzViQ3BKdUZ1aXE5NExMRW1n?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLS1jX3AtYTJPOHRuMHd2a0FicnByTE95bm5WNWlPcDJmbjhRSEFnVVVvaEtpa2dtcldWQk9SN0NTVXhZZzA4TWc4cXFQb3pZbmRBRHIzUmNmNldUNFlmazc5UDhnLUZqQ2F6V0R4dWk1OHJwRXdFb2JPMThwcWFsVA?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tT2ZhRGFyRGJLRkR0Q0ttaDFuTm9BbDl0dG0wbzE2V2hsdXVfZFJkVU5kcHNMRzFjYVNEVHlOV3VlQU9kUTN1N2JZMnFWMHUtcFB6amtrcnVJalU?oc=5"
   ],
   "titles": [
-    "남부발전, 경남 유관기관 초청 '드론 테러 대응 시스템' 시연회",
-    "'전차 앞세우던 기갑 정찰 공식 전환' 무인수색차량, 원격·자율주행 정찰 기술 확보",
     "‘이란 드론’에 데이고 쿠바 때렸지만…트럼프도 “임박한 위협”은 말 못했다",
     "지난 한 해 동안 우크라이나가 이룬 5대 주요 군사적 진격.",
     "영천시, 청소년어울림마당 개최…3:3 농구·보드게임 즐겼다",
@@ -1501,6 +1499,8 @@
     "트럼프 \"지상군\" 한마디에…장갑차에 대공포 ‘초긴장’",
     "Zen Technologies Launches AI Anti-Drone System and Six New Products",
     "\"쿠바, 중국에 의존해 드론 개발\"…미 정보당국이 전격 공개한 보고서",
-    "\"쿠바산 드론, 미국 본토 못 닿는다\"…CIA 평가에 공습 근거 논란"
+    "\"쿠바산 드론, 미국 본토 못 닿는다\"…CIA 평가에 공습 근거 논란",
+    "KFOR presents anti-drone capabilities at Camp Bondsteel",
+    "연 500억 유로로 유럽 방위 자립? 역외 무기 도입에 막힌 전략적 자율성"
   ]
 }
