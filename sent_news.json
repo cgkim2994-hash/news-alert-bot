@@ -1,9 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uT3U4YzJJWnNIeEpoS2ZDTDNtNFhVcTVfcXpseTBBYWtuQll0ODZLQlNGZjBrZnhQNlJLNDlTWmQycXhBeHJQRGg3S0ZvamlJdFdhMmxGa1RJY3E2eExUZmoxY3g4RklRd2k0?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQanA1WU1wTEsxdm45ZVhWS214ZzRRVTBJR25QX09yYTdkRFJBZTU2OHc5NGt2RkpMNWYyTktGdlVuNkJnT2tGUVdMV1ZtbFFjbm1pMmlDUDNKU1htUG5Sck1pSldTWmYwbDBMTk5FUklMLVViVlk1R0prd1oxdHFUQU5ZZmh3UjhiNkRUWEtBRUJ6UzJiYmdsRUFQWF9TQkc5THNJcWlB?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vSzZXUzdJWEdPQnpsTXBRbGZnbU9peXQ0QnFJVEFvaDRNQTFsd0dZME9PVDRmekl0TnVrS3NkVVdDN3dqR0ZTQXVseFdqdmxNY19KUjRtaGI0LWljbWs3YUh3aDhwUjNwZGlpbA?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1cnBhYVJ1TGlNWi1hUlA5WXgyQUNWSW9wUmRwVmVqVHZGVG4yNURGS0NTV0t2SmY0VHNuVDh0M1F5OXlUVFhZeUdabldheXpXcFZ6SGZzbkRzUTljbUtEV2pZM0FySVk?oc=5",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pMWpUaDJsUVpLanctSUduNTlyY0hHMWpMOExRdHF3VFZRYWhVajNSc1RhWjAxVkd2S05DeXhvbHVJNXBqN09PSl9Tbw?oc=5",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CU1NISUtZUExuamFOc0FyQ1plMzBqdUxUcWNjZEtNTGN0cHptUHhIYWd5eVpxcUdzam5vM1ZzVXNIazlGQXNoZUFyYw?oc=5",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjdDZPLS1pV2lOQy1XMTNzZGpVb0tScjFLSEpqUU1DdW9pVDRZOGJNdjdXMWJWTTJuUFZSeEZ6Nm9NN2d0cnBpdE5WTQ?oc=5",
@@ -999,12 +995,13 @@
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrNnNBRms1b1BPS3l2Z2d4WkN2WW91OWwwbFRCbVQ4d01LYUNLRTJXQTlpQVlFUE5pY1hGQ2xObzQtMkhGTkNuTUp0UWptX25FeDY5bXZXMmREUGVnVVYyYtIBeEFVX3lxTE4yY1NGOXR3ejUyY1lnSFhkNE0xdU1tQzFQZnFMa3ZpOF9PMURPTWZFaFNNOWZSSWRjd3Z4bzVZTkdTQTk1OWdUOERlYkh1cGptQTBFbXc1V3dTRVVlZnRlOEpuY2dtdmZrWld1LVBfUVN4M3o5NW5YMA?oc=5",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUZko4OWFLR2ZxQjhUZUwxazBnUE1JeE8tSmhVZUJtVUxOWm92TEpIaHNtbVJqRGQ2VHo5T19jMmNsOE9HYzd0Sjlydw?oc=5",
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yVklmYzNTVUJKR2F4Y3I0ZnhKaW81VFpwUmlCRVBqdG1fRDlTNG9mdlNyVkdYZ2FQUnEwYUxtYnFkOEdMTWVVckdfdW44VjVnUGc?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rRHVjNWlZYlNHSC1FRnNPeFBFVmVnT2pPWWVaczQ4X1ZfS25jU0hqT1UyWHJnM01zb3dTU19CUV82djA4a01VMUVERE5JaldVSDBDM3I2UVdkMWFWUjgwWHllV0ExQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rRHVjNWlZYlNHSC1FRnNPeFBFVmVnT2pPWWVaczQ4X1ZfS25jU0hqT1UyWHJnM01zb3dTU19CUV82djA4a01VMUVERE5JaldVSDBDM3I2UVdkMWFWUjgwWHllV0ExQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihwJBVV95cUxQbGY1X1dia1lhRGpMazVSNDB5WkRnTEhsYlVoZy02MmZGMHZwSHRqTG9IUG5XbHFNTl9tenpIOENuU2JXeFVRazRvQ1dJTENITThobGpkaHF1VHZRYnFLVEpOcllmYi02bEJtazJuaFMteVZkYi1ZanBLQi1hQXJmTThfRmFjRjA1d0tRRmY0bTFkc3R2NDhxRVRzVktrQVk3YWUzRDg2ck9pNjRScldWRTVPZGY0Uk1fTldsd0FSX2lUemJLZlNIN2lXVi1NbTMzR0EwNThCdXhtdVhNSHluSUViV0ZHcW9HRzItR3hROXFfRk1tZVg5WUh1ckJoTTVBYTFVU3JLbw?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLVdSWkJTaWxoaXdjNGZ0M2d0VjQ3Q0VhYmtMNUZETXRRVVE3YTBnRVE3NVE2NWh0MFhoaG93WkhHWllnOXpydjlQMFpxbFVqVFVxWmMwOS1SQVRYZU9rZHRMRDM2eWo4VjFBTk4wWXlkRWxMYzZIdENsZ1A2U1J3Qzk1S1dSRjQ0bUhuSE83Y1h6Y2hUeGNpam9ya3VqTDM5aHJzYXMtLWJJYmJzLVdXLUljY01YSUQ5?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV0hHZWxjWFgwcTFtY0FtdjNGT0V6UFpRNWZBWXREcHhKMk5hVzh6X0tqZnBFWE9IZHVRYmItcVI5NjBxT2xEeVNrbTNWYzdvYXJ5bW5JcGVkYXBNVHRuSXl4d1pwNVJrZ3VPOXE1YnpjMm1vcFo2Z1lTWVBOWmJjaFh0U29PbW5LSk5oU1RqVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vbGRoaFk0YVpFYUYyWTFSZGM4X2JhNjBWTTVsdGNjWEpld1RhempxU0puR3hreWF3UG5jbW5kdGdxWEdRR19hbGhXWFBBV0QtRDN5SGZYdUVnaDl0dXExQm00MTRCa2JjRGc?oc=5"
   ],
   "titles": [
-    "자율주행으로 적진 훑는다···‘무인수색차량’ 개발 완료",
-    "무인수색차량 체계개발 마무리…전차보다 먼저 수색·정찰",
-    "세종시민·언론인, 올해 최고 성과 ‘71개 기관 이전’…실행력이 과제",
     "남부발전, 경남 유관기관 초청 '드론 테러 대응 시스템' 시연회",
     "'전차 앞세우던 기갑 정찰 공식 전환' 무인수색차량, 원격·자율주행 정찰 기술 확보",
     "‘이란 드론’에 데이고 쿠바 때렸지만…트럼프도 “임박한 위협”은 말 못했다",
@@ -1501,6 +1498,9 @@
     "제주 기름유출 방제 성산리까지 확대…보급센터 추가 추진",
     "러·우크라 새해 휴전에도 민간인 사망…대규모 공습은 없어",
     "파키스탄, 무장세력이 군 초소 드론 공격…군인 18명 사망",
-    "트럼프 \"지상군\" 한마디에…장갑차에 대공포 ‘초긴장’"
+    "트럼프 \"지상군\" 한마디에…장갑차에 대공포 ‘초긴장’",
+    "Zen Technologies Launches AI Anti-Drone System and Six New Products",
+    "\"쿠바, 중국에 의존해 드론 개발\"…미 정보당국이 전격 공개한 보고서",
+    "\"쿠바산 드론, 미국 본토 못 닿는다\"…CIA 평가에 공습 근거 논란"
   ]
 }
