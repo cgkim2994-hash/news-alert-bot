@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zUXd5R0R6djdVeDlCeGFmRW9WNFp2MmhJdHpLZHlCZ1hpbmtnXzZGN2NIbmFtSTllZDZUTUFhOGpQWlBzRnY0d29jd3JtWnlnYW0wUndHZENMSC1Bd2lGLWVpSnM2VnFnQnRxWGNR0gFyQVVfeXFMTXJoQjlnbUtoYXJieTdpUm8zblA5SF9nUFAyNlpfUG1iSXhvM3Jwd0xZS1JiVVVxdTdGNjVadzc3bHRtWmpYSjVnMFVJQmQ4bmF0eDJMakpXZ1JQMlpBT0RzOV9fVXIyZ3Z6V3VNT0lYMXNn?oc=5",
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NaVdWQV9nd2p5TERpMklxVXlGeUFBR0dUdUNzSWliT2I4VDhNZHNwOEpIS1duQWZBVFN5Yi0zTDVkcUZhSlZJcXVZNUx2VnkwdHF6NGxZU1ZJeWdqTFV2R25NQ3NYcmhkQ3F1WDJn0gFyQVVfeXFMTUZGbHpHM241V3g0OFptWnRZUG9BbkotaGJVaE55MHVkdDFXWXdLZzc3eGt1WFA4MUN3VHUza2RPUkJIU3l4aFBsTWVsZldia1BGOWpjVWxPa3lBcDFLYWVLaGdBVlN5VWtZRjZLOWxnUzVn?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mZHhMRUhRdmRpc3otY01TZUFHZm43ai1rUGRzZmFLd0dfWExDWnpGbkpkdXNxTmREUjBUZWcyQnNxZUF3bW5SR1J3ZEpyZWRTOEdKcVh1UGpiNkwtVjM1RUVwOXJNRWs?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE81YlFlYjR4Y1VyUE1TLUtVTmdNSWVvd201TlQxRklVUUkyVVBFLVFqRmZiN2dWd09sMU5pdUtwa2FQQTZqN3MzLVlQMXdLNmRFZW80Si1ycWxYZEN2bEs3d2dlcTBHaTNyRnIxOWhsdGRrX1U?oc=5",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcDh3Q2hGNVFneHBHNDFNaHVXVGdYZUpWdmd0Tlg1V05rWEJ2RnRwRGNlTVdacjlvUW05d0RlZDdpTWxzZzdFa2dNZGYwQTI0VXBMNE1WTTVpNDNDak1xWVQyaXFPZmVZVzRzNGIzWTUtcjNoZEJuWVRabHVTVnAwRg?oc=5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxQUzZaSGxJMV94SzRWTVA5eUxyY3hXMGoxMzBWd1I3MnhKR0dsZXpMZlhybFZQSHBpOTMxSTl3X2lBUk80RHh1ZUFaMS1TVXcwUFVQSXhqQmpVcWs3YVBVVVhoN2R1M1RXaS1PYWxqTE1oTVF2MU8wUUs5dkZ5ZmlpcGl4WGNLdWNEemlGUE03VGQ3Ull2X1h4cmo3TFpkd9IBsgFBVV95cUxOT2kycjc2VFBBaE5BUm4yaV9LeDJTRmY4TEFUS1hldEQtNnNBMGRyeDRrUFhDeVNYTVFuNGl6LVo0MVZYYkx5LU1IaUxLMTJETDFKYXRIWC1qUGo1bTFFTWtQSkVKNFQteTlOVm1USE0yNGRhMno3U2N3dlhyU05sVklBZW1RcWZiNzE5RUlWcXp6cHlfbzEwclRSMXBwN2YwSU1NWkIwUkZPS1BheW9VVDhn?oc=5",
@@ -999,12 +996,12 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDRjBOWVlxM2daOGJWZlZGNDRQM043VlJsMzlrZ091YktUQTVXclczcEt0eEhoQmhYaE50RWVYTWc2QlVxSk5aT0tmX3NETEpNRGc?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0NRQmxkNXBpQzB6WVItbmc2VFVtRXBWeDQ1emdBZnNoWlg1UkhqWWZycmNoenVNT0NaeGYxejBhNDNzYmdqTlFVTkRnM1drVWxWZ0NtY1dDbDZBZW1xX1ZzVzRBVDM2VXFaMVRHbzFNMm5na0pzSUY4VUx6YjZzSHpxM05MSGJmNDJKSkFqLTI1Sk1RelRQUkJDLU5CVjM0?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qeGJHcjhoV2M2NkF2NEdFbUlWSVRRVzI2OGdvYWMzRHJQNmRVVXYybkVYZW1WVk5vaTZXc250MUxZYldwOVJxeHlxMUxualBZZEZsYVBTVGlzcHFaRVRsV2xyU2FKRFUyZ2NFUFZrWTZENlgtem1CNNIBeEFVX3lxTE9qeGJHcjhoV2M2NkF2NEdFbUlWSVRRVzI2OGdvYWMzRHJQNmRVVXYybkVYZW1WVk5vaTZXc250MUxZYldwOVJxeHlxMUxualBZZEZsYVBTVGlzcHFaRVRsV2xyU2FKRFUyZ2NFUFZrWTZENlgtem1CNA?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DeE9Ua0FlVXZfZFktOHlGbEVFZnhlcUV4R1VVRDM1cmNYUGxqalhxYnBVNGpDSFYwNmk1bGhvVDlMeWRnLWNOaEctQ0NNQ2tLdVRneEI4cWhXTWxEX25hSlNWVS1KQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DeE9Ua0FlVXZfZFktOHlGbEVFZnhlcUV4R1VVRDM1cmNYUGxqalhxYnBVNGpDSFYwNmk1bGhvVDlMeWRnLWNOaEctQ0NNQ2tLdVRneEI4cWhXTWxEX25hSlNWVS1KQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYWdrQVo5ZXlyUHl4akJtX18tVVlIaFJibGx2MHRmQXNZYkpjckluZUNHUWtsN0ZaT1oxWndMM1Y3d3hMaFo5dmIya0ZEbk14SkhfVDM3R1pjR3NsUGtSdDlqOWJSVTB4WDlDd1FQMVJSMFZPcG5qQ055ZjhLWXp3NlpuUkZmVkZncU1tUUFoNnJKd01VRk45U09B?oc=5",
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kV25zSW1yLTJyajlFMExiYkRheHN5ZGFKZEZLMlpiNWRkNndIWTE2VHBXdWlxNENrdFhGZlNJVDJ4Wi1VUEVUR2I4aw?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zanFFc2FURGVzOEh5WkRvYXE3S3BpWEh1STBzbUdaOUNkWUZBZ2VnNGVvSFQwbWU2NVREZEc1bEd5NF9XZFplcDBWRFQxbkVyaUdzUFZVVUxYYkV2ZmRmbWJ3NUR2NG1FdEE?oc=5"
   ],
   "titles": [
-    "한화시스템, AI 에이전트에서 피지컬 AI까지…국방 자율체계 기술 개발",
-    "온다스, 월요일 주가 4.5% 하락한 이유는?",
-    "내년 울산 주력산업 조선업만 '맑음'",
     "[속보] 헤그세스 \"쿠바, 공격용 드론 은밀히 조달…美 위협 용납 못해\"",
     "원격통제·자율주행으로 수색·정찰… 장병 생존성 향상",
     "KATRI, ‘제품 탄소발자국’ KOLAS 인정·국제통용 승인… 수출기업 탄소검증 지원 강화",
@@ -1501,6 +1498,9 @@
     "김일동 방사청장 \"핵잠, KF-21 빈틈없이 관리\"",
     "사우디 리야드 미 대사관 드론 피격 화재…이라크·시리아 영공 24시간 폐쇄",
     "이란은 미국과 이스라엘에 대한 '명백한 승리 작전'을 선언했으며, 이 작전은 계속될 것이라고 밝혔다.",
-    "KAI, KF-21 8대 연내 인도 완료"
+    "KAI, KF-21 8대 연내 인도 완료",
+    "중동 지역의 긴장 고조 속에서 세계는 자제와 안보를 촉구하고 있습니다.",
+    "이란 반격에 중동 미군 거점·대사관 잇단 공격",
+    "중국의 2027년 새해맞이 풍경...드론 6000대에 새해 첫 도자기 가마까지"
   ]
 }
