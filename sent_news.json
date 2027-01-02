@@ -1,10 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE12QmNHTTNIMDQ2RzdhaFlGWjNCQmllLXo1SmRCNmM3S0oxaHBuNEk4cjFsVEhFanR3ZTh4VW9femNvbWZReUxER3B6dHRmcDJqUUtOLXdVOGsyM1RZRk55Q1ZEMjY3dkxvVXVNUHlB0gFyQVVfeXFMUHN5T1phcGktMEREY2RTdjBaVmtpVGU3Vk9KMnRUZWM0LWxwLVY2Q3N4X1FUOGdVMTRWR3dnTl9ZNHRYVXFvNjA3UG9sNDNmTzI3c05seFFoeGZpY19KU3NMTnM0a0JXdTVJSDl0Z19NZVZ3?oc=5",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5BdWFBM1QyX2EwSEZCWXFkMkVnTW4xWDFfTVFJNGJsdDJfRDBfdUlnSUF0SkpkWkNETzFCb1NkbWN0Tl9KUG85M2diTmpxSzJB?oc=5",
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NTmZsbVlIMGdmejZGMTN5ZU5wc205RHFPU3oxVXU0TXdBY2hJTEF5STV1RnNraWhGLW8zUm53TkVVRzJPN3g0OWVWNzRGNTJIVkUtNEQ5bV9yZ0c1MF9OSTBNZnhWR01wRHJZdHVrLV8?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzYUgzSXMwMlk4aUtfTm5tZTVoWVlCek02NmduR2h0MTJxZzg4d3hNT0Ztdm9XUk05QkVDT0t1ZlJEeURXbzdvVS1rRkVvdE11MkVJOE1IczlNRFV2LUFLd0Y3TTZFNEVKVG9mVg?oc=5",
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hV05YX0FmSVJqVndnRFpxdkp6NjNkUDlhU2RmTEt4UldoSHJNSHRDNURac0RjRDFLbFNMZ090T0NwRVRIN01GSkpHZw?oc=5",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94YUthSmJ4dGhsckk1SUZZcEVXRFJxcUFUS05PUzl6ZU9XdXJkS3h6MkNhV01EcEFMbTRzQlVrejBHX0pITGlFUGNUcEhPODJpRHRnZklQSmZEZUXSAWBBVV95cUxPcUQyaWNSdC1yRXVyQVc2YmxJbXc1VlFIMG1neE5XQ09wUHUwTnExZHl4Ml9KVUFzUGQzRHpzQjM5WS1qUFpNal9heU1PUDJmbVE3dG9ZN0VNTVYtX0pHaVI?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Bd0lJNXpvZThsZE9iX0NMZFhVZ3pBdTlfRHhKZC1rNEtBZEstc0VyR29Hdy0wSDBCWmJLRDZPaWRyUlpMRmtVaWtSQ0cySUVhd2xneThuTWRZX3pMQzB6ak92STlTUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9nQ0ZKSkFtUURiSjR4NGNIS1hPLW00amFHZ1Q4Z2xCaXh2dkVCMVFsQzlKWkhsNjRrZnpuVGJIcHVFRVNvaEJ5YUZBSWlJLWpfRTlOeUh3UQ?oc=5",
@@ -999,14 +994,14 @@
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE42Z0NtN2pBLVdpQUlZaHlJdXV4UVk1RjZ1b3pud29rTjVwM0h5cFhDVlkzNnhyMS1DTWVDeUF4RnUxbFIxOTlucTlRS2ZEUnE4V0x2UUl5dDVuc2hfenVDRzRkTEVzNlU5NnF3?oc=5",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54WDZfTmpiOUVKQWpoc2lWbFJRa0VFQW9naUdjYTFvSG1wdlh6ZnRMZlF4SDZMVEVaS091b0FCcnMtZlhFbTdkb1pYUTFobDl2MTJoOUM0eU1CZw?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tamRHN2tIZjd2Vm9XS3RCQzBvLTZRSEJSb0R4NjBBLVFoYV9ZdDBqeWlLTFJFMzJLeHJibmE4QVlva1BUZXNBZ0dsdnh1V1djVnJGVEln?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbVU1VWdyM1Z6SnFTQWp2YU82YkRxS3Nld09WMlpSUWdHNXJGaDVKSkMydTZzVFFJTEs5OEh5RTFTRE5LXzdXMWVid19RU2lFUUNXUUIwOHR5TzdIUjRBTml5b29pdE9nUlVUUGtobHNqUHZGejN1VWNqd0tTQ3pMTDFzU3RYSER6QzRSOXFGS0t0bkhaVGdB?oc=5"
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbVU1VWdyM1Z6SnFTQWp2YU82YkRxS3Nld09WMlpSUWdHNXJGaDVKSkMydTZzVFFJTEs5OEh5RTFTRE5LXzdXMWVid19RU2lFUUNXUUIwOHR5TzdIUjRBTml5b29pdE9nUlVUUGtobHNqUHZGejN1VWNqd0tTQ3pMTDFzU3RYSER6QzRSOXFGS0t0bkhaVGdB?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LM3lfV0pCdjZPdTBzWGFlbnVGb3BUenFnZlZPXzRaVEw0Y0N3VFNWbWxPSElWMEZfQUdtYnN6Y2ppWXJ4RTh4QkR6Q1p0WnF0OGZZR0hpcjJhOVA0a1ZJYUJnMFExS08tR1c4T1daLVdsRnM?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RRW1CSXctbWRPZk5oQzN6cEVxNnBLanF4ZlpaR0JoY1BHcXA0Y0k3bUxtNTJraXdpVTNFQk5aMHBGM0VFWXJlNGpWcVp4TXJlbUE?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HSmxxemFkQmd3WGhVWTdEbmVER1Y1VWNmc2ZOMlNtdHF0TDREUGhCOTQ4OHlQaHdodjFmV2QxTTJEU0NNeXgxMHFLck1JQXZTcGN0Q3F3?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUFFuX1J6ZjVlX29uRVFleGZQVXdyeWY3WDRPakQ3UTFVeFlNQkNKd25yUU5yQzk2dG1YYW9keFBfYUI5a3R2V28xV1lsOGVwdEdmMjE4cER4UXg5YTdiY3NUS3ZlOEFwVlh6ZHBBd25DZmwxd1A5OEJoa2UzeVkza09TN3k?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92RTBuQmhkVWlrOXZlS01QWGdka0lMYWcxTUlkNW01S2JFakVvVG85N1BmRjIteDJ0VkFNRW1hOWZZMVhWamJWSlV1cXJDdTRIZnFNNnprYXg4Rk5qQ2c?oc=5"
   ],
   "titles": [
-    "Finland to buy $85 million anti-drone radar system",
-    "한국공학대 연구팀, 드론 통신 연구로 국제학회 ‘우수논문상’",
-    "[밀덕텔링] 트럼프가 두려워한 건 ‘드론 암살’? 쿠바 공습 두 달 전 ‘마러라고에 생긴 일’",
-    "황정아 의원 발의 ‘연구기관 투자 세제 지원법’ 국회 본회의 통과",
-    "정부, 핵잠 개발 속도낸다… “내년 상세설계·건조 착수”",
     "한국형 핵잠, 개념설계 건너뛸 수도…'장보고N' 가속 페달",
     "에스오에스랩 수주 8억9090만원, 매출 대비 14.64%",
     "AI 대전환 시대, 경쟁력은 ‘신뢰’… 메타콤, 2027년 새로운 도약",
@@ -1501,6 +1496,11 @@
     "K방산 기술 232개 중 10개는 하위권…연구개발 필요한 분야 어디",
     "\"사우디 미국 대사관 피격\"…이란 '드론 공습' 추정",
     "이란 대통령 “침략자들에 파괴적 대응”…美·이스라엘에 보복 예고",
-    "중동 분쟁: 두바이에서 외국인 1명 사망."
+    "중동 분쟁: 두바이에서 외국인 1명 사망.",
+    "사우디·이라크·카타르서 미 외교공관 드론 공격",
+    "카타르 도하 미 대사관 드론 피격…이란 사망 97명·쿠웨이트 파편 3명 숨져",
+    "트럼프 \"역대급 공습\" 이란 공격 재개…4일 정규장 앞두고 韓 정부 비상대응",
+    "사우디아라비아 주재 미국 대사관이 드론 공격을 받았습니다.",
+    "도널드 존 트럼프 “미국, 현대 군사 역사상 유례 찾기 힘든 규모 미사일·공중·드론 공격 이란에 가했다”"
   ]
 }
