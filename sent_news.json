@@ -1,7 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zVTFKZHhUbzRuSkNlRlFUNmRqUXNhNkpKT2JvOVV2X09Sd3VuT3ZNQ0w5bi1XZTd6ckJCanZBUkM0ZVpsWXVQRVhMaw?oc=5",
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vdDBCZGhMTk9NY2ZuUHVSZVdvRWtROWFUWnlzNzhZZHRQcXNpcWlOalhvRFQzS201ZlVPWWMwMXNOT3VsQlN0eXVkWQ?oc=5",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kRzYxVExZSUFlckoxeVdRb0RaeTctZ09kdy1vOWQ3dnhxNm53T0Z5TGM2VmNSQ09faXNKWW9qYWVSRkV5VTE0RDRTRQ?oc=5",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwOW1acEZyeE1BM1gxdWV6SEhwcDkwOThqb2lvaUYtbDFBSHdJLUhMajc2OVgwS2FiaU1DTlFQenl3ZU1neHVnMEFCSQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EU01oNTdsbjJIWFVza3FnWVVlcGVhNloya2hSQUdHMDR1VU9MZDN5Y1BjS2Fic2x6czQtZnRwczkxQmdQTTNEZ1RieTNCTmFXOVNwMEwxMUs4bDltLXYyaGJseUJGeEk?oc=5",
@@ -999,10 +997,11 @@
     "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zNUoyeXF0MFRjX2JqLU9QTnJhYUlSenJuNDcwMUFtZlpwT2VhZnVtc01qNFFGUnFlQW1kaUgwaDdfeE9vT0dhWmQ4VGVDVXUzVlHSAVNBVV95cUxPbkdmZVM0SE1CdEwzdUxtYnA2RjkwNG1xc1ZXMHhhRWdoR2U4cllJWUtyanN0dEs0aGFYcDB4X3cwZ3pDV2MyQ0o5WEFrR2ZJekpLZw?oc=5",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pX0dzdGY2YTJ5cEFBUTdfSzQ1UDFZNHdSZ2V1U0JGam0zS2hXT0lZS29Sb055dWo3V2JCZHVzQWp0ZTc0UGh2WDA0N0FYLVFLMXZVWjFTUVJDOGtNXy1TYtIBeEFVX3lxTE45aWFtaWp6dHBGa0VXR0gzS1VhcWc0R2lRYlY2S25JRjFTaWt3dFEwa1BWTG40WmU2aXJHS19wbmJSX2k2QzRTc2lfd25rbVpoOFp5Z2lfZHR6bENlYVE4NEp5R1BtUllPM1dLNkRPVzBRVkhNY0FFcA?oc=5",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85enRORmxVLWVDazIzZTAyY3ZJRWxUbjZheEM4R1N4NWlDa1NLbklfeUJOWVF4WmtuZVBiVXNoUFJ5LW84UXFMLU5jX0tmN3JZaDhN0gFYQVVfeXFMTUtzWFltd2FtY3F5RWNiOE5ONHBwWWZMX1lmTEptRG5yNDVRZVg1OEFrd1d3NWNTaXRNdHpPU2VhSGxGVTNUOWtXRnFoTV9VSW8yay1QTmU1cA?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xakM5WjU5RlF0b1ZwTXNSUHZBZlN5Y2NEc1ctalJlc1RMQ2NvTjJkSmdmbDVvNVZXS1RubkZ1TDVNY3k2THZrOG1aVUdLTmdhTFJIbXhzeGVlWlB5ZTZyTmFDLU1vYUxGSm9IVDdoUTU0UXV2bS0zWG45MNIBe0FVX3lxTE9SN3Ata0FVRnR4Q0JOQlMxZ2xrQzFndFMxeVotZzNIQzF2eEg4djlJOWhoQUdkR2pWM3ZFS1hNMTNGVVlCMmFCejdJUVZBc24tS3RZcXZNSjBEU2F2SUhzOUNQTXp4eEkxMDN5bHlJdEw3SjVYOGZfSERVQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9xakM5WjU5RlF0b1ZwTXNSUHZBZlN5Y2NEc1ctalJlc1RMQ2NvTjJkSmdmbDVvNVZXS1RubkZ1TDVNY3k2THZrOG1aVUdLTmdhTFJIbXhzeGVlWlB5ZTZyTmFDLU1vYUxGSm9IVDdoUTU0UXV2bS0zWG45MNIBe0FVX3lxTE9SN3Ata0FVRnR4Q0JOQlMxZ2xrQzFndFMxeVotZzNIQzF2eEg4djlJOWhoQUdkR2pWM3ZFS1hNMTNGVVlCMmFCejdJUVZBc24tS3RZcXZNSjBEU2F2SUhzOUNQTXp4eEkxMDN5bHlJdEw3SjVYOGZfSERVQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlptQlNVZFZMQWg2YUV6VEh2TGlISmcxTm0xdjZuZHkwdG5sQTRCb2pLVFBXa2JTSUJKci1FemdxWnZJQ18wSHlZNUtfVmlJdjU0d0hfN1JDWnJta0J2NTN4cmRieXRoS0JJeC1CcFhLeC1ESV9iQnIyMUpoY2E0WUt3RWdVSTJMUUFleE1LSzdEVjJEQVdpT002aDFQOV9pcGJ6eTVNWjRZUdIBrwFBVV95cUxQWFJZRHVaZkNlbk1jRHllXzF4M3ZlMUFWdjRkS3Z4X3ByQmZDb1poY0tDQm5TTUhvSHNBMS1odFh5Z083MDhvUFNDbnI0TEd0cnJkWUlwRHFRRk9vN3RPNjhhamVJMmtGY2ZUSmR5d2NjbHkzOEE4eXhuaEZQd2g3VVdxbWYyeUZDMzdmckJ3MjdGbzVjTng5WXllcVZUZXFXUUtscmtRTnN4cnN1ODNF?oc=5",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rUEk2XzdPTk1Jc05FSzVjV1hHUnFXdWRfN01pdGR6N3RNc0cxT2xQU1poZ0QwUFg5MnBJa3lua2dSOU1UbGh2YW1sU1Q0NEFWOUF3bUhpNDNUeGhiM0VXSdIBeEFVX3lxTE1HS3ROU0RISm9tTWM4UlpNRXJIaE5qQkphdDNFbW8tQUpjaHJuZTNCWUZvbGNqdGJ5SFo5VzI3cG5NSnVZbkcwRkpOVUp0MlhiY1VtTlowM0FkX1ByUHZBZ1FsZFFqRjQxUHcxREl4WjFsZFVkTVRNWg?oc=5"
   ],
   "titles": [
-    "현대로템, 방위사업청과 3,729억 원 규모 해병대용 K2 전차 양산 계약",
     "2027년 1분기 수출산업경기전망지수 101.7… 선박 ‘호조’, 기계·철강·자동차는 원가·물류 부담 우려",
     "[입찰 정보] 12월 29일자",
     "“치명적 위협” 쿠바 드론 때린 트럼프…전문가는 “장난감 수준”",
@@ -1501,6 +1500,7 @@
     "진화된 軍 레이저 대공무기…전투차량 탑재 ‘기동형 레이저포’ 변신[이현호의 밀리터리!톡]",
     "종이컵 굵기에 담은 첨단기술…美 시장 두드리는 유도로켓 '비궁' [K방산 오디세이]",
     "보험사에 묶인 돈 39조 풀린다…배당 '청신호' [많이 본 경제기사]",
-    "서울역 KTX 충돌 20대 중상‥한파 속 온수관 파열"
+    "서울역 KTX 충돌 20대 중상‥한파 속 온수관 파열",
+    "Missile alerts issued across Ukraine after New Year ceasefire ends"
   ]
 }
